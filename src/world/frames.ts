@@ -17,7 +17,8 @@ export const FAERUN_ON_TORIL: readonly [number, number] = [0, 40]
 
 export const frames: WorldFrame[] = [
   {
-    id: 'realmspace', label: { en: 'Realmspace (crystal sphere)', zh: '国度空间（水晶天球）' }, shape: 'plane', unit: 'orbit rank',
+    // A diagram, not a map: positions are orbit ranks, with no distances (Orbcraft's schematic frame).
+    id: 'realmspace', label: { en: 'Realmspace (crystal sphere)', zh: '国度空间（水晶天球）' }, shape: 'schematic', unit: 'orbit rank',
     nature: 'illustrative', extent: [-9, -9, 9, 9],
   },
   {

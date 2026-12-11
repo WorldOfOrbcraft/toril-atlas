@@ -1,14 +1,9 @@
-// The world definition: frames, Dale Reckoning and the vocabulary of the atlas's content packs.
-import { defineWorld, fictionalTimeSystem, type ContentProfile } from '@dajiaohuang/orbcraft/content'
+// The world definition: frames, Dale Reckoning and the vocabulary of the atlas's content packs. Composes Orbcraft's
+// modelProfile, which checks placements (how each position was arrived at) and the schematic Realmspace frame.
+import { defineWorld, type ContentProfile } from '@dajiaohuang/orbcraft/content'
+import { modelProfile } from '@dajiaohuang/orbcraft/content/model'
 import { frames } from './frames'
-
-/** Axis value = DR_EPOCH − year (larger is older), so that every interval helper of Orbcraft works unchanged. */
-export const DR_EPOCH = 1500
-export const daleReckoning = fictionalTimeSystem('dale-reckoning', { en: 'Dale Reckoning', zh: '谷地纪年' }, {
-  id: 'DR', label: { en: 'Dale Reckoning', zh: '谷地纪年' }, era: { en: 'DR', zh: 'DR' }, epochOffset: DR_EPOCH,
-})
-export const drToAxis = (year: number) => DR_EPOCH - year
-export const axisToDr = (value: number) => DR_EPOCH - value
+import { daleReckoning } from './time'
 
 const label = (en: string, zh: string) => ({ en, zh })
 const mapped = {
@@ -52,7 +47,7 @@ export const torilProfile: ContentProfile = {
 
 export const torilWorld = defineWorld({
   id: 'toril', title: { en: 'Toril', zh: '托瑞尔' }, nature: 'fictional', frames, primaryFrame: 'toril',
-  time: daleReckoning, profiles: [torilProfile],
+  time: daleReckoning, profiles: [torilProfile, modelProfile],
   notice: {
     en: 'Unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC.',
     zh: '本站为依据《粉丝内容政策》许可的非官方粉丝内容，未经威世智批准或认可。所用材料部分归威世智所有。©Wizards of the Coast LLC。',

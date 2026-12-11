@@ -9,7 +9,7 @@ import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node
 import {
   CONTENT_PACK_FORMAT, auditContentPack, buildSearchIndex, contentPackManifest, outlineContentPack, searchDocumentsOf,
   splitContentPack, validateContentPack, worldPackFields,
-  type Claim, type ContentEntity, type ContentEvent, type ContentPack, type ContentRelation, type NameRecord,
+  type Claim, type ContentEntity, type ContentEvent, type ContentPack, type ContentRelation, type NameRecord, type Placement,
 } from '@dajiaohuang/orbcraft/content'
 import { decodeRegionTopology, topologyToLayers, regionLabelPoint } from '@dajiaohuang/orbcraft/content'
 import { GROUPS, PLACES, REGIONS, type Named } from '../data/geography'
@@ -19,7 +19,8 @@ import { CHRONICLE } from '../data/chronicle'
 import { SOURCES, SOURCE_IDS } from '../data/sources'
 import { CUSTOMARY_ZH } from '../data/names'
 import { faerunToToril } from '../src/world/frames'
-import { drToAxis, torilWorld } from '../src/world/world'
+import { drToAxis } from '../src/world/time'
+import { torilWorld } from '../src/world/world'
 
 export interface DraftEntry {
   summary?: { en: string; zh: string }; body?: { en: string; zh: string }; sources?: string[]; uncertain?: string[]
@@ -64,8 +65,12 @@ const [regionLayer, groupLayer] = topologyToLayers(topology)
 const labelOf = new Map([...regionLayer.regions, ...groupLayer.regions].map(region => [region.id, regionLabelPoint(region)?.point]))
 const at = (id: string) => {
   const point = labelOf.get(id)
-  return point ? [{ kind: 'place' as const, position: [Number(point[0].toFixed(4)), Number(point[1].toFixed(4))] as [number, number], frame: 'toril' }] : []
+  return point ? [{ kind: 'place' as const, position: [Number(point[0].toFixed(4)), Number(point[1].toFixed(4))] as [number, number], frame: 'toril', placement: DRAWN }] : []
 }
+
+// How every position on the map was arrived at: the editors placed it from the sources' descriptions (Orbcraft's
+// `inferred` basis, editorial), backed by the claim that the map is their drawing.
+const DRAWN: Placement = { basis: 'inferred', claims: ['claim-map-editorial'] }
 
 const relations: ContentRelation[] = []
 const partOf = (from: string, to: string) => relations.push({ id: `${from}--part-of--${to}`, type: 'part-of', from, to, claims: [] })
@@ -79,7 +84,7 @@ const entities: ContentEntity[] = [
   ...PLACES.map(place => {
     partOf(place.id, place.region)
     const position = faerunToToril(place.at)
-    return entity(place, place.type, { places: [{ kind: 'place', position, frame: 'toril' }], regions: [place.region], attributes: { region: place.region } }, ['claim-map-editorial'])
+    return entity(place, place.type, { places: [{ kind: 'place', position, frame: 'toril', placement: DRAWN }], regions: [place.region], attributes: { region: place.region } }, ['claim-map-editorial'])
   }),
   ...REALMSPACE.map(body => {
     if (body.parent) relations.push({ id: `${body.id}--orbits--${body.parent}`, type: 'orbits', from: body.id, to: body.parent, claims: ['claim-realmspace-order'] })
@@ -121,7 +126,7 @@ const pack: ContentPack = {
 
 const problems = validateContentPack(pack, { registry: torilWorld.registry } as never)
 if (problems.length) { console.error([...new Set(problems.map(p => p.message.replace(/[a-z-]+ (is not|for) /, "X $1 ")))].slice(0, 30)); throw Error(`build-content: ${problems.length} problems`) }
-const audit = auditContentPack(pack)
+const audit = auditContentPack(pack, { registry: torilWorld.registry })
 
 const groupOfRegion = new Map(REGIONS.map(region => [region.id, region.group]))
 const chunkOf = ({ kind, id }: { kind: string; id: string }): string | null | undefined => {
