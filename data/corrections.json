@@ -1,0 +1,168 @@
+{
+ "great-sea": {
+  "summary": {
+   "en": "The Great Sea is the southern ocean of Faerûn, washing the coasts of Chult, Halruaa, Dambrath, Luiren and the lands of the far south-east.",
+   "zh": "大海是费伦南方的外洋，拍打着丘尔特、哈卢阿、丹布拉斯、路伊伦及东南诸地的海岸。"
+  },
+  "body": {
+   "en": "The Great Sea is the open ocean south of Faerûn. It is not an inland sea: to the west it meets the Shining Sea and the Trackless Sea, and to the east it reaches past the coasts of the Shining South toward lands beyond the map of Faerûn.\n\nThe southern realms of the continent face it: the jungles of Chult, the walled magocracy of Halruaa, Dambrath, the halfling land of Luiren, and the trading realms of Estagund, Var and Durpar. Long-distance shipping between these coasts and the far east crosses its waters.\n\nThe atlas draws only the northern margin of the Great Sea; its farther shores lie outside the Faerûn plane.",
+   "zh": "大海是费伦以南的开阔外洋，而非内海：西接闪耀海与无踪之海，东面越过闪耀南方的海岸，延伸到费伦地图之外的土地。\n\n大陆南部诸国面朝大海：丘尔特的丛林、以城墙环绕的法师国哈卢阿、丹布拉斯、半身人之地路伊伦，以及埃斯塔贡德、瓦尔、杜尔帕等贸易之邦。这些海岸与远东之间的远洋航运都要穿越这片海域。\n\n本图集只绘出大海的北缘，其更远的海岸位于费伦平面之外。"
+  },
+  "sources": [
+   "frcs-2001",
+   "frcs-1987"
+  ]
+ },
+ "calimport": {
+  "summary": {
+   "en": "Calimport is the capital and greatest city of Calimshan, a vast and ancient port on the Shining Sea.",
+   "zh": "卡林港是卡林珊的首都与最大城市，一座位于闪耀海畔的古老巨港。"
+  },
+  "body": {
+   "en": "Calimport is the largest city of Calimshan and one of the largest cities of Faerûn. It stands on the northern shore of the Shining Sea, at the far south of the Lands of Intrigue, and its harbour links the Sword Coast's trade with the southern and eastern seas.\n\nThe city is old, crowded and layered: palaces and bazaars above, older streets and buried districts below. Its life is shaped by Calimshan's long history of genie-ruled empire, by powerful merchant and noble families, and by guilds of thieves whose rivalries are a staple of stories set there.\n\nRulers, factions and the city's fortunes differ between editions; this entry keeps to what stays the same.",
+   "zh": "卡林港是卡林珊最大的城市，也是费伦最大的城市之一。它坐落在闪耀海北岸、阴谋之地的最南端，其港口把剑湾的贸易与南方及东方诸海连在一起。\n\n这座城市古老、拥挤而层层叠叠：地面上是宫殿与集市，地下则是更古老的街道与被掩埋的城区。卡林珊漫长的精灵族（genie）帝国史、有权势的商贾与贵族家族，以及彼此争斗的盗贼公会，共同塑造了它的面貌，也是以此为背景的故事中常见的题材。\n\n统治者、派系与城市的兴衰在各版本中说法不一；本条目只写各版一致的部分。"
+  },
+  "sources": [
+   "frcs-2001",
+   "frcs-1987"
+  ]
+ },
+ "shining-sea": {
+  "summary": {
+   "en": "The Shining Sea is the warm southern sea between Calimshan to the north and Chult, Tashalar and Lapaliiya to the south.",
+   "zh": "闪耀海是位于南方的温暖海域，北岸为卡林珊，南岸为丘尔特、塔沙拉与拉帕利亚。"
+  },
+  "body": {
+   "en": "The Shining Sea lies south of the Lands of Intrigue. Calimshan and its great port of Calimport line its northern shore; Chult, Tashalar, Thindol and Lapaliiya its southern one. To the north-east the Lake of Steam opens into it, and to the west it meets the Trackless Sea and the Great Sea.\n\nIt is one of the busiest waters of southern Faerûn. Ships carry goods between Calimshan, the ports of the south shore and Port Nyanzaru in Chult, and the sea is crossed by merchants, explorers bound for the jungles, and pirates who prey on both.",
+   "zh": "闪耀海位于阴谋之地以南。北岸是卡林珊及其大港卡林港；南岸是丘尔特、塔沙拉、辛多与拉帕利亚。东北方向有蒸汽湖与之相通，西面则与无踪之海及大海相接。\n\n这是费伦南部最繁忙的水域之一。船只往来于卡林珊、南岸诸港与丘尔特的尼安扎鲁港之间，海上既有商人，也有前往丛林的探险者，还有掠夺二者的海盗。"
+  },
+  "sources": [
+   "frcs-2001",
+   "toa-2017"
+  ]
+ },
+ "mirabar": {
+  "summary": {
+   "en": "Mirabar is a mining city-state of the North, home to humans and dwarves alike, whose ore and metalwork supply much of the Sword Coast.",
+   "zh": "米拉巴是北地的采矿城邦，人类与矮人共居于此，其矿石与金属制品供应剑湾大部分地区。"
+  },
+  "body": {
+   "en": "Mirabar lies in a valley of the North, south of the Spine of the World and north-east of Luskan. It is one of the richest mining centres of the Sword Coast North: its mines yield ore and gems, and its smiths and traders send metal down the roads to Luskan, Neverwinter and Waterdeep.\n\nThe city is shared by humans and a large dwarven population. Its human ruler, the Marchion, governs alongside a council of dwarven mining leaders, and relations between the two peoples, and with Mirabar's neighbours, are a recurring thread in stories of the North.",
+   "zh": "米拉巴位于北地的一处河谷，世界之脊以南、路斯坎东北。它是剑湾北部最富庶的矿业中心之一：矿山出产矿石与宝石，工匠与商人沿大路把金属运往路斯坎、无冬城与深水城。\n\n城中人类与大量矮人共居。人类统治者“边境侯”（Marchion）与由矮人矿业首领组成的议会共同治理；两族之间以及米拉巴与邻邦之间的关系，是北地故事中反复出现的线索。"
+  },
+  "sources": [
+   "frcs-2001",
+   "scag-2015"
+  ]
+ },
+ "mirabar-city": {
+  "summary": {
+   "en": "The city of Mirabar, a walled mining town of humans and dwarves in a valley south of the Spine of the World.",
+   "zh": "米拉巴城，一座位于世界之脊以南河谷中、由人类与矮人共居的设防矿城。"
+  },
+  "body": {
+   "en": "The city of Mirabar stands in a river valley south of the Spine of the World, its walls enclosing a human town above extensive dwarven delvings. Ore from the surrounding mines is smelted and worked here and carried by caravan and barge toward Luskan and the coast.\n\nMirabar is wealthy and cautious. Its fortunes rest on the mines and on keeping its trade roads open, and its people have long had to balance the interests of the human Marchion, the dwarven mining council and the city's powerful neighbours.",
+   "zh": "米拉巴城坐落在世界之脊以南的河谷中，城墙之内是人类城镇，其下则是广阔的矮人坑道。周边矿山的矿石在这里冶炼加工，再经商队与驳船运往路斯坎与沿海地区。\n\n米拉巴富有而谨慎。它的命运系于矿山与贸易道路的畅通，城民长久以来必须在人类边境侯、矮人矿业议会与强邻之间权衡利益。"
+  },
+  "sources": [
+   "frcs-2001",
+   "scag-2015"
+  ]
+ },
+ "heartlands": {
+  "summary": {
+   "en": "The central lands of Faerûn around the Dragon Reach and the Moonsea: Cormyr, the Dalelands, Sembia, Cormanthor and the cities of the Moonsea.",
+   "zh": "费伦中部、环绕龙湾与月海的地区：科米尔、谷地、森比亚、寇曼索尔以及月海诸城。"
+  },
+  "body": {
+   "en": "In this atlas the Central Heartlands are the lands around the western Sea of Fallen Stars, the Dragon Reach and the Moonsea. Cormyr, the Forest Kingdom, lies to the west; the farming Dalelands and the great forest of Cormanthor, with the ruins of Myth Drannor, lie north of the Dragon Reach; the merchant realm of Sembia lies along its southern coast; and the walled cities of the Moonsea — Hillsfar, Mulmaster, Phlan and Zhentil Keep — lie farther north.\n\nMany of the setting's best-known stories take place here. The region is settled and rich, but its forests, ruins and the ambitions of its powers keep it far from peaceful.",
+   "zh": "本图集中的“中部腹地”指环绕坠星海西部、龙湾与月海的地区。西面是“森林王国”科米尔；龙湾以北是务农的谷地与寇曼索尔大森林（迈斯·卓诺的废墟即在其中）；沿南岸是商人之国森比亚；更北则是月海的设防城市——山丘远城、穆尔马斯特、弗兰与真提尔堡。\n\n设定中许多最著名的故事发生在这里。这一地区富庶而定居已久，但其森林、废墟与各方势力的野心使它远谈不上太平。"
+  },
+  "sources": [
+   "frcs-2001",
+   "frcs-1987"
+  ]
+ },
+ "anauroch": {
+  "summary": {
+   "en": "Anauroch, the Great Desert, stretches north of Cormyr and the Dales over the land where the empire of Netheril once stood.",
+   "zh": "阿纳乌罗克大沙漠横亘于科米尔与谷地以北，覆盖着昔日耐瑟瑞尔帝国所在的土地。"
+  },
+  "body": {
+   "en": "Anauroch is the great desert of northern Faerûn, between the Silver Marches and the Moonsea and north of Cormyr. It is not one landscape but several: sand seas in the south, stony barrens, and in the far north the glaciers of the High Ice.\n\nThe desert covers the heartland of ancient Netheril. When the Netherese empire fell in −339 DR its lands withered, and the desert has grown since; ruins of Netherese cities lie beneath it. The Bedine nomads live in its deserts, and in the late 1300s DR the returned Netherese city of Shade made Anauroch the centre of its ambitions.",
+   "zh": "阿纳乌罗克是费伦北部的大沙漠，位于银色边境与月海之间、科米尔以北。它并非单一地貌：南部是沙海，中部是石质荒原，最北端则是高冰原的冰川。\n\n沙漠覆盖了古耐瑟瑞尔的腹地。耐瑟瑞尔帝国于 DR −339 年陨落后，其土地日渐枯萎，沙漠此后不断扩张；耐瑟瑞尔城市的遗迹埋藏其下。贝丁游牧民生活在沙漠中；在 DR 1300 年代后期，归来的耐瑟瑞尔浮空城夏德以阿纳乌罗克为其野心的中心。"
+  },
+  "sources": [
+   "frcs-2001",
+   "ghr-2007"
+  ]
+ },
+ "high-ice": {
+  "summary": {
+   "en": "The High Ice is the glaciated northern part of Anauroch, a plateau of ice between the Great Desert and the Great Glacier.",
+   "zh": "高冰原是阿纳乌罗克北部的冰川地带，一片介于大沙漠与大冰川之间的冰原高地。"
+  },
+  "body": {
+   "en": "The High Ice is the northernmost part of Anauroch: a high, wind-scoured sheet of ice that covers the desert's northern reaches. It is counted as part of the Great Desert rather than as a separate land, and it is among the emptiest places in Faerûn.\n\nFew people cross it. Its importance in the setting lies in what it covers — parts of the old Netherese lands — and in its role as the cold northern wall of Anauroch.",
+   "zh": "高冰原是阿纳乌罗克最北的部分：一片覆盖沙漠北部、被狂风侵蚀的高海拔冰盖。它被视为大沙漠的一部分而非独立地区，是费伦最荒凉的地方之一。\n\n极少有人穿越这里。它在设定中的意义在于它所覆盖的东西——部分古耐瑟瑞尔领土——以及它作为阿纳乌罗克北方寒冷屏障的地位。"
+  },
+  "sources": [
+   "frcs-2001"
+  ]
+ },
+ "mezro": {
+  "summary": {
+   "en": "Mezro is a fabled city of Chult's interior, long hidden in the jungle and associated with its immortal guardians, the barae.",
+   "zh": "梅兹罗是丘尔特内陆的一座传奇城市，长久隐于丛林之中，与其不朽的守护者“巴雷”（barae）相关联。"
+  },
+  "body": {
+   "en": "Mezro is a city deep in the jungles of Chult, not a coastal town. In the setting's lore it was protected by the barae, immortal champions of the god Ubtao, and for long periods it was hidden from the outside world.\n\nIts fate differs between eras of the setting's history: it was devastated and lost in the upheavals of the Spellplague, and later material treats its ruins as part of Chult's mysteries. Travellers entering Chult now usually start from Port Nyanzaru on the north coast.",
+   "zh": "梅兹罗位于丘尔特丛林深处，并非沿海城镇。设定中它由巴雷守护——神祇乌布陶（Ubtao）的不朽勇士——并曾长期与外界隔绝。\n\n它的命运在设定史的不同时期各有不同：在魔法瘟疫的剧变中遭到毁坏并失落，后来的资料把它的废墟当作丘尔特诸多谜团之一。如今进入丘尔特的旅人通常从北岸的尼安扎鲁港出发。"
+  },
+  "sources": [
+   "toa-2017",
+   "frcs-2001"
+  ]
+ },
+ "vilhon": {
+  "summary": {
+   "en": "The lands around the Vilhon Reach and the Dragon Coast, the south-western arms of the Sea of Fallen Stars: Chondath, Turmish, Hlondeth and Westgate.",
+   "zh": "环绕维尔洪湾与龙海岸——坠星海西南臂——的地区：琼达斯、图尔米什、赫隆德斯与西门城。"
+  },
+  "body": {
+   "en": "The Vilhon Reach is a long south-western arm of the Sea of Fallen Stars, and the Dragon Coast is the shore west of it, ending at the port of Westgate. Together they form a crowded, commercial region of city-states and small realms on the inner sea's southern side.\n\nChondath and the great Chondalwood forest lie on the Reach's southern shore; the serpent-haunted city of Hlondeth on its north; Turmish to the east along the sea. The region trades by ship across the Sea of Fallen Stars and has a long history of rivalry among its cities.",
+   "zh": "维尔洪湾是坠星海伸向西南的狭长海湾，龙海岸则是其西面的海岸，止于西门城港口。二者共同构成内海南侧一个城邦与小国林立、商业繁忙的地区。\n\n琼达斯与广阔的琼达尔森林位于海湾南岸；与蛇族渊源深厚的赫隆德斯城在北岸；图尔米什则在东面沿海。这一地区通过坠星海的航运往来贸易，各城之间相互竞争的历史由来已久。"
+  },
+  "sources": [
+   "frcs-2001"
+  ]
+ },
+ "selgaunt": {
+  "summary": {
+   "en": "Selgaunt is Sembia's largest and richest port, a city of merchant houses on the northern shore of the Sea of Fallen Stars.",
+   "zh": "塞尔冈特是森比亚最大、最富有的港口，一座位于坠星海北岸、由商行主导的城市。"
+  },
+  "body": {
+   "en": "Selgaunt is a port of Sembia on the northern coast of the Sea of Fallen Stars, east of Saerloon. It is the realm's wealthiest city and its greatest harbour, though not its capital: Sembia was long governed from Ordulin, inland.\n\nThe city is famous for its merchant nobility — old trading families whose rivalries, alliances and display of wealth define its life. Ships from across the inner sea trade at its docks, and the politics of its houses often decide the politics of Sembia itself. Its rulers and the realm's later fortunes differ between eras of the setting.",
+   "zh": "塞尔冈特是森比亚的港口，位于坠星海北岸、赛尔隆（Saerloon）以东。它是该国最富有的城市与最大的港口，但并非首都：森比亚长期以内陆的奥杜林为治所。\n\n这座城市以商人贵族闻名——古老的贸易家族之间的竞争、结盟与炫富构成了它的日常。来自内海各地的船只在其码头交易，各家族的政治往往左右整个森比亚的政局。其统治者与森比亚后来的命运在设定的不同时期各有不同。"
+  },
+  "sources": [
+   "frcs-2001",
+   "frcs-1987"
+  ]
+ },
+ "ordulin": {
+  "summary": {
+   "en": "Ordulin is the inland capital of Sembia, seat of the realm's government in the classic sourcebooks.",
+   "zh": "奥杜林是森比亚的内陆首都，在经典设定集中是该国政府所在地。"
+  },
+  "body": {
+   "en": "Ordulin stands in the interior of Sembia, on the road between the realm's coast and the northern woods, and in the classic sourcebooks it is Sembia's capital, where the realm's ruler and council sit. Sembia's wealth comes from its ports, above all Selgaunt, but its government was conducted from here.\n\nLike the rest of Sembia, the city is shaped by merchant power: trading houses, guilds and their rivalries weigh as much as any office. Sembia's later history, after the Spellplague, changed the realm's government, and this entry keeps to the earlier picture.",
+   "zh": "奥杜林位于森比亚内陆，处在沿海与北方森林之间的道路上；在经典设定集中它是森比亚的首都，统治者与议会驻于此地。森比亚的财富来自港口，首推塞尔冈特，但政务在这里处理。\n\n与森比亚其他地方一样，这座城市由商人势力塑造：商行、行会及其竞争的分量不亚于任何官职。魔法瘟疫之后森比亚的历史改变了其政体，本条目只写此前的情形。"
+  },
+  "sources": [
+   "frcs-2001",
+   "frcs-1987"
+  ]
+ }
+}
