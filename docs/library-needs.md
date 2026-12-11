@@ -1,21 +1,76 @@
-# Library needs (Orbcraft 0.15.9)
+# Library needs
 
-What the site had to write itself because the library has no equivalent. Each is a minimal site-side version.
+## Orbcraft 0.17.0 adoption (2026-12-11)
 
-1. **Partition from seeds within a mask.** `scripts/build-map.ts` makes the region partition as the union of Voronoi
-   cells of each region's seed points, cut by a land or water mask (d3-delaunay + polygon-clipping), then hands it to
-   `snapRegionLayer`, `checkRegionTopology` and `refineRegionLayer`. A library `seededPartition({mask, seeds})` that
-   returns a checked `RegionLayer` would let a site author a world as seeds and a coastline. (Stellaris and Arda each
-   have their own variant of this.)
-2. **Day-level fictional calendars.** `TimeSystem` calendars count years (`year-count`, `scaled`). The Calendar of
-   Harptos (months of three tendays, intercalary festival days, a leap day every fourth year) is
-   `src/calendar/harptos.ts`. A `kind: 'days'` calendar (months, intercalary days, leap rule) under a year-count
-   calendar would cover Harptos, Tamrielic and similar settings.
-3. **Plane frame defined as a projection of its parent.** The Faerûn plane is the azimuthal equidistant projection of
-   Toril about an anchor (`src/world/frames.ts`, using `sphereDestination`). `WorldFrame.parent` holds only a position;
-   a `parent.projection` (id and centre) plus `frameToParent` / `parentToFrame` would make nested frames convertible.
-4. **Point labels with collision.** The map places settlement labels with its own box test; `drawMapPoints` has no
-   label collision and `RegionPaintStyle.labelKeepOut` takes fixed rectangles, not the boxes of point labels drawn in
-   the same frame. A shared label budget for region and point labels would avoid overlaps between the two.
-5. **A Lighthouse-style measurement helper.** Every site has its own throttled browser script
-   (`scripts/perf/measure.ts` here); a shared one in `/bundler` or a tools package would keep numbers comparable.
+The site moved from 0.15.9 to 0.17.0. Every capability added in 0.16.0 and 0.17.0, and what the site does with it:
+
+| Capability | Here |
+| --- | --- |
+| `seedPartition` (`/content/seeds`, 0.16) with mask steps (0.17) | **Adopted.** `scripts/build-map.ts`: one call (water mask = ocean − islands + inland seas, land = the rest) replaces d3-delaunay, polygon-clipping and `snapRegionLayer`; geometry identical vertex for vertex. |
+| `EncodeOptions.verify` + `roundingGuard` (`/content/repair`) | **Adopted** on the atlas encoding (bytes unchanged: rounding breaks nothing today). |
+| `FrameLink` `local-plane`, `frameToParent` / `frameConverter` (`/content/frames`) | **Adopted.** The Faerûn frame declares its azimuthal equidistant link; `faerunToToril` is `frameToParent` rounded to 6 decimals. |
+| `transformRegionLayer` (`/content/transform`) | **Adopted** for moving the refined partition onto Toril (bytes unchanged). |
+| Day calendars (`/content/days`) | **Adopted.** `src/calendar/harptos.ts` is a thin adapter over `createDayCalendar` (same date for every day from −400 to 1600 DR). |
+| `./labels` (`layoutLabels`, region/point/graticule candidates) | **Adopted.** One layout for region, macro-region, place and graticule labels; replaces the painter's labels plus the page's box test. |
+| `./overlays/pick` (`pickFirst`, `pointPicker`, `regionPicker`) | **Adopted** for clicks on the map. |
+| `./site` / `orbcraft-site` (vercel.json, precompress, checks, serve, smoke) | **Adopted** (`site.config.mjs`); five site scripts deleted. `.bin` now Brotli through the same rewrites (gzip plugin and DecompressionStream deleted). |
+| `./perf` / `orbcraft-phone-perf` (0.16) | **Adopted** for measuring (replaces `scripts/perf/measure.ts`). |
+| `./content/model`: `modelProfile`, `Placement`, `shape: 'schematic'` | **Adopted.** Composed into the world; Realmspace is a schematic frame; every map position carries `placement: {basis: 'inferred'}`. |
+| `textPolicy` names-only, `ClaimLink.locator`, `NameRecord.verification`, ordinal and relative ages, `realm`, `PlaceRef.level` | Not applicable: the site carries prose; sources are cited by title without page references yet (locators would fit once entries cite chapters); Chinese names are editorial (standing), not unverified official names; every date is a DR year; no realm or stacked places. |
+| `nestingTree` / `nestedLayout` | Not applicable: the Realmspace diagram draws orbits by rank, not a nesting. |
+| `/view/interact` (`mountCameraView`, inertia, animated moves) | Not adopted: the page has no gesture code of its own (`mountMapView` is the library's and unchanged to the byte). Candidate for a later round (inertia, `fit` to a region on focus). |
+| `fitCamera` (0.16) | Not adopted yet: the page's `fitZoom` is two lines tuned to the Faerûn extent; `fitCamera` with the frame's extent would do the same. |
+| `/content/levels` (coarse and full files) | Not adopted: the atlas is one 71 KB file, 39 KB with Brotli on the wire; the map's first frame is at LCP + 0.3 s (performance.md). A coarse level would be the next step if that gap matters. |
+| `borderClasses` | Not adopted: all borders share one pen by design; sea-to-sea borders could be lightened later. |
+| `/raster` Worker rendering | Not adopted: main-thread blocking time on the map is low (performance.md). |
+| `splitLayerAtAntimeridian` / `caps: 'd3'`, `windForSphere`, `ringWinding` change, `sphereSurface` | Not applicable: Faerûn is far from ±180° and the poles; refinement happens in the plane. |
+| `featurePaths` winding change (0.16) | No effect: the page passes only the Sphere and lines to `featurePaths`. |
+| `nearestRegion`, `unionRegions`, shapefile, contours, `locateOnSphere`, `outlineContentPack({datings})` | Not applicable today. `locateOnSphere` could later place cities from the sourcebooks' distance statements instead of hand-written coordinates. |
+
+## Open (generic needs, after 0.17.0)
+
+1. **Topology arcs independent of ring start.** `buildRegionTopology` cuts an arc where a ring starts even when that
+   point is no junction, so the same partition gives different arcs (and bytes) depending on where each ring begins:
+   `seedPartition`'s rings gave 312 arcs where polygon-clipping's gave 284 for identical geometry. Arcs should break only
+   at junctions (vertices with three or more regions, or a change of neighbour). The site keeps a small ring-reordering
+   helper in `scripts/build-map.ts` until then.
+2. **Label generators should accept d3's `GeoProjection` type.** `LabelProjection.stream` is typed `(sink: object) =>
+   {point}`, which TypeScript does not accept from `GeoProjection` (`(stream: GeoStream) => GeoStream`); every page
+   casts the projection. The type should take a d3 projection as it is.
+3. **More places for a region label.** `regionLabelCandidates` gives one candidate per anchor (pole, centroid, parts),
+   so a name loses to a city marker on its pole. The map adds nudged copies (a line above/below, a third to either
+   side) through the candidates extension point; an option (`offsets` or `spread`) on the generator would serve every
+   atlas.
+4. **Region painters as label sources.** A page that wants one layout must rebuild what the painter knows (which
+   regions are drawn at this depth, their names and font). A `painter.labelRequests(projection, {label, font})`
+   returning `LabelRequest`s would let pages mix painter labels into `layoutLabels` without that bookkeeping.
+5. **First-screen budget in the site kit.** `orbcraft-site` has no `size` command; the site keeps
+   `scripts/first-screen-size.ts` (entry, static imports, the route's preloaded chunks, Brotli 11, budget). A budget
+   over Vite's manifest per route belongs in `./site`.
+6. **Route preloads as a bundler plugin.** `vite.config.ts` writes an inline script that starts each route's chunks
+   and data (atlas, outline) as preloads before the shell runs. Several sites do the same by hand; `/bundler` could
+   offer `routePreload({routes, data})`.
+7. **Interaction timings in `./perf`.** `measurePages` gives load metrics only; wheel zoom, projection switch and click
+   latency under the phone preset were measured with a page-specific script. An `interactions` hook (steps run after
+   the mark, timed to the next painted frame) would make these comparable across sites.
+8. **`orbcraft-phone-perf` through vercel.json.** The command serves `--dist` with plain static rules; measuring a build
+   as deployed (Brotli copies, rewrites) needs `serveVercel` from a script. A `--site` flag (serve by
+   `site.config.mjs`) would close the gap.
+9. **`transformRegionLayer` without densification.** `maxSegment` is required; a layer that is already dense passes
+   `Infinity`. It should be optional (no densification when omitted).
+10. **A year's slots from a day calendar.** The calendar page needs the year's slots with their first day (to lay out
+    months and festivals); `src/calendar/harptos.ts` derives them with `slotDays` and `dayNumber`. A
+    `calendar.yearSlots(year)` would remove that adapter.
+11. **Faster graticule label requests.** `graticuleLabelRequests` costs about 2.3 ms a frame on this map against
+    0.09 ms for `graticuleLabels` (Bun; four times that on a phone): it projects every point of every line through the
+    d3 stream to find edge crossings and samples. The map feeds it a precision-5 copy of the graticule while the camera
+    moves. Edge crossings found on a coarse pass and refined only near the canvas edges would make the full lines
+    affordable per frame.
+12. **Placements on the page.** No React component shows `Placement` (or locators); entries show the map claim as
+    text. A small `PlacementNote` in `./react/content` would make the basis visible wherever a position is shown.
+
+## Met since the first version
+
+The first version's five needs are met by the library: seeded partition within a mask (0.16 `seedPartition`, 0.17 mask
+steps), day-level calendars (0.16 `/content/days`), a plane frame defined as a projection of its parent (0.16
+`FrameLink`), point and region labels in one budget (0.17 `./labels`), and a shared phone measurement (0.16 `./perf`).
