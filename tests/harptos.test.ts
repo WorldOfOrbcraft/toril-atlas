@@ -1,5 +1,7 @@
 import { expect, test } from 'bun:test'
-import { dateOfDay, dayOfDate, daysInYear, yearLayout } from '../src/calendar/harptos'
+import { dayToAxis } from '@dajiaohuang/orbcraft/content/days'
+import { dateOfDay, dayOfDate, daysInYear, harptos, yearLayout } from '../src/calendar/harptos'
+import { drToAxis } from '../src/world/world'
 
 test('a common year has 365 days, a Shieldmeet year 366', () => {
   expect(daysInYear(1491)).toBe(365)
@@ -24,4 +26,7 @@ test('the last day is 30 Nightal and every day round-trips', () => {
     expect(months).toBe(360)
   }
   expect(yearLayout(1491).filter(s => s.kind === 'festival')).toHaveLength(5)
+})
+test('days sit on the Dale Reckoning axis', () => {
+  for (const year of [-5, 0, 1372, 1492]) expect(dayToAxis(harptos, harptos.yearStart(year))).toBe(drToAxis(year))
 })
