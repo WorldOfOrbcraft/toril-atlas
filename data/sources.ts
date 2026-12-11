@@ -12,6 +12,5 @@ export const SOURCES: SourceRecord[] = [
   { id: 'bgdia-2019', title: 'Baldur’s Gate: Descent into Avernus', publisher: 'Wizards of the Coast', year: 2019 },
   { id: 'realmspace-1991', title: 'Realmspace (Spelljammer accessory)', publisher: 'TSR', year: 1991 },
   { id: 'sjaais-2022', title: 'Spelljammer: Adventures in Space', publisher: 'Wizards of the Coast', year: 2022 },
-  { id: 'fr-wiki', title: 'Forgotten Realms Wiki', publisher: 'Fandom (fan wiki)', url: 'https://forgottenrealms.fandom.com/', accessed: '2026-12-11' },
 ]
 export const SOURCE_IDS = new Set(SOURCES.map(source => source.id))

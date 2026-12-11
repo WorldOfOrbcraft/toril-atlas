@@ -6,6 +6,12 @@ Checked on 2026-12-11 before any content was written.
 
 - **Wizards of the Coast Fan Content Policy** — https://company.wizards.com/en/legal/fancontentpolicy
   (accessed 2026-12-11; the page says "Last Updated: November 15, 2017"; the FAQ is on the same page).
+  robots.txt: https://company.wizards.com/robots.txt, checked 2026-12-11 — allowed: `User-agent: *` with an empty
+  `Disallow:`, no rule for ClaudeBot or any other AI agent and no `ai-train` signal. This policy page is the only
+  page the site's editors fetched; the setting sources are books cited by title (data/sources.ts), not fetched.
+- **Forgotten Realms Wiki** (Fandom) — https://forgottenrealms.fandom.com/robots.txt, checked 2026-12-11:
+  unreadable (HTTP 403, an automated-client challenge). Not bypassed and not used: the wiki was listed as a source in
+  the first version but no claim cited it; it is removed from data/sources.ts and is not to be fetched.
 
 Key terms (short quotes):
 
@@ -48,5 +54,5 @@ fan writing; the About page discloses that entries were drafted with AI writing 
 
 ## Other material
 
-- Orbcraft (vendor/dajiaohuang-orbcraft-0.15.9.tgz, sha256 c7e86372…6fb) — the WorldOfOrbcraft library.
+- Orbcraft (vendor/dajiaohuang-orbcraft-0.17.0.tgz, sha256 3259a8fb…3351) — the WorldOfOrbcraft library.
 - Fonts: system fonts only.
