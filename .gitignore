@@ -9,3 +9,4 @@ public/content/
 content-drafts/_raw/
 perf/results/*.tmp.json
 content-drafts/*.json
+.local/
