@@ -1,7 +1,7 @@
 // The three nested frames of the atlas, outermost first. Only their nesting comes from the setting; every number
 // here is an editorial choice, stated in docs/licensing.md and on the About page.
 import type { WorldFrame } from '@dajiaohuang/orbcraft/content'
-import { sphereDestination } from '@dajiaohuang/orbcraft/geodesy'
+import { frameToParent } from '@dajiaohuang/orbcraft/content/frames'
 
 /**
  * Toril's radius. The sourcebooks describe Toril as an Earth-like world without one agreed figure, so the atlas
@@ -26,16 +26,19 @@ export const frames: WorldFrame[] = [
   },
   {
     id: 'faerun', label: { en: 'Faerûn regional plane (hundreds of miles)', zh: '费伦区域平面（百英里）' }, shape: 'plane', unit: '100 mi',
-    nature: 'editorial', extent: [-11.5, -19, 24.5, 9.5], parent: { frame: 'toril', position: [...FAERUN_ON_TORIL] },
+    nature: 'editorial', extent: [-11.5, -19, 24.5, 9.5],
+    parent: {
+      frame: 'toril', position: [...FAERUN_ON_TORIL],
+      link: { kind: 'local-plane', projection: 'azimuthal-equidistant', center: [...FAERUN_ON_TORIL], origin: [...FAERUN_ANCHOR], metresPerUnit: FAERUN_UNIT_M },
+    },
   },
 ]
 
-/** A point of the Faerûn plane on Toril: azimuthal equidistant about FAERUN_ANCHOR (distance and bearing kept from it). */
-export function faerunToToril([x, y]: readonly [number, number]): [number, number] {
-  const dx = x - FAERUN_ANCHOR[0], dy = y - FAERUN_ANCHOR[1]
-  const distance = Math.hypot(dx, dy) * FAERUN_UNIT_M
-  if (distance === 0) return [FAERUN_ON_TORIL[0], FAERUN_ON_TORIL[1]]
-  const bearing = Math.atan2(dx, dy) * 180 / Math.PI
-  const [lon, lat] = sphereDestination([FAERUN_ON_TORIL[0], FAERUN_ON_TORIL[1]], bearing, distance, TORIL_RADIUS_M)
+/**
+ * A point of the Faerûn plane on Toril (the frame's `local-plane` link: azimuthal equidistant about FAERUN_ANCHOR, so
+ * distance and bearing are kept from it), rounded to 6 decimals (about 0.1 m) as the atlas stores positions.
+ */
+export function faerunToToril(point: readonly [number, number]): [number, number] {
+  const [lon, lat] = frameToParent(frames[2], frames[1], [point[0], point[1]])!
   return [Number(lon.toFixed(6)), Number(lat.toFixed(6))]
 }
