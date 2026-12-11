@@ -1,0 +1,780 @@
+{
+ "totals": {
+  "sources": 11,
+  "claims": 185,
+  "claimLinks": 276,
+  "entities": 185,
+  "entities:macro-region": 12,
+  "entities:region": 73,
+  "entities:sea": 12,
+  "entities:metropolis": 4,
+  "entities:city": 39,
+  "entities:town": 10,
+  "entities:fortress": 3,
+  "entities:landmark": 1,
+  "entities:ruin": 1,
+  "entities:sphere": 1,
+  "entities:star": 1,
+  "entities:planet": 8,
+  "entities:moon": 1,
+  "entities:asteroids": 1,
+  "entities:calendar-month": 12,
+  "entities:festival": 6,
+  "relations": 141,
+  "events": 15,
+  "eventPhases": 0,
+  "dispersals": 0,
+  "legs": 0,
+  "trees": 0,
+  "lineageNodes": 0,
+  "scales": 0,
+  "chronoUnits": 0,
+  "regionLayers": 0,
+  "regions": 0,
+  "regionAssignments": 0,
+  "frames": 3,
+  "ephemerides": 0
+ },
+ "coverage": [
+  {
+   "metric": "entities.name.en",
+   "have": 185,
+   "of": 185
+  },
+  {
+   "metric": "entities.name.zh",
+   "have": 185,
+   "of": 185
+  },
+  {
+   "metric": "entities.summary.en",
+   "have": 185,
+   "of": 185
+  },
+  {
+   "metric": "entities.summary.zh",
+   "have": 185,
+   "of": 185
+  },
+  {
+   "metric": "entities.body.en",
+   "have": 167,
+   "of": 185
+  },
+  {
+   "metric": "entities.body.zh",
+   "have": 167,
+   "of": 185
+  },
+  {
+   "metric": "entities.names",
+   "have": 185,
+   "of": 185
+  },
+  {
+   "metric": "entities.name.en.recorded",
+   "have": 185,
+   "of": 185
+  },
+  {
+   "metric": "entities.name.zh.recorded",
+   "have": 185,
+   "of": 185
+  },
+  {
+   "metric": "events.title.en",
+   "have": 15,
+   "of": 15
+  },
+  {
+   "metric": "events.title.zh",
+   "have": 15,
+   "of": 15
+  },
+  {
+   "metric": "events.summary.en",
+   "have": 15,
+   "of": 15
+  },
+  {
+   "metric": "events.summary.zh",
+   "have": 15,
+   "of": 15
+  },
+  {
+   "metric": "dispersals.title.en",
+   "have": 0,
+   "of": 0
+  },
+  {
+   "metric": "dispersals.title.zh",
+   "have": 0,
+   "of": 0
+  },
+  {
+   "metric": "trees.title.en",
+   "have": 0,
+   "of": 0
+  },
+  {
+   "metric": "trees.title.zh",
+   "have": 0,
+   "of": 0
+  },
+  {
+   "metric": "lineageNodes.name.en",
+   "have": 0,
+   "of": 0
+  },
+  {
+   "metric": "lineageNodes.name.zh",
+   "have": 0,
+   "of": 0
+  },
+  {
+   "metric": "regionLayers.title.en",
+   "have": 0,
+   "of": 0
+  },
+  {
+   "metric": "regionLayers.title.zh",
+   "have": 0,
+   "of": 0
+  },
+  {
+   "metric": "regions.name.en",
+   "have": 0,
+   "of": 0
+  },
+  {
+   "metric": "regions.name.zh",
+   "have": 0,
+   "of": 0
+  },
+  {
+   "metric": "claims.statement.en",
+   "have": 185,
+   "of": 185
+  },
+  {
+   "metric": "claims.statement.zh",
+   "have": 185,
+   "of": 185
+  },
+  {
+   "metric": "entities.body",
+   "have": 167,
+   "of": 185
+  },
+  {
+   "metric": "entities.claims",
+   "have": 185,
+   "of": 185
+  },
+  {
+   "metric": "events.claims",
+   "have": 15,
+   "of": 15
+  },
+  {
+   "metric": "dispersals.claims",
+   "have": 0,
+   "of": 0
+  },
+  {
+   "metric": "relations.claims",
+   "have": 10,
+   "of": 141
+  },
+  {
+   "metric": "regionLayers.claims",
+   "have": 0,
+   "of": 0
+  },
+  {
+   "metric": "regionAssignments.claims",
+   "have": 0,
+   "of": 0
+  },
+  {
+   "metric": "lineageNodes.claims",
+   "have": 0,
+   "of": 0
+  },
+  {
+   "metric": "claims.located",
+   "have": 0,
+   "of": 185
+  },
+  {
+   "metric": "sources.cited",
+   "have": 9,
+   "of": 11
+  },
+  {
+   "metric": "claims.used",
+   "have": 185,
+   "of": 185
+  }
+ ],
+ "issues": [
+  {
+   "code": "unused-source",
+   "severity": "warning",
+   "path": "sources/fcp",
+   "message": "source fcp is cited by no claim"
+  },
+  {
+   "code": "unused-source",
+   "severity": "warning",
+   "path": "sources/fr-wiki",
+   "message": "source fr-wiki is cited by no claim"
+  },
+  {
+   "code": "dangling-ref",
+   "severity": "warning",
+   "ref": "map",
+   "path": "claims/claim-map-editorial",
+   "message": "subject map is not defined in this pack"
+  },
+  {
+   "code": "dangling-ref",
+   "severity": "warning",
+   "ref": "calendar",
+   "path": "claims/claim-harptos",
+   "message": "subject calendar is not defined in this pack"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "north",
+   "path": "entities/north/names/1",
+   "message": "\"北地\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "heartlands",
+   "path": "entities/heartlands/names/1",
+   "message": "\"中部腹地\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "cold-lands",
+   "path": "entities/cold-lands/names/1",
+   "message": "\"寒冷之地\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "unapproachable-east",
+   "path": "entities/unapproachable-east/names/1",
+   "message": "\"难近东方\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "old-empires",
+   "path": "entities/old-empires/names/1",
+   "message": "\"古帝国\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "vilhon",
+   "path": "entities/vilhon/names/1",
+   "message": "\"维尔洪湾与龙海岸\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "lands-of-intrigue",
+   "path": "entities/lands-of-intrigue/names/1",
+   "message": "\"阴谋之地\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "shining-south",
+   "path": "entities/shining-south/names/1",
+   "message": "\"闪耀南方\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "south-shore",
+   "path": "entities/south-shore/names/1",
+   "message": "\"丘尔特与闪耀海南岸\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "far-east",
+   "path": "entities/far-east/names/1",
+   "message": "\"游牧大地与远东边陲\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "isles",
+   "path": "entities/isles/names/1",
+   "message": "\"西洋诸岛\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "reghed-glacier",
+   "path": "entities/reghed-glacier/names/1",
+   "message": "\"雷赫德冰川\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "mirabar",
+   "path": "entities/mirabar/names/1",
+   "message": "\"米拉巴\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "dessarin-valley",
+   "path": "entities/dessarin-valley/names/1",
+   "message": "\"德萨林河谷\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "evermoors",
+   "path": "entities/evermoors/names/1",
+   "message": "\"永恒沼原\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "silver-marches",
+   "path": "entities/silver-marches/names/1",
+   "message": "\"银色边境\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "high-ice",
+   "path": "entities/high-ice/names/1",
+   "message": "\"高冰原\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "delimbiyr-vale",
+   "path": "entities/delimbiyr-vale/names/1",
+   "message": "\"德林比尔河谷\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "high-moor",
+   "path": "entities/high-moor/names/1",
+   "message": "\"高沼\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "elturgard",
+   "path": "entities/elturgard/names/1",
+   "message": "\"埃尔图加德\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "western-heartlands",
+   "path": "entities/western-heartlands/names/1",
+   "message": "\"西部腹地\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "dalelands",
+   "path": "entities/dalelands/names/1",
+   "message": "\"谷地\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "cormanthor",
+   "path": "entities/cormanthor/names/1",
+   "message": "\"寇曼索尔森林\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "sembia",
+   "path": "entities/sembia/names/1",
+   "message": "\"森比亚\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "hillsfar",
+   "path": "entities/hillsfar/names/1",
+   "message": "\"山丘远城\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "moonsea-north",
+   "path": "entities/moonsea-north/names/1",
+   "message": "\"月海北岸\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "mulmaster",
+   "path": "entities/mulmaster/names/1",
+   "message": "\"穆尔马斯特\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "the-vast",
+   "path": "entities/the-vast/names/1",
+   "message": "\"大荒原\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "vaasa",
+   "path": "entities/vaasa/names/1",
+   "message": "\"瓦萨\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "damara",
+   "path": "entities/damara/names/1",
+   "message": "\"达马拉\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "narfell",
+   "path": "entities/narfell/names/1",
+   "message": "\"纳费尔\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "great-glacier",
+   "path": "entities/great-glacier/names/1",
+   "message": "\"大冰川\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "impiltur",
+   "path": "entities/impiltur/names/1",
+   "message": "\"因皮尔图尔\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "great-dale",
+   "path": "entities/great-dale/names/1",
+   "message": "\"大谷地\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "thesk",
+   "path": "entities/thesk/names/1",
+   "message": "\"瑟斯克\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "rashemen",
+   "path": "entities/rashemen/names/1",
+   "message": "\"拉什曼\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "aglarond",
+   "path": "entities/aglarond/names/1",
+   "message": "\"阿格拉隆德\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "mulhorand",
+   "path": "entities/mulhorand/names/1",
+   "message": "\"穆霍兰\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "unther",
+   "path": "entities/unther/names/1",
+   "message": "\"安瑟\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "chessenta",
+   "path": "entities/chessenta/names/1",
+   "message": "\"切森塔\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "dragon-coast",
+   "path": "entities/dragon-coast/names/1",
+   "message": "\"龙海岸\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "vilhon-reach",
+   "path": "entities/vilhon-reach/names/1",
+   "message": "\"维尔洪湾\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "chondath",
+   "path": "entities/chondath/names/1",
+   "message": "\"琼达斯\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "chondalwood",
+   "path": "entities/chondalwood/names/1",
+   "message": "\"琼达尔森林\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "turmish",
+   "path": "entities/turmish/names/1",
+   "message": "\"图尔米什\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "tethyr",
+   "path": "entities/tethyr/names/1",
+   "message": "\"提瑟\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "erlkazar",
+   "path": "entities/erlkazar/names/1",
+   "message": "\"厄尔卡札\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "border-kingdoms",
+   "path": "entities/border-kingdoms/names/1",
+   "message": "\"边境诸国\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "the-shaar",
+   "path": "entities/the-shaar/names/1",
+   "message": "\"沙尔草原\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "halruaa",
+   "path": "entities/halruaa/names/1",
+   "message": "\"哈卢阿\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "dambrath",
+   "path": "entities/dambrath/names/1",
+   "message": "\"丹布拉斯\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "great-rift",
+   "path": "entities/great-rift/names/1",
+   "message": "\"大裂谷\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "luiren",
+   "path": "entities/luiren/names/1",
+   "message": "\"路伊伦\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "veldorn",
+   "path": "entities/veldorn/names/1",
+   "message": "\"维尔多恩\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "estagund",
+   "path": "entities/estagund/names/1",
+   "message": "\"埃斯塔贡德\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "var-the-golden",
+   "path": "entities/var-the-golden/names/1",
+   "message": "\"黄金瓦尔\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "durpar",
+   "path": "entities/durpar/names/1",
+   "message": "\"杜尔帕\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "lapaliiya",
+   "path": "entities/lapaliiya/names/1",
+   "message": "\"拉帕利亚\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "tashalar",
+   "path": "entities/tashalar/names/1",
+   "message": "\"塔沙拉\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "thindol",
+   "path": "entities/thindol/names/1",
+   "message": "\"辛多与萨马拉\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "raurin",
+   "path": "entities/raurin/names/1",
+   "message": "\"劳林沙漠\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "murghom",
+   "path": "entities/murghom/names/1",
+   "message": "\"穆尔戈姆\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "semphar",
+   "path": "entities/semphar/names/1",
+   "message": "\"森法尔\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "hordelands",
+   "path": "entities/hordelands/names/1",
+   "message": "\"游牧大地\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "moonshae-isles",
+   "path": "entities/moonshae-isles/names/1",
+   "message": "\"月影群岛\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "ruathym",
+   "path": "entities/ruathym/names/1",
+   "message": "\"鲁阿西姆\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "mintarn",
+   "path": "entities/mintarn/names/1",
+   "message": "\"明塔恩\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "nelanther-isles",
+   "path": "entities/nelanther-isles/names/1",
+   "message": "\"内兰瑟群岛\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "lantan",
+   "path": "entities/lantan/names/1",
+   "message": "\"兰坦\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "sea-of-moving-ice",
+   "path": "entities/sea-of-moving-ice/names/1",
+   "message": "\"移冰之海\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "sea-of-swords",
+   "path": "entities/sea-of-swords/names/1",
+   "message": "\"剑海\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "trackless-sea",
+   "path": "entities/trackless-sea/names/1",
+   "message": "\"无踪之海\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "shining-sea",
+   "path": "entities/shining-sea/names/1",
+   "message": "\"闪耀海\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "great-sea",
+   "path": "entities/great-sea/names/1",
+   "message": "\"大海\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "lake-of-steam",
+   "path": "entities/lake-of-steam/names/1",
+   "message": "\"蒸汽湖\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "lake-of-dragons",
+   "path": "entities/lake-of-dragons/names/1",
+   "message": "\"龙湖\" (zh-Hans) was coined by the editors"
+  }
+ ]
+}
