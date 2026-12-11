@@ -14,6 +14,7 @@ import {
 } from '@dajiaohuang/orbcraft/content'
 import { roundingGuard } from '@dajiaohuang/orbcraft/content/repair'
 import { seedPartition } from '@dajiaohuang/orbcraft/content/seeds'
+import { transformRegionLayer } from '@dajiaohuang/orbcraft/content/transform'
 import { EXTENT, GROUPS, ISLANDS, LINES, MOONSEA, OCEAN, REGIONS, SEA_OF_FALLEN_STARS, type XY } from '../data/geography'
 import { faerunToToril } from '../src/world/frames'
 import { DETAIL_TOLERANCES } from '../src/map/detail'
@@ -74,14 +75,9 @@ const refined = refineRegionLayer(planeLayer, {
     return kinds.size > 1 || edge.regions.length === 1 ? 0.3 : kinds.has('water') ? 0.05 : 0.16
   },
 })
-const toToril = (shape: Region['geometry']): Region['geometry'] => shape.type === 'Polygon'
-  ? { type: 'Polygon', coordinates: shape.coordinates.map(ring => ring.map(p => faerunToToril(p as unknown as XY))) }
-  : { type: 'MultiPolygon', coordinates: shape.coordinates.map(polygon => polygon.map(ring => ring.map(p => faerunToToril(p as unknown as XY)))) }
-
-const regionLayer: RegionLayer = {
-  ...refined.layer, frame: 'toril',
-  regions: refined.layer.regions.map(region => ({ ...region, geometry: toToril(region.geometry) })),
-}
+// Onto Toril through the frame's link; the refined borders are dense already (maxSegment 0.07 of the plane), so no
+// further points are added on the way.
+const regionLayer: RegionLayer = transformRegionLayer(refined.layer, point => faerunToToril([point[0], point[1]]), { maxSegment: Infinity, layer: { frame: 'toril' } })
 const torilProblems = checkRegionTopology(regionLayer, { tolerance: 1e-9 })
 if (torilProblems.length) throw Error(`build-map: the Toril partition has problems:\n${torilProblems.slice(0, 20).map(p => `${p.region} ${p.kind} ${p.message}`).join('\n')}`)
 
