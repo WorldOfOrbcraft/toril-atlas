@@ -39,25 +39,10 @@ const partition = seedPartition({
 })
 if (partition.empty.length) throw Error(`build-map: no ground inside the cells of ${partition.empty.join(', ')}`)
 const byId = new Map(partition.layer.regions.map(region => [region.id, region]))
-// The order of data/geography.ts (land, then water), names and macro-region from there.
-// Rings as polygon-clipping wrote them before 0.17 (each from its lowest-left vertex; holes and polygons in that
-// order): the topology cuts arcs at ring starts that lie on no junction, so this keeps the arcs and the bytes of the
-// earlier build.
-const lowerLeft = (a: number[], b: number[]) => Math.abs(a[0] - b[0]) > 1e-9 ? a[0] - b[0] : a[1] - b[1]
-const fromLowestLeft = (ring: number[][]) => {
-  const open = ring.slice(0, -1)
-  let k = 0
-  open.forEach((point, i) => { if (lowerLeft(point, open[k]) < 0) k = i })
-  const turned = [...open.slice(k), ...open.slice(0, k)]
-  return [...turned, turned[0]]
-}
-const lowestLeft = (a: number[][], b: number[][]) => lowerLeft(a[0], b[0])
-const ordered = (polygon: number[][][]) => { const rings = polygon.map(fromLowestLeft); return [rings[0], ...rings.slice(1).sort(lowestLeft)] }
-const startLowestLeft = (geometry: Region['geometry']): Region['geometry'] => geometry.type === 'Polygon'
-  ? { type: 'Polygon', coordinates: ordered(geometry.coordinates) }
-  : { type: 'MultiPolygon', coordinates: geometry.coordinates.map(ordered).sort((a, b) => lowestLeft(a[0], b[0])) }
+// The order of data/geography.ts (land, then water), names and macro-region from there. Where a ring starts does not
+// matter: since Orbcraft 0.20 (ringStarts false) the topology cuts arcs at junctions only.
 const planeRegions: Region[] = [...REGIONS.filter(r => r.kind === 'land'), ...REGIONS.filter(r => r.kind === 'water')].map(region => ({
-  id: region.id, name: { en: region.en, zh: region.zh }, attributes: { group: region.group }, kind: region.kind, geometry: startLowestLeft(byId.get(region.id)!.geometry),
+  id: region.id, name: { en: region.en, zh: region.zh }, attributes: { group: region.group }, kind: region.kind, geometry: byId.get(region.id)!.geometry,
 }))
 const planeLayer: RegionLayer = { ...partition.layer, regions: planeRegions }
 const problems = checkRegionTopology(planeLayer, { tolerance: 1e-7 })
@@ -76,8 +61,8 @@ const refined = refineRegionLayer(planeLayer, {
   },
 })
 // Onto Toril through the frame's link; the refined borders are dense already (maxSegment 0.07 of the plane), so no
-// further points are added on the way.
-const regionLayer: RegionLayer = transformRegionLayer(refined.layer, point => faerunToToril([point[0], point[1]]), { maxSegment: Infinity, layer: { frame: 'toril' } })
+// further points are added on the way (no maxSegment).
+const regionLayer: RegionLayer = transformRegionLayer(refined.layer, point => faerunToToril([point[0], point[1]]), { layer: { frame: 'toril' } })
 const torilProblems = checkRegionTopology(regionLayer, { tolerance: 1e-9 })
 if (torilProblems.length) throw Error(`build-map: the Toril partition has problems:\n${torilProblems.slice(0, 20).map(p => `${p.region} ${p.kind} ${p.message}`).join('\n')}`)
 

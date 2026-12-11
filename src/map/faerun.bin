@@ -1,16 +1,8 @@
-ORBT¿j{"format":"orbcraft.regions/v1","tolerance":1e-9,"digits":4,"exact":false,"arcs":284,"layers":[{"id":"regions","title":{"en":"Regions of FaerÃ»n","zh":"è´¹ä¼¦åœ°åŒº"},"frame":"toril","claims":["claim-map-editorial"],"regions":[{"id":"icewind-dale","name":{"en":"Icewind Dale","zh":"å†°é£è°·"},"attributes":{"group":"north"},"kind":"land","type":"Polygon"},{"id":"reghed-glacier","name":{"en":"Reghed Glacier","zh":"é›·èµ«å¾·å†°å·"},"attributes":{"group":"north"},"kind":"land","type":"Polygon"},{"id":"spine-of-the-world","name":{"en":"Spine of the World","zh":"ä¸–ç•Œä¹‹è„Š"},"attributes":{"group":"north"},"kind":"land","type":"Polygon"},{"id":"luskan","name":{"en":"Luskan","zh":"è·¯æ–¯å"},"attributes":{"group":"north"},"kind":"land","type":"Polygon"},{"id":"mirabar","name":{"en":"Mirabar","zh":"ç±³æ‹‰å·´"},"attributes":{"group":"north"},"kind":"land","type":"Polygon"},{"id":"neverwinter","name":{"en":"Neverwinter","zh":"æ— å†¬åŸ"},"attributes":{"group":"north"},"kind":"land","type":"Polygon"},{"id":"waterdeep","name":{"en":"Waterdeep","zh":"æ·±æ°´åŸ"},"attributes":{"group":"north"},"kind":"land","type":"Polygon"},{"id":"dessarin-valley","name":{"en":"Dessarin Valley","zh":"å¾·è¨æ—æ²³è°·"},"attributes":{"group":"north"},"kind":"land","type":"Polygon"},{"id":"high-forest","name":{"en":"High Forest","zh":"é«˜æ£®æ—"},"attributes":{"group":"north"},"kind":"land","type":"Polygon"},{"id":"evermoors","name":{"en":"Evermoors","zh":"æ°¸æ’æ²¼åŸ"},"attributes":{"group":"north"},"kind":"land","type":"Polygon"},{"id":"silver-marches","name":{"en":"Silver Marches","zh":"é“¶è‰²è¾¹å¢ƒ"},"attributes":{"group":"north"},"kind":"land","type":"Polygon"},{"id":"anauroch","name":{"en":"Anauroch","zh":"é˜¿çº³ä¹Œç½—å…‹æ²™æ¼ "},"attributes":{"group":"north"},"kind":"land","type":"Polygon"},{"id":"high-ice","name":{"en":"High Ice","zh":"é«˜å†°åŸ"},"attributes":{"group":"north"},"kind":"land","type":"Polygon"},{"id":"delimbiyr-vale","name":{"en":"Delimbiyr Vale","zh":"å¾·æ—æ¯”å°”æ²³è°·"},"attributes":{"group":"sword-coast"},"kind":"land","type":"Polygon"},{"id":"high-moor","name":{"en":"High Moor","zh":"é«˜æ²¼"},"attributes":{"group":"sword-coast"},"kind":"land","type":"Polygon"},{"id":"baldurs-gate","name":{"en":"Baldurâ€™s Gate & the coast","zh":"åšå¾·ä¹‹é—¨ä¸æµ·å²¸"},"attributes":{"group":"sword-coast"},"kind":"land","type":"Polygon"},{"id":"elturgard","name":{"en":"Elturgard","zh":"åŸƒå°”å›¾åŠ å¾·"},"attributes":{"group":"sword-coast"},"kind":"land","type":"Polygon"},{"id":"western-heartlands","name":{"en":"Western Heartlands","zh":"è¥¿éƒ¨è…¹åœ°"},"attributes":{"group":"sword-coast"},"kind":"land","type":"Polygon"},{"id":"cormyr","name":{"en":"Cormyr","zh":"ç§‘ç±³å°”"},"attributes":{"group":"heartlands"},"kind":"land","type":"Polygon"},{"id":"dalelands","name":{"en":"Dalelands","zh":"è°·åœ°"},"attributes":{"group":"heartlands"},"kind":"land","type":"Polygon"},{"id":"cormanthor","name":{"en":"Cormanthor","zh":"å¯‡æ›¼ç´¢å°”æ£®æ—"},"attributes":{"group":"heartlands"},"kind":"land","type":"Polygon"},{"id":"sembia","name":{"en":"Sembia","zh":"æ£®æ¯”äºš"},"attributes":{"group":"heartlands"},"kind":"land","type":"Polygon"},{"id":"hillsfar","name":{"en":"Hillsfar","zh":"å±±ä¸˜è¿œåŸ"},"attributes":{"group":"heartlands"},"kind":"land","type":"Polygon"},{"id":"zhentil-keep","name":{"en":"Zhentil Keep","zh":"çœŸæå°”å ¡"},"attributes":{"group":"heartlands"},"kind":"land","type":"Polygon"},{"id":"moonsea-north","name":{"en":"Moonsea North","zh":"æœˆæµ·åŒ—å²¸"},"attributes":{"group":"heartlands"},"kind":"land","type":"Polygon"},{"id":"mulmaster","name":{"en":"Mulmaster","zh":"ç©†å°”é©¬æ–¯ç‰¹"},"attributes":{"group":"heartlands"},"kind":"land","type":"Polygon"},{"id":"the-vast","name":{"en":"The Vast","zh":"å¤§è’åŸ"},"attributes":{"group":"heartlands"},"kind":"land","type":"Polygon"},{"id":"vaasa","name":{"en":"Vaasa","zh":"ç“¦è¨"},"attributes":{"group":"cold-lands"},"kind":"land","type":"Polygon"},{"id":"damara","name":{"en":"Damara","zh":"è¾¾é©¬æ‹‰"},"attributes":{"group":"cold-lands"},"kind":"land","type":"Polygon"},{"id":"narfell","name":{"en":"Narfell","zh":"çº³è´¹å°”"},"attributes":{"group":"cold-lands"},"kind":"land","type":"Polygon"},{"id":"great-glacier","name":{"en":"Great Glacier","zh":"å¤§å†°å·"},"attributes":{"group":"cold-lands"},"kind":"land","type":"Polygon"},{"id":"impiltur","name":{"en":"Impiltur","zh":"å› çš®å°”å›¾å°”"},"attributes":{"group":"unapproachable-east"},"kind":"land","type":"Polygon"},{"id":"great-dale","name":{"en":"Great Dale","zh":"å¤§è°·åœ°"},"attributes":{"group":"unapproachable-east"},"kind":"land","type":"Polygon"},{"id":"thesk","name":{"en":"Thesk","zh":"ç‘Ÿæ–¯å…‹"},"attributes":{"group":"unapproachable-east"},"kind":"land","type":"Polygon"},{"id":"rashemen","name":{"en":"Rashemen","zh":"æ‹‰ä»€æ›¼"},"attributes":{"group":"unapproachable-east"},"kind":"land","type":"Polygon"},{"id":"aglarond","name":{"en":"Aglarond","zh":"é˜¿æ ¼æ‹‰éš†å¾·"},"attributes":{"group":"unapproachable-east"},"kind":"land","type":"Polygon"},{"id":"thay","name":{"en":"Thay","zh":"å¡å°”"},"attributes":{"group":"unapproachable-east"},"kind":"land","type":"Polygon"},{"id":"mulhorand","name":{"en":"Mulhorand","zh":"ç©†éœå…°"},"attributes":{"group":"old-empires"},"kind":"land","type":"Polygon"},{"id":"unther","name":{"en":"Unther","zh":"å®‰ç‘Ÿ"},"attributes":{"group":"old-empires"},"kind":"land","type":"Polygon"},{"id":"chessenta","name":{"en":"Chessenta","zh":"åˆ‡æ£®å¡”"},"attributes":{"group":"old-empires"},"kind":"land","type":"Polygon"},{"id":"dragon-coast","name":{"en":"Dragon Coast","zh":"é¾™æµ·å²¸"},"attributes":{"group":"vilhon"},"kind":"land","type":"Polygon"},{"id":"vilhon-reach","name":{"en":"Vilhon Reach","zh":"ç»´å°”æ´ªæ¹¾"},"attributes":{"group":"vilhon"},"kind":"land","type":"Polygon"},{"id":"chondath","name":{"en":"Chondath","zh":"ç¼è¾¾æ–¯"},"attributes":{"group":"vilhon"},"kind":"land","type":"Polygon"},{"id":"chondalwood","name":{"en":"Chondalwood","zh":"ç¼è¾¾å°”æ£®æ—"},"attributes":{"group":"vilhon"},"kind":"land","type":"Polygon"},{"id":"turmish","name":{"en":"Turmish","zh":"å›¾å°”ç±³ä»€"},"attributes":{"group":"vilhon"},"kind":"land","type":"Polygon"},{"id":"amn","name":{"en":"Amn","zh":"å®‰å§†"},"attributes":{"group":"lands-of-intrigue"},"kind":"land","type":"Polygon"},{"id":"tethyr","name":{"en":"Tethyr","zh":"æç‘Ÿ"},"attributes":{"group":"lands-of-intrigue"},"kind":"land","type":"Polygon"},{"id":"erlkazar","name":{"en":"Erlkazar","zh":"å„å°”å¡æœ­"},"attributes":{"group":"lands-of-intrigue"},"kind":"land","type":"Polygon"},{"id":"calimshan","name":{"en":"Calimshan","zh":"å¡æ—çŠ"},"attributes":{"group":"lands-of-intrigue"},"kind":"land","type":"Polygon"},{"id":"border-kingdoms","name":{"en":"Border Kingdoms","zh":"è¾¹å¢ƒè¯¸å›½"},"attributes":{"group":"shining-south"},"kind":"land","type":"Polygon"},{"id":"the-shaar","name":{"en":"The Shaar","zh":"æ²™å°”è‰åŸ"},"attributes":{"group":"shining-south"},"kind":"land","type":"MultiPolygon"},{"id":"halruaa","name":{"en":"Halruaa","zh":"å“ˆå¢é˜¿"},"attributes":{"group":"shining-south"},"kind":"land","type":"Polygon"},{"id":"dambrath","name":{"en":"Dambrath","zh":"ä¸¹å¸ƒæ‹‰æ–¯"},"attributes":{"group":"shining-south"},"kind":"land","type":"Polygon"},{"id":"great-rift","name":{"en":"Great Rift","zh":"å¤§è£‚è°·"},"attributes":{"group":"shining-south"},"kind":"land","type":"Polygon"},{"id":"luiren","name":{"en":"Luiren","zh":"è·¯ä¼Šä¼¦"},"attributes":{"group":"shining-south"},"kind":"land","type":"Polygon"},{"id":"veldorn","name":{"en":"Veldorn","zh":"ç»´å°”å¤šæ©"},"attributes":{"group":"shining-south"},"kind":"land","type":"Polygon"},{"id":"estagund","name":{"en":"Estagund","zh":"åŸƒæ–¯å¡”è´¡å¾·"},"attributes":{"group":"shining-south"},"kind":"land","type":"Polygon"},{"id":"var-the-golden","name":{"en":"Var the Golden","zh":"é»„é‡‘ç“¦å°”"},"attributes":{"group":"shining-south"},"kind":"land","type":"Polygon"},{"id":"durpar","name":{"en":"Durpar","zh":"æœå°”å¸•"},"attributes":{"group":"shining-south"},"kind":"land","type":"Polygon"},{"id":"lapaliiya","name":{"en":"Lapaliiya","zh":"æ‹‰å¸•åˆ©äºš"},"attributes":{"group":"south-shore"},"kind":"land","type":"Polygon"},{"id":"tashalar","name":{"en":"Tashalar","zh":"å¡”æ²™æ‹‰"},"attributes":{"group":"south-shore"},"kind":"land","type":"Polygon"},{"id":"thindol","name":{"en":"Thindol & Samarach","zh":"è¾›å¤šä¸è¨é©¬æ‹‰"},"attributes":{"group":"south-shore"},"kind":"land","type":"Polygon"},{"id":"chult","name":{"en":"Chult","zh":"ä¸˜å°”ç‰¹"},"attributes":{"group":"south-shore"},"kind":"land","type":"Polygon"},{"id":"raurin","name":{"en":"Raurin","zh":"åŠ³æ—æ²™æ¼ "},"attributes":{"group":"far-east"},"kind":"land","type":"Polygon"},{"id":"murghom","name":{"en":"MurghÃ´m","zh":"ç©†å°”æˆˆå§†"},"attributes":{"group":"far-east"},"kind":"land","type":"Polygon"},{"id":"semphar","name":{"en":"Semphar","zh":"æ£®æ³•å°”"},"attributes":{"group":"far-east"},"kind":"land","type":"Polygon"},{"id":"hordelands","name":{"en":"Hordelands","zh":"æ¸¸ç‰§å¤§åœ°"},"attributes":{"group":"far-east"},"kind":"land","type":"Polygon"},{"id":"moonshae-isles","name":{"en":"Moonshae Isles","zh":"æœˆå½±ç¾¤å²›"},"attributes":{"group":"isles"},"kind":"land","type":"MultiPolygon"},{"id":"ruathym","name":{"en":"Ruathym","zh":"é²é˜¿è¥¿å§†"},"attributes":{"group":"isles"},"kind":"land","type":"Polygon"},{"id":"mintarn","name":{"en":"Mintarn","zh":"æ˜å¡”æ©"},"attributes":{"group":"isles"},"kind":"land","type":"Polygon"},{"id":"nelanther-isles","name":{"en":"Nelanther Isles","zh":"å†…å…°ç‘Ÿç¾¤å²›"},"attributes":{"group":"isles"},"kind":"land","type":"MultiPolygon"},{"id":"lantan","name":{"en":"Lantan","zh":"å…°å¦"},"attributes":{"group":"isles"},"kind":"land","type":"Polygon"},{"id":"evermeet","name":{"en":"Evermeet","zh":"æ°¸èšå²›"},"attributes":{"group":"isles"},"kind":"land","type":"Polygon"},{"id":"sea-of-moving-ice","name":{"en":"Sea of Moving Ice","zh":"ç§»å†°ä¹‹æµ·"},"attributes":{"group":"seas"},"kind":"water","type":"Polygon"},{"id":"sea-of-swords","name":{"en":"Sea of Swords","zh":"å‰‘æµ·"},"attributes":{"group":"seas"},"kind":"water","type":"Polygon"},{"id":"trackless-sea","name":{"en":"Trackless Sea","zh":"æ— è¸ªä¹‹æµ·"},"attributes":{"group":"seas"},"kind":"water","type":"Polygon"},{"id":"shining-sea","name":{"en":"Shining Sea","zh":"é—ªè€€æµ·"},"attributes":{"group":"seas"},"kind":"water","type":"MultiPolygon"},{"id":"great-sea","name":{"en":"Great Sea","zh":"å¤§æµ·"},"attributes":{"group":"seas"},"kind":"water","type":"Polygon"},{"id":"lake-of-steam","name":{"en":"Lake of Steam","zh":"è’¸æ±½æ¹–"},"attributes":{"group":"seas"},"kind":"water","type":"Polygon"},{"id":"sea-of-fallen-stars","name":{"en":"Sea of Fallen Stars","zh":"å æ˜Ÿæµ·"},"attributes":{"group":"seas"},"kind":"water","type":"Polygon"},{"id":"lake-of-dragons","name":{"en":"Lake of Dragons","zh":"é¾™æ¹–"},"attributes":{"group":"seas"},"kind":"water","type":"Polygon"},{"id":"dragon-reach","name":{"en":"Dragon Reach","zh":"é¾™æ¹¾"},"attributes":{"group":"seas"},"kind":"water","type":"Polygon"},{"id":"vilhon-water","name":{"en":"Vilhon Reach (waters)","zh":"ç»´å°”æ´ªæ¹¾æ°´åŸŸ"},"attributes":{"group":"seas"},"kind":"water","type":"Polygon"},{"id":"alamber-sea","name":{"en":"Alamber Sea","zh":"é˜¿å…°ä¼¯æµ·"},"attributes":{"group":"seas"},"kind":"water","type":"MultiPolygon"},{"id":"moonsea","name":{"en":"Moonsea","zh":"æœˆæµ·"},"attributes":{"group":"seas"},"kind":"water","type":"Polygon"}],"refinement":{"method":"midpoint-displacement","seed":"toril-atlas/faerun/1","maxSegment":0.07,"source":"regions","nature":"illustrative"}},{"id":"groups","title":{"en":"Macro-regions of FaerÃ»n","zh":"è´¹ä¼¦å¤§åŒº"},"frame":"toril","claims":["claim-map-editorial"],"refinement":{"method":"midpoint-displacement","seed":"toril-atlas/faerun/1","maxSegment":0.07,"source":"regions","nature":"illustrative"},"regions":[{"id":"north","name":{"en":"The North","zh":"åŒ—åœ°"},"kind":"land","type":"Polygon"},{"id":"sword-coast","name":{"en":"Sword Coast & Western Heartlands","zh":"å‰‘æ¹¾ä¸è¥¿éƒ¨è…¹åœ°"},"kind":"land","type":"Polygon"},{"id":"heartlands","name":{"en":"The Central Heartlands","zh":"ä¸­éƒ¨è…¹åœ°"},"kind":"land","type":"Polygon"},{"id":"cold-lands","name":{"en":"The Cold Lands","zh":"å¯’å†·ä¹‹åœ°"},"kind":"land","type":"Polygon"},{"id":"unapproachable-east","name":{"en":"The Unapproachable East","zh":"éš¾è¿‘ä¸œæ–¹"},"kind":"land","type":"Polygon"},{"id":"old-empires","name":{"en":"The Old Empires","zh":"å¤å¸å›½"},"kind":"land","type":"Polygon"},{"id":"vilhon","name":{"en":"The Vilhon Reach & Dragon Coast","zh":"ç»´å°”æ´ªæ¹¾ä¸é¾™æµ·å²¸"},"kind":"land","type":"Polygon"},{"id":"lands-of-intrigue","name":{"en":"The Lands of Intrigue","zh":"é˜´è°‹ä¹‹åœ°"},"kind":"land","type":"Polygon"},{"id":"shining-south","name":{"en":"The Shining South","zh":"é—ªè€€å—æ–¹"},"kind":"land","type":"Polygon"},{"id":"south-shore","name":{"en":"Chult & the Shining Seaâ€™s south shore","zh":"ä¸˜å°”ç‰¹ä¸é—ªè€€æµ·å—å²¸"},"kind":"land","type":"Polygon"},{"id":"far-east","name":{"en":"The Hordelands & the far east","zh":"æ¸¸ç‰§å¤§åœ°ä¸è¿œä¸œè¾¹é™²"},"kind":"land","type":"MultiPolygon"},{"id":"isles","name":{"en":"Isles of the western ocean","zh":"è¥¿æ´‹è¯¸å²›"},"kind":"land","type":"MultiPolygon"},{"id":"seas","name":{"en":"Seas and lakes","zh":"æµ·ä¸æ¹–"},"kind":"water","type":"MultiPolygon"}]}],"detail":{"tolerances":[0,0.02,0.05,0.1,0.25],"stats":[{"level":1,"tolerance":0.02,"points":5273,"repairs":0},{"level":2,"tolerance":0.05,"points":2411,"repairs":0},{"level":3,"tolerance":0.1,"points":1294,"repairs":0},{"level":4,"tolerance":0.25,"points":785,"repairs":0}]}} 
- "$&(*,).02+468/':<>7?@BDF19CHJLNPEGQR3OTVSXZ\^`bW!cdfhjlnprIA=tvxKsz|~€uq‚„†w…ˆŠŒ’”YUMy‡–˜šœ[•] ¢¤¦¨ª¬®°¡²´¶©Ÿ›£±¸º¼¥_§½¾ÀÂeaÃÄÆÈg¹¯ÊÌÎĞÒÔÖØÚÍÉÜŞi	àÑâäæèêİÇçìîğòékßëóôöÙøúüãÏÛış€íå‚„†ˆÿû‰ŠŒï’”…–˜š•œ ¢¤‹‡¦¨ª¬¡®°§Ÿ²´¶¸º¼·¾À‘ÂÄÆÈ—“ÊÌÎĞÒÃÔÖØÚÑÜ¹Ş×ÙßÁàâäæè‰ƒ}êìîğçñòôöø‹éúüóïş€‚„†ˆÍŠ÷ù‹Ë
-‡Œ’»İÕÏ‰”–˜šœ ¢™›£¤¦¨‘¡ª¬¥©®°²´¯½“­¶¸¯§º¼±¹½¾À³Â…ÄÆÈÊÌ•ÃÎĞÒÇÔÖØÑ×ÚÜÁŞà©±µ­âä£¥åæèñéêõìîğòôöøúüş€‚„†ˆŠŒ#	’ëå{o;5%-”÷–ñ˜ûÿƒšœ‘™ïó—õù• ‹íı¢‡¤ÛÕÏÅƒ¦ûÿí“Ÿ¨Ëªß¿»·«Ÿ—Í©ÉÓÙİ¥…‰£§õı¬á¿µ®‘›°—ƒù×²µ´Ç¶µ³™É«·³ÕË­ÅÓÛã­·³“¯™±¿»ÓáÅÁ ",$4:<@HJLTXZ\^`dfhjl=nz|‚ˆŠŒ’”YUMKIA[•–˜²´¶ª¬ÊÔÖØÚÎĞÒº¾ÀÄÆÈgea_]iÉÇàÑâäìîğôökÏÛÙø‚–˜š’œ ¢¤ŒïíåãŸ²´¾À¸º¼®°¨ª¬¡ÊÌÎÔÜ¹ÁàâÚÒÄÆÈ—“‘}äêìşúüôöø‹‰ƒù÷€‚„Œœ”–ª¶º¾À´¯½»İÕÏÍË…ÄÎÔÚÜØÒÈÊÌ•
-ñ¥£­âæêõ©±µÁŞà
-ìğòîöøôúüş€‚†ˆ„Š*	 šªß¿»·«Ÿ—ÍËÉÓÙİÛÕÏÅƒõıûÿíëå{o;5%-#íñïó÷õùûıÿƒ‡…‰‹™ÉÇÅÓÛãá¿µ³“‘›™—ƒù×ÕË­«·µ³»ÓáÅÁ¿Së½ÀÿEª‰«
-¨Å¶°Î€”	Úâ®èÛ¶­)…€·ºÓ¦‰Òß¤¹ŒÏä½ºÁ–‘
-¤ÛÈÁß÷Ò	•Ö÷¼©¸ù
-òİÓ­
-ß¥Í»ï
-ßç×Ñ¹Ÿ³½æ¡ËÓêŞ•£
-ŸÑÁØ…’ÕÆg¸|¦	›ò
-¹¯á·£Œ½”íæ›À×ªšè¦UÅ˜•†
-Ò§¼¿Î›ÖÏè™Ğõâ•ÂäËæµxçˆË	ÚÓ©Ëß¹3Û	õÑ	Í‡¯·üŸ®	µ íÏ	ócãâŒ¢AşüÌèIêåŠ³˜0ŞŸøï¾¤çäÖÂˆª°Åìáú	ÊùôÉºò°ôºÀÒğÎÀèµ„ë„ù~Ê³º³¤ıºÏø	•¢±şµ®óÒ•¢ƒ¬Åø	±ÛøåÄÎ°ŸŠû€óÚ
+ORBT¿j{"format":"orbcraft.regions/v1","tolerance":1e-9,"digits":4,"exact":false,"arcs":259,"layers":[{"id":"regions","title":{"en":"Regions of FaerÃ»n","zh":"è´¹ä¼¦åœ°åŒº"},"frame":"toril","claims":["claim-map-editorial"],"regions":[{"id":"icewind-dale","name":{"en":"Icewind Dale","zh":"å†°é£è°·"},"attributes":{"group":"north"},"kind":"land","type":"Polygon"},{"id":"reghed-glacier","name":{"en":"Reghed Glacier","zh":"é›·èµ«å¾·å†°å·"},"attributes":{"group":"north"},"kind":"land","type":"Polygon"},{"id":"spine-of-the-world","name":{"en":"Spine of the World","zh":"ä¸–ç•Œä¹‹è„Š"},"attributes":{"group":"north"},"kind":"land","type":"Polygon"},{"id":"luskan","name":{"en":"Luskan","zh":"è·¯æ–¯å"},"attributes":{"group":"north"},"kind":"land","type":"Polygon"},{"id":"mirabar","name":{"en":"Mirabar","zh":"ç±³æ‹‰å·´"},"attributes":{"group":"north"},"kind":"land","type":"Polygon"},{"id":"neverwinter","name":{"en":"Neverwinter","zh":"æ— å†¬åŸ"},"attributes":{"group":"north"},"kind":"land","type":"Polygon"},{"id":"waterdeep","name":{"en":"Waterdeep","zh":"æ·±æ°´åŸ"},"attributes":{"group":"north"},"kind":"land","type":"Polygon"},{"id":"dessarin-valley","name":{"en":"Dessarin Valley","zh":"å¾·è¨æ—æ²³è°·"},"attributes":{"group":"north"},"kind":"land","type":"Polygon"},{"id":"high-forest","name":{"en":"High Forest","zh":"é«˜æ£®æ—"},"attributes":{"group":"north"},"kind":"land","type":"Polygon"},{"id":"evermoors","name":{"en":"Evermoors","zh":"æ°¸æ’æ²¼åŸ"},"attributes":{"group":"north"},"kind":"land","type":"Polygon"},{"id":"silver-marches","name":{"en":"Silver Marches","zh":"é“¶è‰²è¾¹å¢ƒ"},"attributes":{"group":"north"},"kind":"land","type":"Polygon"},{"id":"anauroch","name":{"en":"Anauroch","zh":"é˜¿çº³ä¹Œç½—å…‹æ²™æ¼ "},"attributes":{"group":"north"},"kind":"land","type":"Polygon"},{"id":"high-ice","name":{"en":"High Ice","zh":"é«˜å†°åŸ"},"attributes":{"group":"north"},"kind":"land","type":"Polygon"},{"id":"delimbiyr-vale","name":{"en":"Delimbiyr Vale","zh":"å¾·æ—æ¯”å°”æ²³è°·"},"attributes":{"group":"sword-coast"},"kind":"land","type":"Polygon"},{"id":"high-moor","name":{"en":"High Moor","zh":"é«˜æ²¼"},"attributes":{"group":"sword-coast"},"kind":"land","type":"Polygon"},{"id":"baldurs-gate","name":{"en":"Baldurâ€™s Gate & the coast","zh":"åšå¾·ä¹‹é—¨ä¸æµ·å²¸"},"attributes":{"group":"sword-coast"},"kind":"land","type":"Polygon"},{"id":"elturgard","name":{"en":"Elturgard","zh":"åŸƒå°”å›¾åŠ å¾·"},"attributes":{"group":"sword-coast"},"kind":"land","type":"Polygon"},{"id":"western-heartlands","name":{"en":"Western Heartlands","zh":"è¥¿éƒ¨è…¹åœ°"},"attributes":{"group":"sword-coast"},"kind":"land","type":"Polygon"},{"id":"cormyr","name":{"en":"Cormyr","zh":"ç§‘ç±³å°”"},"attributes":{"group":"heartlands"},"kind":"land","type":"Polygon"},{"id":"dalelands","name":{"en":"Dalelands","zh":"è°·åœ°"},"attributes":{"group":"heartlands"},"kind":"land","type":"Polygon"},{"id":"cormanthor","name":{"en":"Cormanthor","zh":"å¯‡æ›¼ç´¢å°”æ£®æ—"},"attributes":{"group":"heartlands"},"kind":"land","type":"Polygon"},{"id":"sembia","name":{"en":"Sembia","zh":"æ£®æ¯”äºš"},"attributes":{"group":"heartlands"},"kind":"land","type":"Polygon"},{"id":"hillsfar","name":{"en":"Hillsfar","zh":"å±±ä¸˜è¿œåŸ"},"attributes":{"group":"heartlands"},"kind":"land","type":"Polygon"},{"id":"zhentil-keep","name":{"en":"Zhentil Keep","zh":"çœŸæå°”å ¡"},"attributes":{"group":"heartlands"},"kind":"land","type":"Polygon"},{"id":"moonsea-north","name":{"en":"Moonsea North","zh":"æœˆæµ·åŒ—å²¸"},"attributes":{"group":"heartlands"},"kind":"land","type":"Polygon"},{"id":"mulmaster","name":{"en":"Mulmaster","zh":"ç©†å°”é©¬æ–¯ç‰¹"},"attributes":{"group":"heartlands"},"kind":"land","type":"Polygon"},{"id":"the-vast","name":{"en":"The Vast","zh":"å¤§è’åŸ"},"attributes":{"group":"heartlands"},"kind":"land","type":"Polygon"},{"id":"vaasa","name":{"en":"Vaasa","zh":"ç“¦è¨"},"attributes":{"group":"cold-lands"},"kind":"land","type":"Polygon"},{"id":"damara","name":{"en":"Damara","zh":"è¾¾é©¬æ‹‰"},"attributes":{"group":"cold-lands"},"kind":"land","type":"Polygon"},{"id":"narfell","name":{"en":"Narfell","zh":"çº³è´¹å°”"},"attributes":{"group":"cold-lands"},"kind":"land","type":"Polygon"},{"id":"great-glacier","name":{"en":"Great Glacier","zh":"å¤§å†°å·"},"attributes":{"group":"cold-lands"},"kind":"land","type":"Polygon"},{"id":"impiltur","name":{"en":"Impiltur","zh":"å› çš®å°”å›¾å°”"},"attributes":{"group":"unapproachable-east"},"kind":"land","type":"Polygon"},{"id":"great-dale","name":{"en":"Great Dale","zh":"å¤§è°·åœ°"},"attributes":{"group":"unapproachable-east"},"kind":"land","type":"Polygon"},{"id":"thesk","name":{"en":"Thesk","zh":"ç‘Ÿæ–¯å…‹"},"attributes":{"group":"unapproachable-east"},"kind":"land","type":"Polygon"},{"id":"rashemen","name":{"en":"Rashemen","zh":"æ‹‰ä»€æ›¼"},"attributes":{"group":"unapproachable-east"},"kind":"land","type":"Polygon"},{"id":"aglarond","name":{"en":"Aglarond","zh":"é˜¿æ ¼æ‹‰éš†å¾·"},"attributes":{"group":"unapproachable-east"},"kind":"land","type":"Polygon"},{"id":"thay","name":{"en":"Thay","zh":"å¡å°”"},"attributes":{"group":"unapproachable-east"},"kind":"land","type":"Polygon"},{"id":"mulhorand","name":{"en":"Mulhorand","zh":"ç©†éœå…°"},"attributes":{"group":"old-empires"},"kind":"land","type":"Polygon"},{"id":"unther","name":{"en":"Unther","zh":"å®‰ç‘Ÿ"},"attributes":{"group":"old-empires"},"kind":"land","type":"Polygon"},{"id":"chessenta","name":{"en":"Chessenta","zh":"åˆ‡æ£®å¡”"},"attributes":{"group":"old-empires"},"kind":"land","type":"Polygon"},{"id":"dragon-coast","name":{"en":"Dragon Coast","zh":"é¾™æµ·å²¸"},"attributes":{"group":"vilhon"},"kind":"land","type":"Polygon"},{"id":"vilhon-reach","name":{"en":"Vilhon Reach","zh":"ç»´å°”æ´ªæ¹¾"},"attributes":{"group":"vilhon"},"kind":"land","type":"Polygon"},{"id":"chondath","name":{"en":"Chondath","zh":"ç¼è¾¾æ–¯"},"attributes":{"group":"vilhon"},"kind":"land","type":"Polygon"},{"id":"chondalwood","name":{"en":"Chondalwood","zh":"ç¼è¾¾å°”æ£®æ—"},"attributes":{"group":"vilhon"},"kind":"land","type":"Polygon"},{"id":"turmish","name":{"en":"Turmish","zh":"å›¾å°”ç±³ä»€"},"attributes":{"group":"vilhon"},"kind":"land","type":"Polygon"},{"id":"amn","name":{"en":"Amn","zh":"å®‰å§†"},"attributes":{"group":"lands-of-intrigue"},"kind":"land","type":"Polygon"},{"id":"tethyr","name":{"en":"Tethyr","zh":"æç‘Ÿ"},"attributes":{"group":"lands-of-intrigue"},"kind":"land","type":"Polygon"},{"id":"erlkazar","name":{"en":"Erlkazar","zh":"å„å°”å¡æœ­"},"attributes":{"group":"lands-of-intrigue"},"kind":"land","type":"Polygon"},{"id":"calimshan","name":{"en":"Calimshan","zh":"å¡æ—çŠ"},"attributes":{"group":"lands-of-intrigue"},"kind":"land","type":"Polygon"},{"id":"border-kingdoms","name":{"en":"Border Kingdoms","zh":"è¾¹å¢ƒè¯¸å›½"},"attributes":{"group":"shining-south"},"kind":"land","type":"Polygon"},{"id":"the-shaar","name":{"en":"The Shaar","zh":"æ²™å°”è‰åŸ"},"attributes":{"group":"shining-south"},"kind":"land","type":"MultiPolygon"},{"id":"halruaa","name":{"en":"Halruaa","zh":"å“ˆå¢é˜¿"},"attributes":{"group":"shining-south"},"kind":"land","type":"Polygon"},{"id":"dambrath","name":{"en":"Dambrath","zh":"ä¸¹å¸ƒæ‹‰æ–¯"},"attributes":{"group":"shining-south"},"kind":"land","type":"Polygon"},{"id":"great-rift","name":{"en":"Great Rift","zh":"å¤§è£‚è°·"},"attributes":{"group":"shining-south"},"kind":"land","type":"Polygon"},{"id":"luiren","name":{"en":"Luiren","zh":"è·¯ä¼Šä¼¦"},"attributes":{"group":"shining-south"},"kind":"land","type":"Polygon"},{"id":"veldorn","name":{"en":"Veldorn","zh":"ç»´å°”å¤šæ©"},"attributes":{"group":"shining-south"},"kind":"land","type":"Polygon"},{"id":"estagund","name":{"en":"Estagund","zh":"åŸƒæ–¯å¡”è´¡å¾·"},"attributes":{"group":"shining-south"},"kind":"land","type":"Polygon"},{"id":"var-the-golden","name":{"en":"Var the Golden","zh":"é»„é‡‘ç“¦å°”"},"attributes":{"group":"shining-south"},"kind":"land","type":"Polygon"},{"id":"durpar","name":{"en":"Durpar","zh":"æœå°”å¸•"},"attributes":{"group":"shining-south"},"kind":"land","type":"Polygon"},{"id":"lapaliiya","name":{"en":"Lapaliiya","zh":"æ‹‰å¸•åˆ©äºš"},"attributes":{"group":"south-shore"},"kind":"land","type":"Polygon"},{"id":"tashalar","name":{"en":"Tashalar","zh":"å¡”æ²™æ‹‰"},"attributes":{"group":"south-shore"},"kind":"land","type":"Polygon"},{"id":"thindol","name":{"en":"Thindol & Samarach","zh":"è¾›å¤šä¸è¨é©¬æ‹‰"},"attributes":{"group":"south-shore"},"kind":"land","type":"Polygon"},{"id":"chult","name":{"en":"Chult","zh":"ä¸˜å°”ç‰¹"},"attributes":{"group":"south-shore"},"kind":"land","type":"Polygon"},{"id":"raurin","name":{"en":"Raurin","zh":"åŠ³æ—æ²™æ¼ "},"attributes":{"group":"far-east"},"kind":"land","type":"Polygon"},{"id":"murghom","name":{"en":"MurghÃ´m","zh":"ç©†å°”æˆˆå§†"},"attributes":{"group":"far-east"},"kind":"land","type":"Polygon"},{"id":"semphar","name":{"en":"Semphar","zh":"æ£®æ³•å°”"},"attributes":{"group":"far-east"},"kind":"land","type":"Polygon"},{"id":"hordelands","name":{"en":"Hordelands","zh":"æ¸¸ç‰§å¤§åœ°"},"attributes":{"group":"far-east"},"kind":"land","type":"Polygon"},{"id":"moonshae-isles","name":{"en":"Moonshae Isles","zh":"æœˆå½±ç¾¤å²›"},"attributes":{"group":"isles"},"kind":"land","type":"MultiPolygon"},{"id":"ruathym","name":{"en":"Ruathym","zh":"é²é˜¿è¥¿å§†"},"attributes":{"group":"isles"},"kind":"land","type":"Polygon"},{"id":"mintarn","name":{"en":"Mintarn","zh":"æ˜å¡”æ©"},"attributes":{"group":"isles"},"kind":"land","type":"Polygon"},{"id":"nelanther-isles","name":{"en":"Nelanther Isles","zh":"å†…å…°ç‘Ÿç¾¤å²›"},"attributes":{"group":"isles"},"kind":"land","type":"MultiPolygon"},{"id":"lantan","name":{"en":"Lantan","zh":"å…°å¦"},"attributes":{"group":"isles"},"kind":"land","type":"Polygon"},{"id":"evermeet","name":{"en":"Evermeet","zh":"æ°¸èšå²›"},"attributes":{"group":"isles"},"kind":"land","type":"Polygon"},{"id":"sea-of-moving-ice","name":{"en":"Sea of Moving Ice","zh":"ç§»å†°ä¹‹æµ·"},"attributes":{"group":"seas"},"kind":"water","type":"Polygon"},{"id":"sea-of-swords","name":{"en":"Sea of Swords","zh":"å‰‘æµ·"},"attributes":{"group":"seas"},"kind":"water","type":"Polygon"},{"id":"trackless-sea","name":{"en":"Trackless Sea","zh":"æ— è¸ªä¹‹æµ·"},"attributes":{"group":"seas"},"kind":"water","type":"Polygon"},{"id":"shining-sea","name":{"en":"Shining Sea","zh":"é—ªè€€æµ·"},"attributes":{"group":"seas"},"kind":"water","type":"MultiPolygon"},{"id":"great-sea","name":{"en":"Great Sea","zh":"å¤§æµ·"},"attributes":{"group":"seas"},"kind":"water","type":"Polygon"},{"id":"lake-of-steam","name":{"en":"Lake of Steam","zh":"è’¸æ±½æ¹–"},"attributes":{"group":"seas"},"kind":"water","type":"Polygon"},{"id":"sea-of-fallen-stars","name":{"en":"Sea of Fallen Stars","zh":"å æ˜Ÿæµ·"},"attributes":{"group":"seas"},"kind":"water","type":"Polygon"},{"id":"lake-of-dragons","name":{"en":"Lake of Dragons","zh":"é¾™æ¹–"},"attributes":{"group":"seas"},"kind":"water","type":"Polygon"},{"id":"dragon-reach","name":{"en":"Dragon Reach","zh":"é¾™æ¹¾"},"attributes":{"group":"seas"},"kind":"water","type":"Polygon"},{"id":"vilhon-water","name":{"en":"Vilhon Reach (waters)","zh":"ç»´å°”æ´ªæ¹¾æ°´åŸŸ"},"attributes":{"group":"seas"},"kind":"water","type":"Polygon"},{"id":"alamber-sea","name":{"en":"Alamber Sea","zh":"é˜¿å…°ä¼¯æµ·"},"attributes":{"group":"seas"},"kind":"water","type":"MultiPolygon"},{"id":"moonsea","name":{"en":"Moonsea","zh":"æœˆæµ·"},"attributes":{"group":"seas"},"kind":"water","type":"Polygon"}],"refinement":{"method":"midpoint-displacement","seed":"toril-atlas/faerun/1","maxSegment":0.07,"source":"regions","nature":"illustrative"}},{"id":"groups","title":{"en":"Macro-regions of FaerÃ»n","zh":"è´¹ä¼¦å¤§åŒº"},"frame":"toril","claims":["claim-map-editorial"],"refinement":{"method":"midpoint-displacement","seed":"toril-atlas/faerun/1","maxSegment":0.07,"source":"regions","nature":"illustrative"},"regions":[{"id":"north","name":{"en":"The North","zh":"åŒ—åœ°"},"kind":"land","type":"Polygon"},{"id":"sword-coast","name":{"en":"Sword Coast & Western Heartlands","zh":"å‰‘æ¹¾ä¸è¥¿éƒ¨è…¹åœ°"},"kind":"land","type":"Polygon"},{"id":"heartlands","name":{"en":"The Central Heartlands","zh":"ä¸­éƒ¨è…¹åœ°"},"kind":"land","type":"Polygon"},{"id":"cold-lands","name":{"en":"The Cold Lands","zh":"å¯’å†·ä¹‹åœ°"},"kind":"land","type":"Polygon"},{"id":"unapproachable-east","name":{"en":"The Unapproachable East","zh":"éš¾è¿‘ä¸œæ–¹"},"kind":"land","type":"Polygon"},{"id":"old-empires","name":{"en":"The Old Empires","zh":"å¤å¸å›½"},"kind":"land","type":"Polygon"},{"id":"vilhon","name":{"en":"The Vilhon Reach & Dragon Coast","zh":"ç»´å°”æ´ªæ¹¾ä¸é¾™æµ·å²¸"},"kind":"land","type":"Polygon"},{"id":"lands-of-intrigue","name":{"en":"The Lands of Intrigue","zh":"é˜´è°‹ä¹‹åœ°"},"kind":"land","type":"Polygon"},{"id":"shining-south","name":{"en":"The Shining South","zh":"é—ªè€€å—æ–¹"},"kind":"land","type":"Polygon"},{"id":"south-shore","name":{"en":"Chult & the Shining Seaâ€™s south shore","zh":"ä¸˜å°”ç‰¹ä¸é—ªè€€æµ·å—å²¸"},"kind":"land","type":"Polygon"},{"id":"far-east","name":{"en":"The Hordelands & the far east","zh":"æ¸¸ç‰§å¤§åœ°ä¸è¿œä¸œè¾¹é™²"},"kind":"land","type":"MultiPolygon"},{"id":"isles","name":{"en":"Isles of the western ocean","zh":"è¥¿æ´‹è¯¸å²›"},"kind":"land","type":"MultiPolygon"},{"id":"seas","name":{"en":"Seas and lakes","zh":"æµ·ä¸æ¹–"},"kind":"water","type":"MultiPolygon"}]}],"detail":{"tolerances":[0,0.02,0.05,0.1,0.25],"stats":[{"level":1,"tolerance":0.02,"points":5246,"repairs":0},{"level":2,"tolerance":0.05,"points":2383,"repairs":0},{"level":3,"tolerance":0.1,"points":1261,"repairs":0},{"level":4,"tolerance":0.25,"points":758,"repairs":0}]}} 
+ "$#&(*,.'!024-6)/58:<>@BDF;+=GHIEJLMNPRTVXWZ\^`bd?93fehjlAnpicrqtvkCmwxz|~€‚OK„†QƒˆŠ‡Œ’S”–˜š™…œ ¢‘—¤¦¨ª[U“£¬®]«°²´¶¸¥•º¼³¾À_¯ÂÄ·ÆÈÊÌÃ­ÎĞÒÔÖËØaÅÍ×ÚÜŞàÇµ½ÉáâäÑæèêãßìåëîğòÓôçöøúüş€‚„†ïéõˆŠƒŒ’”–˜šœ ‘¢‰¤¦¨¥ª¬®°²±´¶¸º¼·¾¹½›ÀÂÄÆyuoÈÊÌÅÎĞÒÔ{ÇÍÖØ×ËÚÜŞà­âÓäæÕã«}	Ÿ¿µ¯áèêìîğòëôöøúüñşóı€‚„í†ûˆ¡ï…ŠŒ“’‹ƒ‡”–“˜š—œõéß ÷Ÿ¢¤¦¨ª¥¬®°¯²´¶¸•‘›º¼…‹¾Àñ‡½ÂÛÕóÁÄÆÈÊÌÎĞÒÔÖØÚÜŞàÏÉsg71%âÇäËæèÏÓÕ×
+êìçÍåÉãáîÅÑİ©ğ³­£¡çòÛÑéíôÙöø·™•‰ÿù«ñ§±µ÷ÛõëåÙİóÁ£™úûü÷íİÁşŸ€‚„‹©¿»›¡ÿ§³»Ãƒ…—ÿıûùı§¹Ï±©$0628>@BJNPRTZ\^`X3frntxz|~€‚OKCA?9QƒˆŠœ šº¾À¼´¶¸¦¨°¬®][US_¯­Î·ÆÈĞÒÔÚØaµ½Üìöøúüş€‚„†ğòÓÑÉÇ–˜¢šœ ’”ˆŠƒª¬®´¾›ÀÂº²¦¨‰oÈÎĞÚÜØÒÔ{yu}ÕÓäæŞèôöøşˆ”˜œš“¡Ÿ¿µ¯­«ß ¢¬²´°¦¨ª÷õé
+Õóñ‡…‹º¾ÂÛ•‘›¶¸
+ÄÆÈÊÌÎĞÒÔÖØÚÜ$Şîø·™•‰ÿù«©§±µ³­£¡çåÙİÛÑÏÉsg71%ÅÇÉËÍÏÑÓÕ×ÙÛİ‹©§³»ÃÁ£™—ÿıûù÷íİÁ¿»›¡Ÿ§¹Ï±©cãâŒ¢AşüÌèIêåŠ³˜0ŞŸøï¾¤çäÖÂˆª°Åìáú	ÊùôÉºò°ôºÀÒğÎÀèµ„ë„ù~Ê³º³¤ıºÏø	•¢±şµ®óÒ•¢ƒ¬Åø	±ÛøåÄÎ°ŸŠû€óÚ
 ƒ´¤ï„…† †â‰Ğùü¥àêÎáàŸø˜¼Ğ
 Œ„Œè¾„¦øŒª	üØ´
 ú†ˆ
@@ -33,7 +25,15 @@ rÜ/Ş‰¬ÕèÿšÓÈ²Ÿ†ÇÊú
 ìÑÂµ¦µèÛŒ›
 Î¹ş­ÿÒ§¢•î—Ş¹™¤ıšë
 †Ë é†éÌ‹
-¶×¤»à’ƒH­—*ËúØGEËñ©¾Ñ°§‘d£›§ÑµªÍËá¸·²…™¥½•á	ı‰ÃĞÙº©š¥®	¡ÍçNÏ¦3¹YËğüŞB¨ô´â†¶€ÒØø„²ŒşêÒ¦Ö¼àºè;²úÎ» èèêèü'ê³Èàøô´†¢¦Ğ°Â‚˜âö	¶à°ì§ÔR˜¢şØ	¼Â	î”¢ÖÒ¾
+¶×¤»à’ƒH­—*kËúØGEËñ©¾Ñ°§‘d£›§ÑµªÍËá¸·²…™¥½•á	ı‰ÃĞÙº©š¥®	¡ÍçNÏ¦3¹ª‰«
+¨Å¶°Î€”	Úâ®èÛ¶­)…€·ºÓ¦‰Òß¤¹ŒÏä½ºÁ–‘
+¤ÛÈÁß÷Ò	•Ö÷¼©¸ù
+òİÓ­
+ß¥Í»ï
+ßç×Ñ¹Ÿ³½æ¡ËÓêŞ•£
+ŸÑÁØ…’ÕÆg¸|¦	›ò
+¹¯á·£Œ½”íæ›À×ªšè¦UÅ˜•†
+Ò§¼¿Î›ÖÏè™Ğõâ•ÂäËæµxçˆË	ÚÓ©Ëß¹3Û	õÑ	Í‡¯·üŸ®	µ íÏ	ó°—†ÂIë÷ó¾YËğüŞB¨ô´â†¶€ÒØø„²ŒşêÒ¦Ö¼àºè;²úÎ» èèêèü'ê³Èàøô´†¢¦Ğ°Â‚˜âö	¶à°ì§ÔR˜¢şØ	¼Â	î”¢ÖÒ¾
 ¬Î˜î˜¾ÀÌè²À øš´˜Èœ®ÊÚ¢Æä¬¶¶Ø%ÒmöŞÈîqìtş²êŞÔ¬ôŒ€î–eìîœÈ’r¦›ğ6Üä²îÀÑ²ÁüÓÂåÚİ¦Á´«ò†Œ§ªJ‚Šàµš€	ØóŒÿ¢‘A±R˜¥Dø†Ş	Œ®
 ŞäÖ–
 ’†¤ü
@@ -58,14 +58,7 @@ K¶´
 —ˆ™´
 ÃÂ
 ñ„xŒ¦Ä
-˜¨	°—†ÂIë÷ó¾“îºÆ@ºİÆ•	“×Æ°@ôÏ„¹¢İ
-²Mëµ
-­¦÷¢ë	¡îë?Ç³Ô
-ç¸Íòéğ
-ÁÎÁë¦Ë
-Ê	ôå	÷‘¾İé£ÉûæÁñãš¿í~éø«Æ•
-Ó¿	ä
-·ä#¾Ş>à®ö²Ì¾ô¦ê
+˜¨	#¾Ş>à®ö²Ì¾ô¦ê
 àÎ
 Æ–ÚøòÎèîtº©°äìêØ°Â
 ÈÖ
@@ -87,18 +80,17 @@ K¶´
 ª
 Ğøòì
 ´ó¢³CÆ¬\ÆªÈ³âİ¢ÑˆÓìÑìÅ
-ÆË€‹¢‰ÜŸ	·öãâŒ¢Aœó€	³œ£‰éÕ¹
-½¯¢¥ˆ±“ïßé'¿Ãâ¿=˜ç
-Ì½öòÆ©	øù–ÓŞ	‰
-kß²–¼ÛÀû
- 
-¿	„
-›	“Œï–
-í	–¯Ú™şÏÔŸ	 ŸüÓü
-Åÿá2ñ"ïÜ	ûÙN»½±Á·¥™z™ïÅ	êËÿ¥Ş
-µ–ñ)åÌôú:‚È¨ÚÎV°Ø	ŞôÆè	¾’îÜä˜ÂÂ	¼œ¶ú¬	€ Ò¼È¾øØì¼¸†
+ÆË€‹¢‰ÜŸ	·öãâŒ¢Aœó€	³œ£‰éÕ¹
+½¯¢¥ˆ±“ïßéºİÆ•	“×Æ°@ôÏ„¹¢İ
+²Mëµ
+­¦÷¢ë	¡îë?Ç³Ô
+ç¸Íòéğ
+ÁÎÁë¦Ë
+Ê	ôå	÷‘¾İé£ÉûæÁñãš¿í~éø«Æ•
+Ó¿	ä
+·ä)åÌôú:‚È¨ÚÎV°Ø	ŞôÆè	¾’îÜä˜ÂÂ	¼œ¶ú¬	€ Ò¼È¾øØì¼¸†
 â€È	¥²	ö	ª¸Š¬Ğ9Ô	ˆààÆŞöîæÀì¶¶
-Àş¤’ œôš‚Ê¶ı”ƒ=¹”	·–	ËÂ	ƒŞÑ£Şª=óÂ
+Àş¤’ œôš‚Ê¶ı”ƒ=¹”	·–	ËÂ	ƒŞóÂ
 È’
 Wì
 Œ		±
@@ -112,10 +104,18 @@ V¬
 Ã¾
 Ñ
 ÎÙÒ	•Ê
-	¾Ş>úÑ
+/¾Ş>úÑ
 Ì
 ¹c©
-Áõ	„Á	ÑÛ¡ñí¿ı”ƒ=şÿìùÒ©‚ç…†ç¼ÏÖİúS¬£úùŞ½	ä·Ê'î•´ÖÍåœ¸<à	ŠÎ)ãÈˆÆ<êà
+Áõ	„Á	ÑÛ¡ñí¿˜ç
+Ì½öòÆ©	øù–ÓŞ	‰
+kß²–¼ÛÀû
+ 
+¿	„
+›	“Œï–
+í	–¯Ú™şÏÔŸ	 ŸüÓü
+Åÿá2ñ"ïÜ	ûÙN»½±Á·¥™z™ïÅ	êËÿ¥Ş
+µ–ñı”ƒ=şÿìùÒ©‚ç…†ç¼ÏÖİúS¬£úùŞ½	ä·Ê'î•´ÖÍåœ¸<à	ŠÎ)ãÈˆÆ<êà
 1ÖÆ	Ô	Œà
 ´ì
 ´	Ğ	îšâ	Ì	´Š	Ò
@@ -130,9 +130,7 @@ V¬
 êâš”
 ö‚
 ,¨
-Òø	òŞ%åÌôú:ê“ü© ›¨äĞ‹Ò‰ñİ	²ã	Ğçú•ˆåö	õÆµ³Í©ß
-Ö
-‘ Å	è•	†«‡‡‹	Ô	Ø›Ş“/ÛŒ§ÚÕŒ¹–Í–„¡‡äûä¦—…»'Ï¥Úäò8úîÚÄÜV’°¢S¤/œ˜Â
+Òø	òŞ¥Úäò8úîÚÄÜV’°¢S¤/œ˜Â
 ğÊØ
 Ôøúğì”È”®ÂÂ
 ÊÆ²š¤ÀÔ·È ¢Œ¼ì™ìÎô9ˆÚ”ş
@@ -141,10 +139,9 @@ Tˆ„òúŞàâàî
 ìŸÊ÷ü¯Ş
 ëœıö
 ãşDŠïÔ
-´ôÄÄiâÑ	¸#¥Úäò8ö¹°Í	š³	ÂéºÉ‰ç>¡	ªıˆ·	 ÇÆáÂëä
-á¦Å’ÿ…	}ƒ	È»Ü	ß¯½	‚›Ä“¦·º‡
-Ñ
-õ®÷±‘’	ñZÕò£İÁ¤¿ú	‹Êï!ƒ²¸÷6´¼Î‘î¬ªØüê
+´ôÄÄiâÑ	¸%åÌôú:ê“ü© ›¨äĞ‹Ò‰ñİ	²ã	Ğçú•ˆåö	õÆµ³Í©ß
+Ö
+‘ Å	è•	†«‡‡‹	Ô	Ø›Ş“/ÛŒ§ÚÕŒ¹–Í–„¡‡äûä¦—…»'Ï!ƒ²¸÷6´¼Î‘î¬ªØüê
 ä	Ú	ú”‚ØÒòªªºğ¸Ú†â
 ¦ş	†¦ÖŠ˜¼¤ĞŠî‚Øâ¶ºÂŞóæ–èàÈ¦À	ŞÊ”ŒŒ€Ø²Œ§û¬É8¯îÔ†3˜È
 ş
@@ -152,16 +149,19 @@ Tˆ„òúŞàâàî
 íÀå
 ˜Íˆ›¦ı»à
 —	Ô×Œ£–
-!§û¬É8®õ¾ÙÎ‡Á–”äš›óĞ¢ÂÛşŸŠéâ	«	ä
+#¥Úäò8ö¹°Í	š³	ÂéºÉ‰ç>¡	ªıˆ·	 ÇÆáÂëä
+á¦Å’ÿ…	}ƒ	È»Ü	ß¯½	‚›Ä“¦·º‡
+Ñ
+õ®÷±‘’	ñZÕò£İÁ¤¿ú	‹Êï!§û¬É8®õ¾ÙÎ‡Á–”äš›óĞ¢ÂÛşŸŠéâ	«	ä
 ã ÁÃÎâšÈ
 Äº	
 Øœ”Ìøâ˜Âäğ	ğ°œôÌ¼®	şò¤†¸
-’	Ø
+’	'Ø
 ¬ÿ8»îç´¥Î“â
 ­à
 ªÇØ
 Å„Å¼‹¬Õª÷†
-¯ô¾åÌíÆÍèÀ‹:îô™Î›¢¬¾–šª¶àºàúÌùŠô‚¾¦²ş¿¼Ø„ â‰ôöÊ‚–ÚŸ¾óä!­¬Æ­<Í·¥ó½ÔÃ¶ıš§ë¢½NëãÃ\Á€å¸ïTéÕÅMÏªõ×ƒµÅ¸“…ãøÃí„…æ·°óËÛÅá©ºÛœ½µ	èØ
+¯ô¾åÌíÆîô™Î›¢¬¾–šª¶àºàúÌùŠô‚¾¦²ş¿¼Ø„ â‰ôöÊ‚–ÚŸ¾óä!­¬Æ­<Í·¥ó½ÔÃ¶ıš§ë¢½NëãÃ\Á€å¸ïTéÕÅMÏªõ×ƒµÅ¸“…ãøÃí„…æ·°óËÛÅá©ºÛœ½µ	èØ
 ¬ÿ8æ¶g®İªåÖıüİ®›ÆÇ„çòùš		±!ı¶	Ğ8öà¶±€¹²ºò™Ğî˜Ğ€¸¦«¨“öYî±ÌÂÎœi¬ŸšîI¢úâÖ¤-ª¡ÎÙ	Æû¦µú˜À§ÌÖŠ‰Æ‡üªæñØ–§8¬Ö¶´ìÜÈ
 æ9Û¿âÀ8¹€	İÚ	£ª	ÕØ	ÿ	²¡æ§Ş‰º	¶¿
 äì
@@ -205,8 +205,8 @@ Tˆ„òúŞàâàî
 °İ¢ö®á²‡ª˜ğ™¸„Ô¢¶Íæ”‹–ß
 ½°²”ñşö¨ïˆÓ	¾‡ü²ä‚~‚¡Ş¦©ÀïÈ¨ŞÕ
 òÊªŒ
-æ‚²¸É=©
-’Ãà­àÿ¨æ”²ü=²Æû¤¦
+æ#‚²¸É=©
+’Ãà­àÿ¨²Æû¤¦
 ÈêÜ¤Ì
 ª¦´ÈÚŒòŒÀ
 ôšÔÎğ’ÄÜŠ
@@ -232,7 +232,7 @@ WÜ×	â¹@•¤«è›Ì	è­¨áî“ä
 —©ë¡èõB»¬ÕƒÈ÷ş×4Û‡åíí¯½·§áŠòÏªÏ°©u—°ç—½øï²õƒ‘åÃíïŒçˆ
 §Ë¨ÙÓÆ
 ˆ
-éÕœÜ×	â¹@ÉÊÔÒ=òèÀš²¤öæfªœáœ‚¢QØ
+éÕœú¼Ø’IÉ¥®/Ü×	â¹@ÉÊÔÒ=òèÀš²¤öæfªœáœ‚¢QØ
 ´®¬¼äÖy†¦ĞĞ@®†ÈÊAüÉ Û@â	Ì€ÈÖÖŞ	Ğ‚
 °àº’
 ¸¤’–æ
@@ -257,16 +257,7 @@ WÜ×	â¹@•¤«è›Ì	è­¨áî“ä
 Ì«	è»Ú
 €à¨«ğÒ€¶
 êåš™¦Àô‹	Œ©”íÆ¾ÊÒ
-Ô×ÚÏào´¸­†òÑÀØºÖ¨Ã¾ÍÊ	Ü’Ïäìè Â¬¼Üú¼Ø’IÉ¥®/ƒ²¸÷6üª
-ó
-·Å£Ï
-ÍŒŠ‡èıëë
-¶õ	ˆ½
-èë¢í	¸­”Á
-æ
-›ÂÁÛš
-§š÷ù¥é
-†‡	â½1™½–°5²	¶Æ¸ÔòÂ„ˆîÒÄÖ”ÔšÒÜ
+Ô×ÚÏào´¸­†òÑÀØºÖ¨Ã¾ÍÊ	Ü’Ïäìè Â¬¼Ü1™½–°5²	¶Æ¸ÔòÂ„ˆîÒÄÖ”ÔšÒÜ
 àÚîè´ü
 ìœCî
 Ö¨šô®î
@@ -282,7 +273,16 @@ WÜ×	â¹@•¤«è›Ì	è­¨áî“ä
 ?èŞª”Ôğ
 ã€ôº†Âò	¨–
 èà
-©¸ª‹63!‘¸öŠ6ú
+ƒ²¸÷6üª
+ó
+·Å£Ï
+ÍŒŠ‡èıëë
+¶õ	ˆ½
+èë¢í	¸­”Á
+æ
+›ÂÁÛš
+§š÷ù¥é
+†‡	â½©¸ª‹63!‘¸öŠ6ú
 ™´5Ø¡Ø£ä
 çœ·¦éó’	÷úáş×ÈñÌRÎ¾£¤
 Ç€	ãª
@@ -300,7 +300,33 @@ WÜ×	â¹@•¤«è›Ì	è­¨áî“ä
 ²º¦ ê
 ÔôÀà	¤œÈ	˜Š
 şì‚ü¬’˜
-úĞê¶™Œ	Î‚	Y™½–°5ªÏ”Í	¼†½¯ÿé¯Éİ‘»ì­¢Ëä›	Ø«Ÿá˜Ã	—Úáˆ¯†´¡ææ€	³¡„ÏÄ…	w…
+úĞê¶™Œ	Î‚	!›éòÃ/ô
+èÈ¢€ŒÔÎÀúö	Ö°
+„€ˆÊü	Æ’Ö„	ÊœŒ´öº	¸²†–	úš¾Šèœ¬êºÆ–	ÊÌ¼Š®	Æ„€ĞÄJ–ô€¬²ŠOÿš	è¶1Õæ×®¹	ö·ò¯Œ”Ã	€«Œ³MË
+ ×
+À«²ãÆ¥Àƒ†¥ªå	†âÛ”£ò¿	¢İ
+€‘
+¤İˆÉ­	z‹'µª¯	ªÛ°û
+ş•ÌÉÈ
+ù¼åœŒ¤
+¦î
+Ş	Œ¸
+¸â
+–ëÚ
+ÇÈº—ú
+ÌÂ	¨Ğ	¤¨Î÷¬
+£ —ü
+«
+ÔÑˆ‹Ş7¶ÄœŸòÓ
+ ‡š÷ œÄ
+³à
+ì†	œØ	âÊ
+ÃÜ
+‚
+¤œà
+ş’àÜ	ºÒ
+‡¤÷š
+˜ªˆ¸¸	Y™½–°5ªÏ”Í	¼†½¯ÿé¯Éİ‘»ì­¢Ëä›	Ø«Ÿá˜Ã	—Úáˆ¯†´¡ææ€	³¡„ÏÄ…	w…
 Ú©ú™	€	Ç¶µß¹“
 Ùû­	ğ	÷ûİõa‰‹±+»
 Ú
@@ -319,38 +345,12 @@ WÜ×	â¹@•¤«è›Ì	è­¨áî“ä
 {é
 ä
 ğ©
-š‡Æ1¬Ël“Ü¹	ƒÇìÑú¥Ïı–ï	!›éòÃ/ô
-èÈ¢€ŒÔÎÀúö	Ö°
-„€ˆÊü	Æ’Ö„	ÊœŒ´öº	¸²†–	úš¾Šèœ¬êºÆ–	ÊÌ¼Š®	Æ„€ĞÄJ–ô€¬²Š?ÿš	è¶1Õæ×®¹	ö·ò¯Œ”Ã	€«Œ³MË
- ×
-À«²ãÆ¥Àƒ†¥ªå	†âÛ”£ò¿	¢İ
-€‘
-¤İˆÉ­	z‹'µª¯	ªÛ°û
-ş•ÌÉÈ
-ù¼åœŒ¤
-¦î
-Ş	Œ¸
-¸â
-–ëÚ
-ÇÈº—ú
-ÌÂ	¨Ğ	¤¨Î÷¬
-£ —ü
-«
-ÔÑˆ‹Ş7¶ÄœŸòÓ
- ‡š÷ ­òÜé4œÄ
-³à
-ì†	œØ	âÊ
-ÃÜ
-‚
-¤œà
-ş’àÜ	ºÒ
-‡¤÷š
-˜ªˆ¸¸	ÿš	è¶1è¤°–Ú×°ÈÜ*ÀòÖ8 á’ˆö¸ÜÈ%ÑÛÒÃ1ò¢ıøÈÂĞ”ùŒ	F
+š‡Æ1¬Ël“Ü¹	ƒÇìÑú¥Ïı–ï	ÿš	è¶1è¤°–Ú×°ÈÜ*ÀòÖ8 á’ˆö¸ÜÈ5ÑÛÒÃ1ò¢ıøÈÂĞ”ùŒ	F
 ½¾±»
 Üƒô	‹¾Õ
 £ÂÓÜ±ª	£¢ÕÄ	šğ	…Û¨í¾ëÀûøãÆuü	‡¢	ÿÊÍ
  ·†
-ĞŞ	Íà	óê	ˆ•ì‰¨	íšÓ	âü3‡Ü
+ĞŞ	Íà	óê	ˆ•ì‰¨	íš‡Ü
 Ià
 ˜’¼	–
 †¸Ô
@@ -368,12 +368,12 @@ EÄ
 +¸	ÑêÀº
 œ"§‰Ô/’âäè—†ÄĞß ×ß¬—úìØùğÍ„Gü« ®Š?²³²ßÄ‰
 ÂÏÀÒ¨ïöÌÒş	âÇÎ‘Ø¾æ´
-Ä¹²6’¿‚¸ç²€ÜÊÒ¹/ÜÜ®è¬®¤˜ŒØÈ´ú’æ¦	–Ú†	Œ¬æ”%œ	Ê€	„îÀÀ1Œ¢öµ0á	ÖÏØášçš¾ÌØÜOÂû¬ıÔ	ÉÚùÜ’ˆo¦a¦ûªÑãğ“Ì
+Ä¹²6’¿‚¸ç²€ÜÊÒ¹/ÜÜ®è¬®¤˜ŒØÈ´ú’æ¦	–Ú†	Œ¬æ”%œ	Ê€	„îÀÀWŒ¢öµ0á	ÖÏØášçš¾ÌØÜOÂû¬ıÔ	ÉÚùÜ’ˆo¦a¦ûªÑãğ“Ì
 ¼ıÚÙÖİÄ·
 ¢“Ò«¨ÿ
 È¹	Àİúñ	àŸ
 ’¡|‘È…Ú¸ÏüéòŸ Åòÿ¸Í¬ƒİ	òåÎµzï
-Ä…	ªÍ®'‹Ì×3åÒ
+Ä…	ªÍ®åÒ
 ÿŠ	ç’
 oÜ
  Î	èŠ
@@ -389,7 +389,11 @@ oÜ
 Ì”ÎÎì	Èú¤
 ÔÀ
 ò˜	
-¨	ˆìÎ¨6„è÷¦ÔºëÄô	šbø¿Ê×Ò!ˆìÎ¨6”ËÖÕâ·®™ìÁªÃò
+¨	ˆìÎ¨6„è÷¦ÔºëÄô	šbø¿Ê×Ò!è‰	¸Ÿ5ºÔ	ÚÆâ®òÊ	–Ê
+¢Ø”’	î˜ˆ	_Â	Ğ	Ì˜ÂêÒ‰Ò	ŞÄ	ø2Ô	È¶ÚØ€Ä	®Â	Òú–òöĞüÎ¬	#’
+ºÄÚ˜ü€‚¸	1´»
+æ©7¡ÌÓè•’İšÑö
+ÿüù¬÷âÑ®	ÅŠ	¿	à…ˆ§Ú»”	¡Ş	‚ğ³ª	•‚÷¾Ó	ô™üí	îÆ	Ÿ¤	õÂõê™äÁÂÃ°ÿ	î	–Ò	ÓàáÚÙ„	Ü³¶	õ®	ÒÔ	ÌÔ•øÇŠã’÷ªÅ	¢	ãÌ	ÕÎ§ø!ˆìÎ¨6”ËÖÕâ·®™ìÁªÃò
 ÷¨	ç	ØÁÚİ‰”ñ
 Ş¯
 œï
@@ -404,33 +408,29 @@ oÜ
 şp”	Ğ–ğİ úîXÔn¼ãÀĞÎÌâ’„Ì”Ì¶
 æğ
 ÍĞ(ºJ‚ÌğÖÄ	âÌÓ	æ•†„òÆ´İ	¼Ë	”­	„Ñ°°¼ı†¦Ä
-å¾Óâ¶û!è‰	¸Ÿ5ºÔ	ÚÆâ®òÊ	–Ê
-¢Ø”’	î˜ˆ	_Â	Ğ	Ì˜ÂêÒ‰Ò	ŞÄ	ø2Ô	È¶ÚØ€Ä	®Â	Òú–òöĞüÎ¬	#’
-ºÄÚ˜ü€‚¸	1´»
-æ©7¡ÌÓè•’İšÑö
-ÿüù¬÷âÑ®	ÅŠ	¿	à…ˆ§Ú»”	¡Ş	‚ğ³ª	•‚÷¾Ó	ô™üí	îÆ	Ÿ¤	õÂõê™äÁÂÃ°ÿ	î	–Ò	ÓàáÚÙ„	Ü³¶	õ®	ÒÔ	ÌÔ•øÇŠã’÷ªÅ	¢	ãÌ	ÕÎ§ø´»
+å¾Óâ¶û´»
 æ©7®’„»ÈŒäØ%’Š ¸7¢äc´ Ú)â®Æ€¼ºÌÅŒÓÚŸ²ÕŞì	æ¢ÄpÂÂ¿¤Õæş…¤<øŠì¤¬Òœ„ö–ôŒ	ê	„¬À¶Ù¦òººØ	¬†ªŒ	è
-ƒÈœ:S¸èÀƒ§²µ˜å¨ÄŠÔò©Ì™Îsö‰Ö“¶©”˜ˆàöêñì™;ìˆ€
+ƒÈœ:S¸èÀƒ§²µ˜å¨ÄŠÔò©Ì™Îsö‰Ö“¶©”˜ˆàöìˆ€
 œà	Æ†%üš´Í;å†Ùº
 ÅîŸö	ÚÑª	§ìƒÄ	ıŞû²
 ·®éˆËªñ
-û£¯ÈÅ µ„ùØ÷„•ªÅ„£œ	£˜›¥Â¥Ò­ÆÏîõÂ§æ³ºİ®§¸¹–	’Š ¸7ª·ÀÀŸ„³Ä¥®¡	˜ƒê­Ú˜²Ú)Ø1¸­®‹Ü¯	€…Ò½
-’ÙÖ²Œæö¬ÆìæŞ  ĞÜ
-’Â	É—7ÜÖÊØñò
-ô¦µ§
-ô	¯è®êæ»Èó7šÒ–¨òş ¤¿ö
-‰‚‡Ä¢ĞœÓ¾Â	ôòê°rÌê°ÖŞÇ¸°’ğäÙæ¼Ä
-œÀ²°9ßœ
+û£¯ÈÅ µ„ùØ÷„•ªÅ„£œ	£˜›¥Â¥Ò­ÆÏîõÂ§æ³ºİ®§¸¹–	œÀ²°9ßœ
 İ’	±Üùà
-!²¦œÖ9…	È‡Œé¸ÑÊızÿg÷Ì…¹¢Ëñ»õ˜™®ÑÔÛöŸĞÛÍë›ÕU›¦á£· ‹ç	œ³*ëåıø“şµ„ìõáÑ¾	è‰	¸Ÿ5¶ıì‡ªÉÌòª
+!²¦œÖ9…	È‡Œé¸ÑÊızÿg÷Ì…¹¢Ëñ»õ˜™®ÑÔÛöŸĞÛÍë›ÕU›¦á£· ‹ç	œ³*ëåıø“şµ„ìõáÑ¾’Š ¸7ª·ÀÀŸ„³Ä¥®¡	˜ƒê­Ú˜²Ú)Ø1¸­®‹Ü¯	€…Ò½
+’ÙÖ²Œæö¬ÆìæŞ  ĞÜ
+’ÂÉ—7ÜÖÊØñò
+ô¦µ§
+ô	¯è®êšÒ–¨òş ¤¿ö
+‰‚‡Ä¢ĞœÓ¾Â	ôòê°rÌê°ÖŞÇ¸°’ğäÙæ¼Ä
+	è‰	¸Ÿ5¶ıì‡ªÉÌòª
 ì~šİü÷4ôò	¬÷4	Á’Ì
 ´¤ÀÛÚìµÖØÜµøíÔ‹ªu ‰’ÿêà	œ¶¢ƒŠ„øßŞà„Ş	”úœ°À´°²°ìßÀÖò¨ÈŞÆ“¤õüáŠè€ÄÊ×àİÄı–?ĞéÌòÚÀ†ğÄÀâö4–Ô“¢—ä¡àÀæèõäÖõ¶¿5›ÎÒÒêŒğÜùØÑ¼G²•¬™ºˆ¯„åäÍˆ	Æšå¶İ¬	ëœú„î”
-íºÁøğ¢±à³Â²¦œÖ9	è™ »®€ôÌæ3ØÍ´Í
+íºÁøğ¢±à³Â€Âˆ<Ù¯±T¹ÛáÛ¡ß	«±Ç—áÅåÕ
+ı²¦œÖ9	è™ »®€ôÌæ3ØÍ´Í
 ®½¬‚´»†gàĞô½’£ÆÂ÷²²;Ã“·åƒİ‡ìáñÕ	¥
 ‡‘©Î¼¦®ç°ÇÌÔæ™¨¼â‚ß
 Øì
-â…¶³â€Âˆ<Ù¯±T¹ÛáÛ¡ß	«±Ç—áÅåÕ
-ı	€Âˆ<6´ÛÂÉUÿ	üı€¡ÜÜ¸Ü¢¨¨ğ¹<E°
+â…¶³â€Âˆ<6´ÛÂÉUÿ	üı€¡ÜÜ¸Ü¢E°
 è¨¶	ş	ú¢öò
 –‘†
 âè‚4Ş×ˆŒ­ü¤ä€6†ÖìA ¼Â‰=¿ÊÏÌ	‚»ú£ Ÿ
@@ -438,10 +438,7 @@ oÜ
 Î¼ºÍ¨E¾”‰ÈÑ®ßü‡â÷Ì¡èïøû
 ¸»ş¹Ø­–•ŞÔÏú“	˜ÅŞÛˆ½úÅ¼Ã‚ï
 æÉ¸í¤¥‚·ÔÆùÚÇÆØ5Ö•„Ñìı˜§Äá¨Ûäù	õ½Ìãœ'€	ë
-ÀõÒ/ ¼Â‰=Êé°”ÖCâ	Ú±Úú–	¹®‰šŞ¶›üäèØš	É	ÌŞ£®†®Pîœ°ÍÌ"à°ìÔš«ÚÊ¼ÛòÙ²[Ö¹	–ıèÊ–¯¨J¸ÉÖ”¶™
-ÈëßŸ’ô
-¥Ş	™Ú
-½ï	†Ë¹åäõ+Æõ¬–<šôÆÿú
+ÀõÒ+Æõ¬–<šôÆÿú
 ğ†
 èüúŠÄ¨öò	æ–À
  °ğšÔš¦¾ò¾¸€	à´Ôæì
@@ -460,9 +457,10 @@ oÜ
 Æ¿è¹Ôñ|«•§‡Íõóååj›Ò¡°Ú“¶óœ«Ã~·ŞÅiÇS÷ˆ½º±Ê
 ©Ğ
 ¸Ã˜£´•Té¦­Ô¡Ä“ÄåòÏ¦Å†ÙÔûÔ‰ä
-ç¬	³„	µà¯¦íº“€œÀ²°9çöÉ	†
-®´Ø	î“–ÂÀüâ
-ğĞ©Èãš«¸‘)¾¿‚Ù9î ˜ªöü
+ç¬	³„	µà¯¦íº“€/ ¼Â‰=Êé°”ÖCâ	Ú±Úú–	¹®‰šŞ¶›üäèØš	É	ÌŞ£®†®Pîœ°ÍÌ"à°ìÔš«ÚÊ¼ÛòÙ²[Ö¹	–ıèÊ–¯¨J¸ÉÖ”¶™
+ÈëßŸ’ô
+¥Ş	™Ú
+½ï	†Ë¹åäõ)¾¿‚Ù9î ˜ªöü
 ü¦
 Ú¬’Ø	ÖšÀwâó‚¬èè–.æÿî
 …ºŞ	—ŒßäÃÚÕ¬‘œÜ˜Æ²ñ†’'æöêè‚É’±Œã ªö}ö{À¨¬•ò
@@ -471,7 +469,19 @@ oÜ
 ê—Ôë
  ­–¡üÕ	ş÷ò¹È™Ğÿº'¦ìé;—ıÅìõëöÏÃÕ½û[ëÕÃ«
 ¥\ÍŒ±î	‰»İd»4ãœŸª	—‡+½ıÉôÏáİ­‹ç‰´ÓÕñÄÛĞ•¿‰®‹Ş“û
-³¯ç	¹	ÓÛ1¾¿‚Ù9ôë¦L‘
+³¯ç	¹	ÓÛœÀ²°9çöÉ	†
+®´Ø	î“–ÂÀüâ
+ğĞ©Èãš«¸‘9¤½Ğë5Ö›¤‚‘	¢¼ä‚ÚàäáŞ§ğÁîœäOˆ’äEş°ú£ø
+‹
+˜
+•ÈÃ¾	Ï
+æ	›	º
+Î†¾èîĞ‚šúØ¿öµÖæ²¤ª	ïä¾	¢¾LüyòÛÄfğ	€„	½âv
+Êşâ´Ò
+ÆÀüº¢®†	ê
+æŠ	†¸
+ğ
+’²	îˆÔ1¾¿‚Ù9ôë¦L‘
 9ó
 ¢û¦Ó
 –÷
@@ -485,17 +495,7 @@ h£…	ÁØ›û×Êë
 ´
 ŞD´õŒ­	Ş¯Ø‘	Èü–È®Ÿ”³îËØ­É¹	¤
 ¥®<€Ãø­¶£¶ø¾´6ú“°	ŸÎ¿wëÄ•¢•î
-˜¤Ò˜ÀŠÍê	í’š¶¿çæ¹ÒŸäñ¦	”ÄøÊ­Ã¶×üñæØ€€)¤½Ğë5Ö›¤‚‘	¢¼ä‚ÚàäáŞ§ğÁîœäOˆ’äEş°ú£ø
-‹
-˜
-•ÈÃ¾	Ï
-æ	›	º
-Î†¾èîĞ‚šúØ¿öµÖæ²¤ª	ïä¾	¢¾LüyòÛÄ„â¨Œ9fğ	€„	½âv
-Êşâ´Ò
-ÆÀüº¢®†	ê
-æŠ	†¸
-ğ
-’²	îˆÔ!´ĞšÎ>ÎâŒü	ôÎ
+˜¤Ò˜ÀŠÍê	í’š¶¿çæ¹ÒŸäñ¦	”ÄøÊ­Ã¶×üñæØ€€!´ĞšÎ>ÎâŒü	ôÎ
 øÎ
 Öæ
 öäŠì
@@ -507,12 +507,10 @@ h£…	ÁØ›û×Êë
 ºÒÚ	–´	şˆ	€ÒÎ¨À¾	 –ˆ E¶ãÎ˜Aõæáø	“„êóüÕ¶Ùñ¿Œ§–á¨áØßŞùı›ü±†Ï°ı²åæÉÔ×’ÑÀõ°ßÄıÜ¯¾ÿ¢ƒ™ÕfÕ¬óäãÄáÈ¹¨¿…àÛÜíÜÕ”ëô	Ñ®	¯îô÷Èµ
 ñú—œ
 üËê»’ŞçŠ‡	Ç´Åğõ¦é’¿âã
-Ğ«Ì©	è©˜Ç˜‘¨í¦éw©ÍÆõ¬–<ü
-¹
-’õ«Ë›‘§	–ÍŒ:ŒŠĞSÔúºšˆèó¨ŸÉ!¦Ùˆ˜:Šš®ä¤ŠÀĞŠÎ˜
+Ğ«Ì©	è©˜Ç˜‘¨í¦éw©Í	–ÍŒ:ŒŠĞSÔúºšˆèó¨ŸÉ!¦Ùˆ˜:Šš®ä¤ŠÀĞŠÎ˜
 ²Èú¾æ´
 ²ÂêÒ¤°¨ô¦	ö´	
-´ÙâüÊÎğ´ÊÈØä¬Øˆ¼–Š¢ÂğË„æ¬¶Ô„ÚÓ!˜­À²;ı´	Œô	‡À	íÒ	¶¾	ğ	Èš	dì	‚
+´ÙâüÊÎğ´ÊÈØä¬Øˆ¼–Š¢ÂğË„æ¬¶Ô„ÚÓB˜­À²;ı´	Œô	‡À	íÒ	¶¾	ğ	Èš	dì	‚
 ©âÂÄ	â	›Ô	ÿ¾	ü†	§€
 «	„ËÎ	¦
 ÅŠ	¶€	Ìğ	ç€
@@ -522,14 +520,16 @@ h£…	ÁØ›û×Êë
 Ğ 
 öÌú²
 Éš
-±Æ‰Ú	"˜¦˜ã=Ôš–	òö
+±Æ‰Ú	Ôš–	òö
 úîÆ	/Â	ĞĞş	úÄØŞÚ­ª	ÀÌîÜ’°şÀÈ¾
 ÄÊœüøØÄ.˜	L¸	¢	¦À†	Üæ
 ÜÆšê”	¤ä„¾´†ÜÌÈâÚ²
 %¼…òé?á°ÅÖã
 âóôÉª‹ò‹¾ß
 ¢‹˜¹¸ß	´™	Ø‰ôÇ
-„Ù	Şé¨“òËŞ©	úÙ ™’÷¤Ë°éì™€‹”½æ›æ¹Úé˜ÛŞ£öÏ­çÚñƒóß!˜­À²;	×ˆ±±ª	¥®ÅÄvşM’
+„Ù	Şé¨“òËŞ©	úÙ ™’÷¤Ë°éì™€‹”½æ›æ¹Úé˜ÛŞ£öÏ­çÚñƒóßÆõ¬–<ü
+¹
+’õ«Ë›‘§!˜­À²;	×ˆ±±ª	¥®ÅÄvşM’
 ¡–ˆË¢	Íöéø¿ò
 £Ô©şÃöç”òŠø4Ö€—òÏä±Üß §ÄÄü‹Ğ·ÚÛ®ÃÆ)îÜÒĞ:øÄ
 Âğø¾
@@ -539,7 +539,7 @@ h£…	ÁØ›û×Êë
 åÈ	©Œ	Ó®çòÿ´‘
 Ğ±ÄÃĞ…œ¹Êßêù	êÉ¨û€Á„ÍÈÁ¸‰¼¿„
 ³ŞÓÚ	©º
-Ö÷v»Ê‹Æß	öë°ÔÑÂÓÉïÏ¢õ·©¹WµÁº—‡‰|ó‰åœã­ç¸åÿÛÅëz›˜ÍË‰’Í¹ÕÉûìáÛÁ‹ùã–áíõÊåÓ©û¡ş»#Ê»>º Àéø¬â¸Â9Ê°ê²øÔŠ_‚=„¬œĞÒ ¸œÆÌºùÌÛğüÎ-˜øÆjô	¼ÎªÜxŞvÒÜ 
+Ö÷v»Ê‹Æß	öë°ÔÑÂÓÉïÏ¢õ·©¹WµÁº—‡‰|ó‰åœã­ç¸åÿÛÅëz›˜ÍË‰’Í¹ÕÉûìáÛÁ‹ùã–áíõÊåÓ©ûâÍ4èş=²Ãˆ¨™Ô*èë¡ş»#Ê»>º Àéø¬â¸Â9Ê°ê²øÔŠ_‚=„¬œĞÒ ¸œÆÌºùÌÛğüÎ-˜øÆjô	¼ÎªÜxŞvÒÜ 
 ì€ÒÌnŒ
 úÀ°¾Çˆ
 ÕŒÿÌ	÷ø‡¢Õ†—ÚÇªï 	¡¬Ïü
@@ -549,7 +549,7 @@ h£…	ÁØ›û×Êë
 Ùæ÷ü	çÆÅşçš© k–5Š}˜
 ¥É¶Ç’‘şµöİèğ½ ğğääæ—ÒÅ°¾
 ñ†±²
-ÁéĞ½Ê	ƒ„Öà‚äÈğÒîà œşœú°Óü,–òŒŠæºà¢Œ8ŒLÒ·”âşìöâñœ´È¸ÎğÔ–öc®´ğØ†ªkĞ¨ğòšø¡êÕğşî†ˆ¶¶†ÙÖİ¬N®°Šº+¢°¶âì¸²VÊÖ ƒ¢„öwÌ…ÒCŒ¨–ù¶ñ®ÿüš¶– ˆ”âÍ4èş=²Ãˆ¨™Ô*èë¤½Ğë5°¸
+ÁéĞ½Ê	ƒ„Öà‚äÈğÒîà œşœú°Óü,–òŒŠæºà¢Œ8ŒLÒ·”âşìöâñœ´È¸ÎğÔ–öc®´ğØ†ªkĞ¨ğòšø¡êÕğşî†ˆ¶¶†ÙÖİ¬N®°Šº+¢°¶âì¸²VÊÖ ƒ¢„öwÌ…ÒCŒ¨–ù¶ñ®ÿüš¶– ˆ”¤½Ğë5°¸
 ¨¬Ò¿®ğö…ŒøúŒ	ëœ¨ºå¤
 ¤†ú–„ÌÌ¿¼Ñ)¦èôğ5²Ø	ˆ–ÌÜª®
 èÜ¬°	ÒŠ	ÚÆÑ²ş¤–ş¨¾¦ÂÚ¼¼¯Äz’Î®Óò¼ø®ÈtÌèš€
@@ -562,7 +562,14 @@ h£…	ÁØ›û×Êë
 áİ²ßì·®óú‡À›	„ç¨ÑÈƒŒ±˜›¤˜é¢½òñôßü™æ³
  ó”Ÿì±èúÜöÌÍŠ¥’	íĞËè±‚ş¯Ô‘ ¿	ÈÇœ¦€˜›7èşcà‘Ì×”×äçÜtÜ‰¤µ¨´ŠÙ¨½ÖÁĞ¤úáî?)ô‡Œê6 úÄúÚ¬øğÂ®¹ş½şø’¬©¨¦îŠîè €¨¦
 š°°˜µÆ=Ôô‚ÿ€Î	À†Äœ¨Ãô’ºÄÊ8Â²¬è°ÁÆ
-ª‡¤‰	 …ÌÔ´±Õ´Ç¸3¦èôğ5ä“¼ø†±¶—
+ª‡¤‰	 …ÌÔ´±Õ´Ç¸”†àà2¦ãŞ³¸ÇÀÙ„‹˜Ùô
+íô—âğÜìÁ’Ò-ä¨¸¾2¶€š	ÂØ¾ø¦	¼’®âÔÊ¢	¸Â‚”º–¢Ø”ş”
+Úô¦	Î	òˆúÎ Bôğ´œ	ÒÄ¸ĞØà	¾Š¤È†	Î
+Êöú
+Èr–¼ô°Ú°®
+††”ÎÂŠĞ²öºæ	´„¨¸¤–ÈÍ5ó–ú–ñ¨“	Îù
+ª‘à³®ûèé¦´£	º½ğ‘¬Ÿ²…®‹¾
+…ÊÓÀ‡ª3¦èôğ5ä“¼ø†±¶—
 Ò±
 «›ßÆÕ
 ş4ò
@@ -573,14 +580,7 @@ h£…	ÁØ›û×Êë
 µ¼
 µ¢	±”
 ‘ŒÁüûˆåó¥ğƒšı	î
-·ä¹	©éÉŸÍÆ­’	çúˆÜÕ¾{”†àà2¦ãŞ³¸ÇÀÙ„‹˜Ùô
-íô—âğÜìÁ’Ò-ä¨¸¾2¶€š	ÂØ¾ø¦	¼’®âÔÊ¢	¸Â‚”º–¢Ø”ş”
-Úô¦	Î	òˆúÎ Bôğ´œ	ÒÄ¸ĞØà	¾Š¤È†	Î
-Êöú
-Èr–¼ô°Ú°®
-††”ÎÂŠĞ²öºæ	´„¨¸¤–ÈÍ5ó–ú–ñ¨“	Îù
-ª‘à³®ûèé¦´£	º½ğ‘¬Ÿ²…®‹¾
-…ÊÓÀ‡ª1¤–ÈÍ5ğÓ’³¼ÙÂ
+·ä¹	©éÉŸÍÆ­’	çúˆÜÕ¾{1¤–ÈÍ5ğÓ’³¼ÙÂ
 £	’¹à¶‰Ö‘À	…
 
 Û	â±
@@ -608,7 +608,19 @@ h£…	ÁØ›û×Êë
 œšÄ ŞÜ¦	ÆÌ¸
 ¶	Ì®
 °§	”ÙŒ	·	N 	û¬	İ	Çš	¢	ÿ¤»
-êõÆ‹ö®	ó°	©	 ÅÔ£şşÊ	ÃŠ	Í¨	‘ì	É	øñ²Û¢ˆğå¼		¹äTÌ	Ù¢	‘¨ÿ’	!Ô•–œ1ºÇ¢³	Ä)úİYíÕ—Ş×ºÁ‚«	£
+êõÆ‹ö®	ó°	©	 ÅÔ£şşÊ	ÃŠ	Í¨	‘ì	É	øñ²Û¢ˆğå¼		¹äTÌ	Ù¢	‘¨ÿ’	BÔ‘È£.Ô
+Æ¾‚„	¸¤˜	VÈ	û¦	Ì² ÄêĞ¦	Ô”†Îƒü“üq®	ä Ö¬dŒ	Û	úè„	éêŸÜ$„	R€	¸è¨®†	!¶	Â‚	š ˆ
+Ğhà	Û®¡ÎŸÀ—à›†ßÒÑ¢	×	²	ìßøüöì	³ä	Ãœ	­¢	íêÁè	“‡	Œ—	ì›”	3È	Õö‘
+ˆ§
+òÕÎ{ô	“Œ	û	µ˜	íô³è”†àà2Ğå	èéĞ©Ôçğ¨şÄ2¤ï	Û
+ç	°Ë‰
+­À‡nõ•øÙ†…™wÃ
+Ş¯§¥Á	À±A–„ï1ƒ“›	Õı
+¤Õ
+£Óô	î™
+ÇïGŸ.›hñÖÕÜãV¡	½Ù
+ıQ·çã‘	íÄ‰°Óê	‘›É‘Ñ–—Û	ıî¿Å
+Ã•ñ¥z¡ó	ºÇ¢³	Ä)úİYíÕ—Ş×ºÁ‚«	£
 İˆ²­
 ¤åÆÑ‡€Ë‚ÉÊ
 ºœäÂ
@@ -620,19 +632,7 @@ h£…	ÁØ›û×Êë
 ğ!ÚÄÎƒ0äéØ¡´ŸŠªœŞğÈË¶¨şÙT³Ú™®û·…ä“	ÈÎå	º”Ñˆéø†±ğí€‹´›
 »	ß¿é	«Ìó
 ·»
-œù˜—şÕBÔ‘È£.Ô
-Æ¾‚„	¸¤˜	VÈ	û¦	Ì² ÄêĞ¦	Ô”†Îƒü“üq®	ä Ö¬dŒ	Û	úè„	éêŸÜ$„	R€	¸è¨®†	!¶	Â‚	š ˆ
-Ğhà	Û®¡ÎŸÀ—à›†ßÒÑ¢	×	²	ìßøüöì	³ä	Ãœ	­¢	íêÁè	“‡	Œ—	ì›”	3È	Õö‘
-ˆ§
-òÕÎ{ô	“Œ	û	µ˜	íô³è”†àà2Ğå	èéĞ©Ôçğ¨şÄ2¤ï	Û
-ç	°Ë‰
-­À‡nõ•øÙ†…™wÃ
-Ş¯§¥Á	À±!–„ï1ƒ“›	Õı
-¤Õ
-£Óô	î™
-ÇïGŸ.›hñÖÕÜãV¡	½Ù
-ıQ·çã‘	íÄ‰°Óê	‘›É‘Ñ–—Û	ıî¿Å
-Ã•ñ¥z¡ó	Ô‘È£.£	ò‘¤.Æ©¸	Ü™­æÅ–=˜¯—9ŒÖî-òîº–	
+œù˜—şÕÔ‘È£.£	ò‘¤.Æ©¸	Ü™­æÅ–=˜¯—9ŒÖî-òîº–	
 
 *¶ªŒØ²¾¤	®’
 8î	ôàöêşÄ¾Ü‚ö°
@@ -654,21 +654,7 @@ h
 ¼¤Àª¢üğÄøØĞ–úÎÔ¨ØúĞ„˜	ô	ÖĞŒ
  	!ÜÓ"ØŒ1·Ê	ø¬òÓ²Ùû¸ùÀô¼ä	ìä‹ªûÎ•Ğ±˜
 ±–±ªœÜ»Ú½†®‚ƒ
-è§Ä¿	¤kˆ£	ƒ®kæ¸Ì[Ö´Ê­	ŒÁÌuŒÖî-¸ı”Ù°•È	¨‰Æïâ	Ãä	Ã©	ıî	çâã}õ®ùÊË ƒ~Ãé·R÷¥­ç§Ÿ
-÷©ÉÓû—ÕåÁ£ªù¾·û	‰Í©¤ç/é¯á­…
-Í…ß¯¹…ñ Å…¿å	›ÿ†¯…ıÏÛùÉ•Íùõ	Ã¥‹£ã­Éí¿Úû"å›ßÕ³Ğ§Çÿû£;¯ıŸ•…ñ¡¥¹/‘zõÛ…×_‹ñ±B¯•)ƒRƒ¶ŸÕÕÉ“ì‘…±ÉëË¥Û•ßÇûÛµÓtÃóõ¡½2³ãsÓÒçÏÃ…©‡…‘óûÍ™©ß™–¿ãı.£f¡4­åû™±¶åÿ‘‡Áƒµ‡u¼š¿%Âôâ	ˆ¦¨‡øÇØ1œš¤µ¶øˆqÎ«ĞÙÌİüË
-¢”éæ¶œœàúÔ
-â
-âŒğ®¨èˆ	À’ŸĞ²ø¤	ş¾èàú¢
-àì’Æ„¼”ÄŞFòÂöÜ
-œÀÖÂ¦ìŒÊ”‚Ÿò£¤ìĞòšÂŒ¨Á¸ƒÖ›‚•–rğˆ¶Úªö¼”â®Âú¼Ö¢Äò ¼Ì¬Ø	Ä
-Æşˆ
-Î
-¦ŞŒ®°	è
-ª è¢¢ä°†Âü¼’‚	ô¦–ÊD˜ŞàæêüÖ ’ŞØğ’ÚŞ¸ø îòÛì	’Æ ¢Ö¾œ	Ää	ÜÀèâÂPÊú„úäºš¨€‚ö¨ì¦’ĞŠæ	º
-¸
-œ
-Àšîöä®êÈ ê„ˆø„Œ'¼Ï)¨ì<q¬¦'¨Œ*½¨ÓŞ©¼
+è§Ä¿	¤kˆ£	ƒ®kæ¸Ì[Ö´Ê­	ŒÁÌ„Œ'¼Ï)¨ì<q¬¦'¨Œ*½¨ÓŞ©¼
 ‡õ
 à—êã
 „	‹ò
@@ -684,7 +670,27 @@ h
  ÷	 ·ö•‰¡-Á´Ÿ
 €÷Ê
 ¦Áş¿‚çê±	¬ÙÀ…–ù	˜ã¤×¨¥«	Š…	¬Û²éÆûDÍ
-¸‹	„õúá’ÿ	¨I¨ÖäAšÑúõ¦Ï¤¨M¨%´‹ ‘Ü»²Û¯Ør¦.ª˜ÌÊÖÁ	ıòËÇäû’û0ĞŠuêâĞÓ˜ûø‰Œ†AœäÔŒ)úÛŒ
+¸‹	„õúá’ÿ	¨I¨ÖäAšÑúõ¦Ï¤¨M¨%´‹ ‘Ü»²Û¯Ør¦.ª˜ÌÊÖÁ	ıòËÇäû’û0ĞŠuêâĞÓ˜ûø‰Œ†uŒÖî-¸ı”Ù°•È	¨‰Æïâ	Ãä	Ã©	ıî	çâã}õ®ùÊË ƒ~Ãé·R÷¥­ç§Ÿ
+÷©ÉÓû—ÕåÁ£ªù¾·û	‰Í©¤ç/é¯á­…
+Í…ß¯¹…ñ Å…¿å	›ÿ†¯…ıÏÛùÉ•Íùõ	Ã¥‹£ã­Éí¿Úû"å›ßÕ³Ğ§Çÿû£;¯ıŸ•…ñ¡¥¹/‘zõÛ…×_‹ñ±B¯•)ƒRƒ¶ŸÕÕÉ“ì‘…±ÉëË¥Û•ßÇûÛµÓtÃóõ¡½2³ãsÓÒçÏÃ…©‡…‘óûÍ™©ß™–¿ãı.£f¡4­åû™±¶åÿ‘‡Áƒµ‡u¼š¿%Âôâ	ˆ¦¨‡øÇØ1œš¤µ¶øˆqÎ«ĞÙÌİüË
+¢”éæ¶œœàúÔ
+â
+âŒğ®¨èˆ	À’ŸĞ²ø¤	ş¾èàú¢
+àì’Æ„¼”ÄŞFòÂöÜ
+œÀÖÂ¦ìŒÊ”‚Ÿò£¤ìĞòšÂŒ¨Á¸ƒÖ›‚•–rğˆ¶Úªö¼”â®Âú¼Ö¢Äò ¼Ì¬Ø	Ä
+Æşˆ
+Î
+¦ŞŒ®°	è
+ª è¢¢ä°†Âü¼’‚	ô¦–ÊD˜ŞàæêüÖ ’ŞØğ’ÚŞ¸ø îòÛì	’Æ ¢Ö¾œ	Ää	ÜÀèâÂPÊú„úäºš¨€‚ö¨ì¦’ĞŠæ	º
+¸
+œ
+Àšîöä®êÈ ê„ˆø1Èìè-¯Åû·£…—‡ï÷°›ÕÕÏÇÇËN‡µÍïÁïñ—±¾Õ	£
+•¿ÙãÇ
+yë™Ë—ã¥ßoË‡	¯Ã½¨×·İİ­Ù›É
+ã	Ã•Õ	ÙŸùË•	õË±½	¹	ÿ­
+íá™Ù¥‡	¡‰	
+×	óÏÍ½
+³AœäÔŒ)úÛŒ
 ƒ¤—	¼É
 ¢	ˆ×	şóü¡²Í
 †“Ù‘º…â—
@@ -713,13 +719,17 @@ h
 ©	è¶Áó£¿Ï	Ñ«ãŒF³	û“·áË‡
 Û»ŸÃ›	¡C‘	àæ÷º¡™ƒÒ	Ã²½Î€¡Ø±Ñççé
 ıJ¡™‡ª±»“ğ§·ÉÜõ³
-öÖ¢ş,ßÚ×äÃú­¥ñ@Ç§ù‰ƒË´1Èìè-¯Åû·£…—‡ï÷°›ÕÕÏÇÇËN‡µÍïÁïñ—±¾Õ	£
-•¿ÙãÇ
-yë™Ë—ã¥ßoË‡	¯Ã½¨×·İİ­Ù›É
-ã	Ã•Õ	ÙŸùË•	õË±½	¹	ÿ­
-íá™Ù¥‡	¡‰	
-×	óÏÍ½
-³	”ïøê+º÷úÉÌÁ´	÷
+öÖ¢ş,ßÚ×äÃú­¥ñ@Ç§ù‰ƒË´!œö˜Ş.å½éó»Ó­¹åáó	ó³ë
+å
+û
+©
+Á	—‹
+‘Éµ÷½Óõå	…ëÀ…Y“Ñ©Ã	ñ™­
+
+û
+
+Ë¥•¿ß‡
+¥±•“ç÷İÕ×‘‡Å		”ïøê+º÷úÉÌÁ´	÷
 òõÂ¿°ÇÒ×)ş¤¦+†Éê	Ô	¡š
 ßÜ
 U¼	—¶
@@ -757,17 +767,7 @@ fÓ	Ù¬½Öë	¢—
 ¡Ã
 Ë°	É’á
 “¯
-”×‚Í‚!œö˜Ş.å½éó»Ó­¹åáó	ó³ë
-å
-û
-©
-Á	—‹
-‘Éµ÷½Óõå	…ëÀ…Y“Ñ©Ã	ñ™­
-
-û
-
-Ë¥•¿ß‡
-¥±•“ç÷İÕ×‘‡Å	1Œ¢öµ0Äªò­„„ ˜„Ğ¢Ô	‚¬è¼HâºÜƒº‹æôøŞŞ_Úäâ‹ĞÛ’ÇŞë¼‹¶
+”×‚Í‚1Œ¢öµ0Äªò­„„ ˜„Ğ¢Ô	‚¬è¼HâºÜƒº‹æôøŞŞ_Úäâ‹ĞÛ’ÇŞë¼‹¶
 é¶¹üºâµÖİô£âùşÚŞF‚ƒ™üÅªçÆçæ‘–Ñ¾‹¾ô•˜oèÛ¢	Õ	ŞÑÖë¨Ù¬«¸¿.°§¼Ø/å¬	ü¦	ÄŞ	ÎÈ¦z’äq¢8ä	Ş’ş
 Âî¨BÖ
 ò
@@ -775,12 +775,12 @@ fÓ	Ù¬½Öë	¢—
 «Ô‘~ïÆµ‚Š÷
 °	Ë×’ë³ÅÌ½	Ôı:É–™Ÿãôµéü÷³
 ’
-™™ùÎ·ò¶çªå1±ò‹
+™™ùÎ·ò/¶çªå1±ò‹
 ¨•à	á‚Ñ	ËÖ¡„Ó¨»š
 íº
 bèÜ€­ÄÒÁ–İ³€ÊªÚè	•
 ªÓÓã	˜‡ú9 ÁjëÆ
-Šåğ¬†úµ3Êª
+ŠåğÊª
 ÖªâğÈ–Ê
 ´«ÔÁÈ¶gî	„†”
 àzà	ö¬şÖ²”Ğ	ÚnÔÜÊÒ¹/”³	ÅÑ	€	úùğŸ	È	›Âë‚Éç×bó„¿´Ã»¯©‹ûR§‘Q—Ğßh›¤½•ÁÆßl½"şü´ö-øÑ	šù	Š
@@ -827,7 +827,10 @@ Z…tŸºı	¨	‡œåÌ“Ğ
 —Û½½%©Ó•†í
 Ëã¹÷¢ßíÉ¹‘æ¡ÑÉ	Õ
 »‹…¥…«ñ€¹í§×ª×†‡µ›P¯ó
-ÑùIğšüö*ò¨Ş•Æíú>¬ŸÈà1´†¼—²
+Ñù"”ïøê+‰ˆ	Ë°­	®˜ÓâİšÁ°Œ©ú	õØ¹ıá¤½â
+ÁêÃ	û¦“	òåø	ƒ˜	Ù´Ãœ·À	Í	¨÷’ÚË	†û
+Ëş¹†—
+æåÈÓ‚Iğšüö*ò¨Ş•Æíú>¬ŸÈà1´†¼—²
 Ã’¯Š
 ¥üÚ
 ÿ°¿°‰ö	‹Òı¤
@@ -841,10 +844,7 @@ Z…tŸºı	¨	‡œåÌ“Ğ
 ö´´	¼ì	ò˜	¶†RÀ î
 œÚ	´â	¬êè[èJÖ	Ä¶îÔšÜÎªÈ	ÎğØÊÜ	¸¼	à„¸Ìàâ®
 ¬ğòØÚ	î¶
-„¨	ŠÚ"”ïøê+‰ˆ	Ë°­	®˜ÓâİšÁ°Œ©ú	õØ¹ıá¤½â
-ÁêÃ	û¦“	òåø	ƒ˜	Ù´Ãœ·À	Í	¨÷’ÚË	†û
-Ëş¹†—
-æåÈÓ‚1œö˜Ş.Û¶
+„¨	ŠÚ1œö˜Ş.Û¶
 ƒÔ§=‹åãØöª
 ‹Ìé
 ø
@@ -854,12 +854,7 @@ b£
 ´ıµ×õ¿ï³û›Ÿ·şÿ î·
 g•
 ƒ¿í
-Ñ;›éòÃ/Î	—¢ò…§	ŠÅ‹ùŠ	óÚ«ñŸŸ¾ÃşŸ‡Ç½ÏB›†‰¥ÅŠŸèëš—¤›	ˆÅ¬
-ÄÃ¹ó…›âåøÙúóç™´å¤¥Î	Á
-‹­÷Åü	úµê	± 	í¦	Ï
-¦4¨ß
-NÅ¥ï£	¯	ÒÉ
-r™ÜĞ‹Ğñ	®›¦ˆ­ÆíœÚ·­²³9­ŒŠ,ü–€†Úéî‰à 	ôğ
+Ñ9­ŒŠ,ü–€†Úéî‰à 	ôğ
 şò ¢ğÈÚ	ÌöÆº	”†	Ğšòö
 â®à
 €–	èÊ–ˆ®ôä¤	˜à
@@ -875,7 +870,20 @@ r™ÜĞ‹Ğñ	®›¦ˆ­ÆíœÚ·­²³9­ŒŠ,ü–€†Úéî‰à 	ôğ
 ½ü	Ë„
 ¿âØ˜È‚ê–šá„¯ÆÎ¾ñAÛÆê«,ì”Òô¾àìô–Üò°ÖÀ¨„æ–ºèìò²şğˆ¼îºŠÌêôÚ	ê®‚_äğ ÒäŞ¨¶âº–€ˆö¢î´Ö¨‚ÊŞš˜˜œ”Ê
 ˆÜgô²Ú¸Êºü„èÆ¬äˆÈ¨’ô°àêPĞè	ÊúÂòÂĞ¢¢üØèú¦ˆÔ¼¬¬‚î¶¬²ÀôŒ
-¸êäÎ	¬­ŒŠ,ù× Åà÷¤	Û	$ƒô
+¸êäÎ	¬;›éòÃ/Î	—¢ò…§	ŠÅ‹ùŠ	óÚ«ñŸŸ¾ÃşŸ‡Ç½ÏB›†‰¥ÅŠŸèëš—¤›	ˆÅ¬
+ÄÃ¹ó…›âåøÙúóç™´å¤¥Î	Á
+‹­÷Åü	úµê	± 	í¦	Ï
+¦4¨ß
+NÅ¥ï£	¯	ÒÉ
+r™ÜĞ‹Ğñ	®›¦ˆ­ÆíœÚ·­²³IÑÜ
+è“)Ú¼µ€9°„œÓ	ôıšıÂ§ş•	æYÅº§ÚÑ€›¢• ‘ÈÌÂÇˆØÚ
+î 	äˆ
+‚¾/ş¦Àâ„øØÜ²º¾Ğ–äxà¦ÔÿŠÛ	¼/ğéê¹ê¤¬€–	¶Ğ	°	çô	Öö	ÍÄ	ğ´â–òŞöğÈ¤šü²º‚ª	ŸÚ	,Ğ„ğ	À	º’
+ß˜Ö–	˜€	øè¤’¤Ø†Î¶¤Ä†ª¶¼	úèîêâò¤1¥Úı)¸÷ä›ÖáÍ§®?Ì¸Ä‘”±î£˜Ù’ãÖ:äõ¤¥†© ÄÎ;ê³±œ³ö¹Ê°Â™
+Ä“¾!€	ã¸õ’ù’÷¨×à·ÚÕœõúÅ	Î(ïúÃ¦¡	şãÖÍ
+Ö‰â÷Ö—
+öá
+°ú­ŒŠ,ù× Åà÷¤	Û	$ƒô
 ˜é+«ì­÷
 °	ûá	º‰æ
 ıö	ãÇ÷
@@ -887,19 +895,16 @@ r™ÜĞ‹Ğñ	®›¦ˆ­ÆíœÚ·­²³9­ŒŠ,ü–€†Úéî‰à 	ôğ
 šÍ›
 µƒ“
 Á­
-3‹IÑÜ
-è“)Ú¼µ€9°„œÓ	ôıšıÂ§ş•	æYÅº§ÚÑ€›¢• ‘ÈÌÂÇˆØÚ
-î 	äˆ
-‚¾/ş¦Àâ„øØÜ²º¾Ğ–äxà¦ÔÿŠÛ	¼/ğéê¹ê¤¬€–	¶Ğ	°	çô	Öö	ÍÄ	ğ´â–òŞöğÈ¤šü²º‚ª	ŸÚ	,Ğ„ğ	À	º’
-ß˜Ö–	˜€	øè¤’¤Ø†Î¶¤Ä†ª¶¼	úèîêâò¤1¥Úı)¸÷ä›ÖáÍ§®?Ì¸Ä‘”±î£˜Ù’ãÖ:äõ¤¥†© ÄÎ;ê³±œ³ö¹Ê°Â™
-Ä“¾!€	ã¸õ’ù’÷¨×à·ÚÕœõúÅ	Î(ïúÃ¦¡	şãÖÍ
-Ö‰â÷Ö—
-öá
-°ú¥Úı)äŞü’¶ä„Ê˜Âœô°í¢·€™ÄÛÈÂâ¥Ô¼´œÀîäç¼ø”*œä²´ı¬£ü” ˜	˜Ï àâŞ
-ÊâÜÚ¾€Ó„	Îê–ŒŠ¦æ	ÅÁÖş*§ÂÈ¬¼Ê´Û	‚²m¶’1¡Ãˆê+¦±	¢Û
+3‹	ÅÁÖş*§ÂÈ¬¼Ê´Û	‚²m¶’1¡Ãˆê+¦±	¢Û
 ÌÏùú‘ÚÉª›ˆdª‘œ©	€ù–»
 ª»Œíöÿòâ¦	¤¾	÷ 	ı´	ÿÄ	±Ø•îÏ®	ñ²	¹ìÑîŠô²	ÁÊ	ï	ıüË†	œÚ	‘îJÜ	„ö ¶˜Ş	“Ş	Áæ	û
-öÑÚ	«à	²‚	9ú	˜À	•ä	i×àˆ(µ
+öÑÚ	«à	²‚	9ú	˜À	•ä	¥Úı)äŞü’¶ä„Ê˜Âœô°í¢·€™ÄÛÈÂâ¥Ô¼´œÀîäç¼ø”*œä²´ı¬£ü” ˜	˜Ï àâŞ
+ÊâÜÚ¾€Ó„	Îê–ŒŠ¦æyÑÜ
+è“)ãÁå¡	½™	ğ­	İß
+»ÃïNç	à
+í»å©Ë
+ğ
+ùÅÍÇ	Éÿé“µ
 ñàÕÌÕ	–·	œ·œ¢’»ÿÍ­	ìë	î	¦
 ‹ó^õÀÑÚË¢«ÎBW€	óê€—	à³˜¡	¸¸Ô
 óú¤
@@ -919,12 +924,27 @@ r™ÜĞ‹Ğñ	®›¦ˆ­ÆíœÚ·­²³9­ŒŠ,ü–€†Úéî‰à 	ôğ
 ô¶Û¼
 õš‘	„Éˆ¿.Øè
 òÌøàÉ„È
-ˆÀ†	ìˆZ²¥ÎØÑÜ
-è“)ãÁå¡	½™	ğ­	İß
-»ÃïNç	à
-í»å©Ë
-ğ
-ùÅÍÇ	Éÿé“=ÅÁÖş*Ú€®æÆ˜¸í’¼ø´ş·Üóô×ĞÇè×’
+ˆÀ†	ìˆZ²¥ÎØ!‚øŠä%æ°ÄÒ’Ğ	ºœüúÚÒ	€Ä	”ÊØ	®	¾ú¸¢¾ıî¼
+ö’	ò˜†P
+úÒôÔ¢ø
+šâ	Æğˆò˜	âü
+ÜÖ½À	üØÌª
+ºÆ‚Qˆæ”'‘¼§œ	´·
+Â›	„ÉŠ—	şÍ‚	Íğ»ğ“	¶İ
+Ğû
+¼Ë
+âı	šË‚ù	ÄÇªÃú©
+È“°÷öÉŠÁ
+¢
+¼•Ş“
+ ã	†¾Ó†‹†È¤¨ğø”¾ÄòÚ¢¾€
+˜ššø¸ÎÆ¦şÔ êâØäü”	ÚˆÒäúÚæªÆšîĞ	ŞÒ¦Œô€ØÌ	Ì„
+Ä–æ–	¾à°™€‰ààŠâÎ¢‰ØéÄãâ­®ıŒ„ò‰ğ~òÂÆÄ„Ì!şü´ö-Û
+¥éã½ñ	“»‘£µ±×
+Á±õ½§÷×ß	Ã…Ã¡ë«	¿õ±ÍÁ·ãÏ	Ï	¹ÓÍ¯ïŸëÙıÑ¹
+“³ñãÇ±
+á¯Ùë‘ÅçÍ
+=ÅÁÖş*Ú€®æÆ˜¸í’¼ø´ş·Üóô×ĞÇè×’
 Ñş³	œ
 ë¾		üŸŠ¡Ôãàü˜_üá„Ùğ‰î¿Â9ı¡Çˆñò‹÷·çËÙõÇÇ°™€ñÖë³ë¿	ï	å¿Ÿ_íÍ
 ôÁµóß	ÇÕçÕ¡÷í
@@ -935,27 +955,7 @@ r™ÜĞ‹Ğñ	®›¦ˆ­ÆíœÚ·­²³9­ŒŠ,ü–€†Úéî‰à 	ôğ
 Ğ‹–µ	ÎÁ¶÷ Í¼¡È	İ¤É
 	íÒ§†‘Ö›ò©¸‹	ë°ÃğÿÛœÙ”	ú 
 ‡ì
-'!‚øŠä%æ°ÄÒ’Ğ	ºœüúÚÒ	€Ä	”ÊØ	®	¾ú¸¢¾ıî¼
-ö’	ò˜†P
-úÒôÔ¢ø
-šâ	Æğˆò˜	âü
-ÜÖ½À	üØÌª
-ºÆ‚!ˆæ”'‘¼§œ	´·
-Â›	„ÉŠ—	şÍ‚	Íğ»ğ“	¶İ
-Ğû
-¼Ë
-âı	šË‚ù	ÄÇªÃú©
-È“°÷öÉŠÁ
-¢
-¼•Ş“
- ã	†¾Ó†‹†1”íş¼(È¤¨ğø”¾ÄòÚ¢¾€
-˜ššø¸ÎÆ¦şÔ êâØäü”	ÚˆÒäúÚæªÆšîĞ	ŞÒ¦Œô€ØÌ	Ì„
-Ä–æ–	¾à°™€‰ààŠâÎ¢‰ØéÄãâ­®ıŒ„ò‰ğ~òÂÆÄ„Ì!şü´ö-Û
-¥éã½ñ	“»‘£µ±×
-Á±õ½§÷×ß	Ã…Ã¡ë«	¿õ±ÍÁ·ãÏ	Ï	¹ÓÍ¯ïŸëÙıÑ¹
-“³ñãÇ±
-á¯Ùë‘ÅçÍ
-1ˆæ”'šBª
+'1ˆæ”'šBª
 Æ†
 ôšrò¶È
 î¬+È
@@ -978,17 +978,7 @@ r™ÜĞ‹Ğñ	®›¦ˆ­ÆíœÚ·­²³9­ŒŠ,ü–€†Úéî‰à 	ôğ
 Â²º
 Ø¤	–„	ÖèÒ²
 ?æ®˜ &¼øàæ’
-ªœ	äÚÆ´‚	Ú¨š†¤Í€¬¼¾¦â®š¾ÒŠì˜ŞÎ¸îÖ¦ ¾ÊŞäx”»%šŞìªàˆÀ	¾œ	ÒæäØül¬°„ ú¨˜ŠøŞ ®ˆšÆ¬€¼¶X¤äğÔˆšˆªÊü²¸œÚ°ÄòÂøöîĞÜüô¦ĞüÚgœÆ¶Lşº‹ õı„»§µ¨ßÓû”
-ƒ	¶¡<ÕåÃû¯ná9ì©ğ‰ğæÂ½Æ¯üè	Çî¨Ş…´	¯Ê	ò”	Èúî
-ò¬Îî¢œŠ
-…
-ZÄ¤æäƒ	Ø½†	­Ü
-kò²¨æÄ¦	„œ
-
-Ê¾…	à
-›ş®	ü¾ˆ†şˆ	Ÿ”àÂÍÄqÊ ‚pä
-½¦ÑğÁğİ
-’ÈÑŸ÷Ç¡ëºÑî‡×®ø€=š³¸Ôˆò–Şäú¢ü	€æèŠˆòÊ
+ªœ	äÚÆ´‚	Ú¨š†¤Í€¬¼¾¦â®š¾ÒŠì˜ŞÎ¸îÖ¦ ¾ÊŞäx”»%šŞìªàˆÀ	¾œ	ÒæäØül¬°„ ú¨˜ŠøŞ ®ˆšÆ¬€¼¶X¤äğÔˆšˆªÊü²¸œÚ°ÄòÂøöîĞÜüô¦ĞüÚgœÆ¶Lş=š³¸Ôˆò–Şäú¢ü	€æèŠˆòÊ
 ¼	Öâà˜ÔÎ°’ä
 œ	èäôöâ¤ØÌªÎ
 ì
@@ -1007,7 +997,29 @@ kò²¨æÄ¦	„œ
 	Ú¡ í"³šÉ”ÅÖ£¤îÕÊ¹ÌÎŠgÚçˆÕ%ãÑÁİÕÅ‘•‡ï
 Ë­óƒí
 ï«·³ë
-Å­­ı‹ïï£©¥¥ãÉ±±áıÅËãÛ©Û×ıçÛ»±Ë‡Ï	Ãï	Ü÷µŸ	×¯	ıãÕ½ï	‹	Ïß	ı«	šõ	¨Aƒ	ÛõËóåá«£‹	½ã½»±õéñûû£	Ã^“	•	Ï™µÕ¥·…³ù	¥­Ã	©³ï‘Ù£	ëÍ°ƒ	óÉ×±ï;õ‰×ıİ×‰‡ç‡¹ÕÏõÇ<ùãÓ¥ÿß½‹	İ§‚÷R©	Õ­ë½Á¿‰±å½	™Ó„ù«	™·ïÉŒíOïÇ‹	¿‰“‰£»ÅÍÛmš³¸ÔÔ	“Ü	¬ÇÌ
+Å­­ı‹ïï£©¥¥ãÉ±±áıÅËãÛ©Û×ıçÛ»±Ë‡Ï	Ãï	Ü÷µŸ	×¯	ıãÕ½ï	‹	Ïß	ı«	šõ	¨Aƒ	ÛõËóåá«£‹	½ã½»±õéñûû£	Ã^“	•	Ï™µÕ¥·…³ù	¥­Ã	©³ï‘Ù£	ëÍ°ƒ	óÉ×±ï;õ‰×ıİ×‰‡ç‡¹ÕÏõÇ<ùãÓ¥ÿß½‹	İ§‚÷R©	Õ­ë½Á¿‰±å½	™Ó„ù«	™·ïÉŒíOïÇ‹	¿‰“‰£»ÅÍÛº‹ õı„»§µ¨ßÓû”
+ƒ	¶¡<ÕåÃû¯ná9ì©ğ‰ğæÂ½Æ¯üè	Çî¨Ş…´	¯Ê	ò”	Èúî
+ò¬Îî¢œŠ
+…
+ZÄ¤æäƒ	Ø½†	­Ü
+kò²¨æÄ¦	„œ
+
+Ê¾…	à
+›ş®	ü¾ˆ†şˆ	Ÿ”àÂÍÄqÊ ‚pä
+½¦ÑğÁğİ
+’ÈÑŸ÷Ç¡ëºÑî‡×®ø€3à·àâ °
+ş–
+ø¦	¾
+—°
+ƒ²
+İœ³Ê
+²ü	é˜
+°ä	 
+º¢®¬	ª®	ì†
+×ü½äÙËœ«ŒÏÖ
+¯âšÏÌ‰§¸Ø“ŒÛ¸­Æ•èå
+¦¢¼Ô²ßğß­øÄ¿ú	Ä©øËöóÊíÀ‘¾Áª’ÛÚ	Œ‚¹"ß´­¬ù
+è	›Ì	»ÄáŞ…àíˆ	mš³¸ÔÔ	“Ü	¬ÇÌ
 Ùšß¸°¶ã	¼“^¿	Ö¥´áæíºóÉÓ	¢
 ÕÚ§ê	?ØµŠéÚ	½Ş	ûŒ	ˆ	‡üÏîÛ	Œ·=ó	½ïÔ“º§ØïÌíêí	Ş
 ¯Äéîİî
@@ -1022,19 +1034,7 @@ kò²¨æÄ¦	„œ
 Îü	‘®	¹‚“	”õ	Fº¡Ê‡Î	êÔø„
 èĞ	ëüüˆÔÆ°ÒàŒÔÚèŞ„ê›úÖØª¾ŒĞÊğ¼	ù¾ÈÜ¤‚	£ª	­ÉÔ	î¶	ø2²æ	´œÊš
 ˜ôåì	¶	”ş ¶ö
-òşÚ¨ÒÃ®¸3à·àâ °
-ş–
-ø¦	¾
-—°
-ƒ²
-İœ³Ê
-²ü	é˜
-°ä	 
-º¢®¬	ª®	ì†
-×ü½äÙËœ«ŒÏÖ
-¯âšÏÌ‰§¸Ø“ŒÛ¸­Æ•èå
-¦¢¼Ô²ßğß­øÄ¿ú	Ä©øËöóÊíÀ‘¾Áª’ÛÚ	Œ‚¹"ß´­¬ù
-è	›Ì	»ÄáŞ…àíˆ	AŒ‚¹"ş‘”	Õ€	Òô	YØÏâ§”áÆ	ß¨Üö	¢	Ê	EŞ“¢¯ áÊ	±†	8„	Säÿö±úÖúˆ	…š	¯ÖÁ¤	ùÄ	Búì´»¨‡˜÷	Ëô£„á
+òşÚ¨ÒÃ®¸AŒ‚¹"ş‘”	Õ€	Òô	YØÏâ§”áÆ	ß¨Üö	¢	Ê	EŞ“¢¯ áÊ	±†	8„	Säÿö±úÖúˆ	…š	¯ÖÁ¤	ùÄ	Búì´»¨‡˜÷	Ëô£„á
 ò	•	„­ğ¹ŠãømÜ³ü
 ©¶Û”ó®	¥	ó˜k¢ç	è
 Í’Fö	º	“¶CúÓÀ
@@ -1054,15 +1054,7 @@ kò²¨æÄ¦	„œ
 Î±	ˆ™ÆÇ
 ÈÃ
 ö	şÃì	ãÎÓ	†­°¡ÖÏ
-èæ	ÏÌ	×Ø«ü+à·àâöúy°¶°Ø
-ÒÀì®œÂ´©Ö
-·	†Éşà„„‹Ä«ìË
-”‰ö	å
-ˆ»ªáÈƒ®	İ°æ¸›Ú‡Ä±ìüè	—Ä
-´Ò¼	èßP¸
- ˜	ÎÖ¶
-˜ğ
-˜–	»ª	Äêª¨â²	˜!ôÈÆå‡ •œØØŞú	ÈÖ
+èæ	ÏÌ	×Ø«ü!ôÈÆå‡ •œØØŞú	ÈÖ
 V¾‘¦³à
 ÿ¢İ¼ìÔ
 ®¬ƒ«¾	S°•†Õ¼È†¬…œŒ‚ÄÖ	”Ì
@@ -1070,7 +1062,15 @@ V¾‘¦³à
 ÚªÎ
 ‚‚kÒ)ä¡¶
 Ó†³¼
-ŒşÒ­!’“Æ€Ø
++à·àâöúy°¶°Ø
+ÒÀì®œÂ´©Ö
+·	†Éşà„„‹Ä«ìË
+”‰ö	å
+ˆ»ªáÈƒ®	İ°æ¸›Ú‡Ä±ìüè	—Ä
+´Ò¼	èßP¸
+ ˜	ÎÖ¶
+˜ğ
+˜–	»ª	Äêª¨â²	˜ŒşÒ­!’“Æ€Ø
 ±öÃ¢¿b”+Úéüëâ
 ‡÷¨‡€öş¯šAşÅêş ¾pÄê;æ¨²	ÄÈ
 –’šüÒÄğ¢´¨®˜Ì¬âÜ‹Öºö
@@ -1095,13 +1095,20 @@ V¾‘¦³à
 ¾îÒĞÌ
 ²ˆ	ªìüÂÌ	äî	ºÔ	´†ú	®
 ÀÔ¤	¨ºøêÄÆè´¤
-ŒÜ	ê	ˆÌ¼à$€ˆÆ¬	®Â	ëÀ	‚Ğ	ÏÊ	ä ²Ø	'ôÈÆåÆ¾¤êÚ	š¢ 	¬
-d¬ºú	–ˆ	ñÆäºº	°Ğê’
-¿ú	‚ü¥Œ	‰–ó–‹
-êûôú6şª	»¾ºƒØŞ†œ	‚	ş¬	Š—	³Ñ…×Æ£„©	Ú‡ªï’€	àÿ!ğƒÆİØğ¸ê‚ò	Ú
+ŒÜ	ê	ˆÌ¼à$€ˆÆ¬	®Â	ëÀ	‚Ğ	ÏÊ	ä ²Ø	!ğƒÆİØğ¸ê‚ò	Ú
 ¹²Æâò¨ Ò›„èèì¦)ôµÂµ„ú„Ìvæ½ÄÄÌÀ	ö
 ¨òâ¸Ç´ Ê˜æVÔwÄÍ²Æ	Ü
-¼şº¯ü)ğƒÆİşáŠ¥”
+¼şº¯ü'ôÈÆåÆ¾¤êÚ	š¢ 	¬
+d¬ºú	–ˆ	ñÆäºº	°Ğê’
+¿ú	‚ü¥Œ	‰–ó–‹
+êûôú6şª	»¾ºƒØŞ†œ	‚	ş¬	Š—	³Ñ…×Æ£„©	Ú‡ªï’€	àÿ)Ô„äü€Æ°Æİ²¾
+¶¶
+®®Ïä‘Ì
+«ÜØ¸
+-–ó˜¦‡¶Â‚m˜ªàïÆ
+³Ä¨°Pæ²	è„’øºçÌ‰¬
+Ãœè
+û•ŒîÌ…Ê¹àóò¿î‘ŞÚ	ßĞ‘°)ğƒÆİşáŠ¥”
 µ
 ˆSæ}ªÊôªÓ	¬Ì	»ÖËæ	Ã’÷Œ
 ÈŞöäú
@@ -1112,25 +1119,7 @@ d¬ºú	–ˆ	ñÆäºº	°Ğê’
 ˆ²
 $Ò›ÖØÂ¤
 À®œ˜
-—à	V¼¬)Ô„äü€Æ°Æİ²¾
-¶¶
-®®Ïä‘Ì
-«ÜØ¸
--–ó˜¦‡¶Â‚m˜ªàïÆ
-³Ä¨°Pæ²	è„’øºçÌ‰¬
-Ãœè
-û•ŒîÌ…Ê¹àóò¿î‘ŞÚ	ßĞ‘°eÔ„äüÄ	–˜	Ä”‹ÀáàâÎµ	µô	“
-ú¤¼³	¦
-ƒŞ
-§ÖÉœ°ì×„ù|µª½øâºİÌğ¬—¸Ëé…‚›
-ÀñÂ÷ŒàÊÑçÒÒ˜ìÂ¤ÔÀ²Ê»äìÈ’Â§Æ¥ôN†ƒø	‹¼™òäˆ«´WÌŒàæ²¡ø¸†Ôò
-æİàóêÇô7‚
-¬ìÚø
-Èˆ ä	ÁÚÿàÉ–æè
-Ùª¹„Ô¼£Ì½	˜Xî
-—¬‚Ô—¨Šü™	ê¥	¸¶¾›†×êÓ¨	áŠå–â½Äÿ¤
-â½ö
-ñ¼¯ÊÑœé ÒùÂ ×”ËÄ¤üÑ	şİÔö…Œ
+—à	V¼¬şİÔö…Œ
 Ùğ	²Æ
 ³Ü
 «ä	Ã˜	7ä
@@ -1158,7 +1147,18 @@ e–ù¸	åô
 ªÓê¿	Ü
 ŸÀ	÷ğ±Œö	íÜöë–Ÿ¦çöÏğ	ë¬×ö³
 Â
-… “	”Í¤å®íÜ|”	ã	–œ	ç‚	Ãäƒ„¹ªµÄÅÌ	»˜š	¸œ	3¤	Çš	Ğ¨ø”	›Öıà¹œ¶	¬¨	§‚	Á´`Ê	‹’—ÒõÚ‰œ	ûî@”	Œ	‡´‡Äê/	Òì±ö±–	ùà¸è‹†	šîú­êDœ	´üˆ‚	Ë	®èûşèÜ	Ç’Çä„É	bš	—Œ	³¶óÜ1ÊGÊñ#úÓ	–óàµ
+… “	”Í¤å®íÜ|”	ã	–œ	ç‚	Ãäƒ„¹ªµÄÅÌ	»˜š	¸œ	3¤	Çš	Ğ¨ø”	›Öıà¹œ¶	¬¨	§‚	Á´`Ê	‹’—ÒõÚ‰œ	ûî@”	Œ	‡´‡Äê/	Òì±ö±–	ùà¸è‹†	šîú­êDœ	´üˆ‚	Ë	®èûşèÜ	Ç’Çä„É	bš	—Œ	³¶óÜeÔ„äüÄ	–˜	Ä”‹ÀáàâÎµ	µô	“
+ú¤¼³	¦
+ƒŞ
+§ÖÉœ°ì×„ù|µª½øâºİÌğ¬—¸Ëé…‚›
+ÀñÂ÷ŒàÊÑçÒÒ˜ìÂ¤ÔÀ²Ê»äìÈ’Â§Æ¥ôN†ƒø	‹¼™òäˆ«´WÌŒàæ²¡ø¸†Ôò
+æİàóêÇô7‚
+¬ìÚø
+Èˆ ä	ÁÚÿàÉ–æè
+Ùª¹„Ô¼£Ì½	˜Xî
+—¬‚Ô—¨Šü™	ê¥	¸¶¾›†×êÓ¨	áŠå–â½Äÿ¤
+â½ö
+ñ¼¯ÊÑœé ÒùÂ ×”ËÄ¤üÑ	1ÊGÊñ#úÓ	–óàµ
 ò•Ê­
 ²­’Ò©Ò
 £†£à	Ç€ó®éŠÛÒ‘
@@ -1176,7 +1176,11 @@ e–ù¸	åô
 ¨Áş	“	”ùÓ‰%‚øŠä%ô¹Ö®‰–ŸõÇ½RËÇı¡â¥™¥ÏÉı‹™ßô×—­‡©L‰œç
 Ÿ³ŒÙƒ
 t¥	¯ç‹É¥ÁéÃı	¶½ç§	÷ï	;Å—ñŸáÕ‹
-µ	é½	à3­·î£#±	/·	ß	î×ÀízÙ	Ö½„”ß}“	ƒ	Øõ‹	š£	àÉÖË¨éÜı¥	U¥	¦ç€É¬ßÂéƒ‘	ÉóŒí£	ÜóÂ•	(«	Õ	Ü¿È£°…Œİ
+µ	é½	à1ÊGÊñ#Ãï	¿Ë¥ß»”á	é÷ë	ã
+G­˜¹àá¸
+ğ—	±ıæƒZƒßÁÄ§›ßİÑÏ	ˆã	ï¿Õ‘ñ	Ğİ”	õøéÜùĞëª›	³µÃ	ã¡İ¶ÿ0»›‰å×£íË‹ø•ñé
+×½¤£ñ»«
+‘áƒ	3­·î£#±	/·	ß	î×ÀízÙ	Ö½„”ß}“	ƒ	Øõ‹	š£	àÉÖË¨éÜı¥	U¥	¦ç€É¬ßÂéƒ‘	ÉóŒí£	ÜóÂ•	(«	Õ	Ü¿È£°…Œİ
 š
 “	’‚×â
 ›˜‘Ø—âÇ¨ÃÄ	ı	¬§à‘œÓ(³ÅÚ‚Øì	·ø	jæ	²ü	×¸ä€	€ú¬	ö’		cæÑ¼¦Ôöğ
@@ -1188,11 +1192,12 @@ i¿Xìğæ¤‚ ¬éüÉ®‚
 ‘ìôˆ
 Å°
 üĞ	¯Ø
-œ1ÊGÊñ#Ãï	¿Ë¥ß»”á	é÷ë	ã
-G­˜¹àá¸
-ğ—	±ıæƒZƒßÁÄ§›ßİÑÏ	ˆã	ï¿Õ‘ñ	Ğİ”	õøéÜùĞëª›	³µÃ	ã¡İ¶ÿ0»›‰å×£íË‹ø•ñé
-×½¤£ñ»«
-‘áƒ	1›¹Æ“ |ÍÜèÓ
+œ­·î£#Ã¹‘	á³ÜóËóšß	–
+åˆßÃ…Ğ§šÛ
+ÉÙµ¢‹Œß	¬	‰Õ‘‡Ãœçéõõç	ı£÷­	å‡ÿ…€©°á
+µUû€Ìˆ#È¹€	éØÃeÍ˜×	Öƒ]ãï§g·À›;±È§EÃ½‡¹	¹ÕIÿ	G
+¹ùƒ	ÏëÉ
+…ß	ƒ	»¯	jé	Õç›³	¯¯	¹cï	¹ƒ9û÷£±½|ÍÜèÓ
 Ò
 ûğ	õòş—ø§Â¯„†»úƒäÍ
 àá”­	Ô¿¢	ÔÈ
@@ -1210,13 +1215,16 @@ aŞ¹¢
 ıØÃ’
 éÿªÆ„æ´	„ˆøà6¬¶ŒèˆÚò€îˆˆÈ°íÌ	âØô	<èÈ²¨ôü¨
 
-º¶²Î´¦Ä¤ÆŠ­·î£#Ã¹‘	á³ÜóËóšß	–
-åˆßÃ…Ğ§šÛ
-ÉÙµ¢‹Œß	¬	‰Õ‘‡Ãœçéõõç	ı£÷­	å‡ÿ…€©°á
-µ%û€Ìˆ#È¹€	éØÃeÍ˜×	Öƒ]ãï§g·À›;±È§EÃ½‡¹	¹ÕIÿ	G
-¹ùƒ	ÏëÉ
-…ß	ƒ	»¯	jé	Õç›³	¯¯	¹cï	¹ƒ9û÷£±½‹»Ô
-øŠ¡Æ©	Æ
+º¶²Î´¦Ä¤ÆŠCû€Ìˆ#÷µç»Á	áï	¦çï‹Í¹	`±	˜‘±½‘ó	ƒçÎ‰•	½…·¹
+ù	±ş«ø“ˆ¹ÙÓÙËÂÍãÍò	§×õ¦µÌËÜ	Ïç§Üí2ƒˆ¡‘Ï‹ı»	õ9…D·	£	‰¹˜“ûÕ‰éóÏÃ˜Åÿ±ï—³Ç—
+«
+‰ÕÚ
+ï
+Ô	Íå	¡çõ‡
+óÃ	ù
+áÕ”©Óóå“ù‘È¹ÛÙ©³İŸùÏ
+¸Ï lõ®±“‰º™¸ÁŸåİÁ½‹ÊİÅĞãŒ	·¼
+ÛáãÛì»§µ•	¿É“õ	›¡Æ©	Æ
 ÍÜ‰ç¬ƒø×ğ	È·ÈãåÂóæóÀß’ïÎ›×¹ß¡“	ê	GÁ	¼Ëª
 ¿‚Ø˜	ò¢‹²Í	šû	²…“Á	î§	„ó	Òñ†ÅÌïÚ	A°ĞÀ—ö©ò
 ˜øåÃ‡	„çœí¬éùÕ	¦³	è›Ş¸
@@ -1224,16 +1232,7 @@ aŞ¹¢
 ÂÎ	¶ÆÚÔş‚ ú×”ôö„¦™ºØ‚	‰¬ñŒ	’„è’	ŠÒ	âš	æø°ô	&È€Ğ²‘°	Ì¾œ	ÒŠÚÄÜØ	£Ú	¨¾ì„
 tÒºtì|–	´ŒÿÖ.ğ˜Æ†’	–º¾ 	¤¸æ	ä¼ªî
 „Âö„´ˆ
-Æ¤ˆòüê	]ú¸Cû€Ìˆ#÷µç»Á	áï	¦çï‹Í¹	`±	˜‘±½‘ó	ƒçÎ‰•	½…·¹
-ù	±ş«ø“ˆ¹ÙÓÙËÂÍãÍò	§×õ¦µÌËÜ	Ïç§Üí2ƒˆ¡‘Ï‹ı»	õ9…D·	£	‰¹˜“ûÕ‰éóÏÃ˜Åÿ±ï—³Ç—
-«
-‰ÕÚ
-ï
-Ô	Íå	¡çõ‡
-óÃ	ù
-áÕ”©Óóå“ù‘È¹ÛÙ©³İùÏ
-¸Ï lõ®±“‰º™¸ÁŸåİÁ½‹ÊİÅĞãŒ	·¼
-ÛáãÛì»§µ•	¿É“õ	›3şİÔö¬ŸĞ	›ŞP¦Ã	ÌŠò;à•ÆSŞ“î‘ĞÄ–	
+Æ¤ˆòüê	]ú¸3şİÔö¬ŸĞ	›ŞP¦Ã	ÌŠò;à•ÆSŞ“î‘ĞÄ–	
 š¹ì	İôØŞÛÀò€æÜÛø	Uâ	øø¤Õ¸·ŒÖÚäkô®âÿæùşáµš”Ø	íè¹¡˜	õ	é»	ÂášüH–¾	º¾ø²
 Ö¶İê	Œğô”Ø˜›"Âœìğú²¬¦'¨Œ*êÁÊY–è)ò©/‡
 œËĞùÆÅ
@@ -1267,9 +1266,7 @@ tÒºtì|–	´ŒÿÖ.ğ˜Æ†’	–º¾ 	¤¸æ	ä¼ªî
 üÅ
 ãİ‰ß
 …‚ƒÒ¥‚‰
-‰Ço›ß»0 ö,ÈÍ4Â× ±	A·Ã¸ë4ü
-ÿ’áĞ
-«jï	À–Ä­‚	åäß	¤•Àó¾Í	Ä	•½	»	¶õÒï”†°ä´Æ”¦Öù¾¸Ú†	ÿä¶ğ
+‰Ço›ß»0 ö,ÈÍ4Â× ±	A‘Òù3”†°ä´Æ”¦Öù¾¸Ú†	ÿä¶ğ
 Ì˜
 ˜º’¼
 –ÆŞ¡ÄØº¹ê×Œ÷
@@ -1278,11 +1275,18 @@ tÒºtì|–	´ŒÿÖ.ğ˜Æ†’	–º¾ 	¤¸æ	ä¼ªî
 §ò
 À´ñ¯Ø¿ğ©Ø÷Ä´¼§ú˜í
 ß÷—
-•—	˜ÉÇ·×ÍŸÏ¿­«’İÍ	ÏÍÿõ¹å‹Ÿ	³·ñúÑ2¶©	ş	³²…	¦¾±¶fŞ—Úà–
-ù	’­	úğŞ‹ª
-Ş
-Şu„€Ş¶‚Š	ºÊ	Ğ¾Ö	àøü	ŞØôššÄ‰ÿ”3âôÚÀê²¾	»Œçì‰¨Ï…ÿà	í	èkÄ‚ø
-)ÿ¡õ3µ€
+•—	˜ÉÇ·×ÍŸÏ¿­«’İÍ	ÏÍÿõ¹å‹Ÿ	³·ü
+ÿ’áĞ
+«jï	À–Ä­‚	åäß	¤•Àó¾Í	Ä	•½	»	¶õÒï%áÙØ²6ÊäÌÆ	Øì”É¡ö÷˜	€
+î	šœ°
+½	³KÁ–{ø
+¥ÖÈ–jÜ	è€àøØ	ãÌ	Ë
+¹çû÷—‡
+›ÙÂÍŒ»äå¹
+™ñ]÷#¯Ëÿ
+Ÿ
+©õï…Íœı6Õ¶ï‡éËÓ‰°›Î½ˆçÎ5Ôº	óX§º‘íÙ	ç‚ìò‡ÒôĞ˜¬	Î¾öãÀò‰ÿ”3âôÚÀê²¾	»Œçì‰¨Ï…ÿà	í	èkÄ‚ø
+Aÿ¡õ3µ€
 W„”—ê§¦Å˜Õ	¬¥
 æ·×™‹§ù	…«
 ›¿÷×½Ù¹§¹Å¸³Úéı…ßí
@@ -1295,20 +1299,10 @@ tÒºtì|–	´ŒÿÖ.ğ˜Æ†’	–º¾ 	¤¸æ	ä¼ªî
 Ü	ãÜ
 ı½¦Ÿ
 ™©	‰£Õƒ
-‰ˆôä6°›Î½ˆçÎ5Ôº	óX§º‘íÙ	ç‚ìò‡ÒôĞ˜¬	Î¾öãÀò%áÙØ²6ÊäÌÆ	Øì”É¡ö÷˜	€
-î	šœ°
-½	³KÁ–{ø
-¥ÖÈ–jÜ	è€àøØ	ãÌ	Ë
-¹çû÷—‡
-›ÙÂÍŒ»äå¹
-™ñ]÷#¯Ëÿ
-Ÿ
-©õï…Íœı6Õ¶ï‡éËÓ‰A¹èæš2ŒÍışå}‡ƒÆ±
-ûÃ	É•Ø—ˆßš
-‘
-‘Û–
-«
-¶™ğ‰¸§ò„”Üè¶¾
+¶©	ş	³²…	¦¾±¶fŞ—Úà–
+ù	’­	úğŞ‹ª
+Ş
+Şu„€Ş¶‚Š	ºÊ	Ğ¾Ö	àøü	ŞØôššÄAß“¾ò0ò„”Üè¶¾
 à¢«¸Æ„ŠÚàÖâbŠ
 –âÄ
 úŒ™Â´Ğè
@@ -1321,39 +1315,44 @@ tÒºtì|–	´ŒÿÖ.ğ˜Æ†’	–º¾ 	¤¸æ	ä¼ªî
 õ
 íÁ
 ±Å•Ò­‘‹ß¹³Ïÿ
-ú÷í¡BíÇï¾9õÚ¤’<¢­		©Ò
-ÕĞ’Ç”¡=íÔ
-ÕÜ¡Ä¡ııÌû‘
-•î ØúîĞÆğÆª®
+ú÷í¡BíÇï¾ŒÍışå}‡ƒÆ±
+ûÃ	É•Ø—ˆßš
+‘
+‘Û–
+«
+¶™ğ‰¸§9µˆÆ­;î ØúîĞÆğÆª®
 Øèô¦·¦±Ÿ¦½‚
 ¯Æ	–	à§¸÷ö†öÃ”
 ÿ¶¿ÊûòúiĞ	°	¾,Ü	¯
 œŸğépãÛõ
 ‹“•
 ™·Ï Áï…‘±¿µ	ÑùÚŸ
-×û›	ÉßÃ«“†÷1à 
+×û›	ÉßÃ¢­		©Ò
+ÕĞ’Ç”¡=íÔ
+ÕÜ¡Ä¡ııÌû‘
+•«“†÷1à 
 ¥’S²
 Œ¾¤Ğ
 €î
-¥¾Ê¥ÀÃÒñ¡Šq€æÌ	¸„®©óß	åÁµ´ŸÅ•×Ÿû™¤	ëº¡··è™~ÅÃ÷1½¨Í)¾Nš 	æ°ª‰Êâ¶œ‚Û‚Şéöæş–2–	Ü¨ª´R¾	B¼	¨ä	ë–	œ­	îjˆ	¡òœÜ¹	 
+¥¾Ê¥ÀÃÒñ¡Šq€æÌ	¸„®©óß	åÁµ´ŸÅ•×Ÿû™¤	ëº¡··è™~ÅÃ÷3·²+Êêòòî	Ï®	Í¸øÖÜü†š¨œ¤–ªÅŒ“æòĞ˜œ©¦ù¼¸æ²ê±â¥¦
+ì	¦šï éúÃÉ§	Ò£›é
+ßµ¡±ñë³•¹çÕ­³
+Í‹¼Ã	¨¥ìÛû}¹Öåê·®ı‹é€
+ƒó¶óî¹ÎùïÓ1½¨Í)¾Nš 	æ°ª‰Êâ¶œ‚Û‚Şéöæş–2–	Ü¨ª´R¾	B¼	¨ä	ë–	œ­	îjˆ	¡òœÜ¹	 
 ‘ì•i‘u«	“	©­
 ©å
 Ç'™	(›	«Óÿé•Eß
 ÍÏãÿ¯ ¹üó»
 ç
-ÿş«Nƒ¢	Çı×3ÑËÎ,Ûû}¹Öåê·®ı‹é€
-ƒó¶óî¹ÎùïÓÊêòòî	Ï®	Í¸øÖÜü†š¨œ¤–ªÅŒ“æòĞ˜œ©¦ù¼¸æ²ê±â¥¦
-ì	¦šï éúÃÉ§	Ò£›é
-ßµ¡±ñë³•¹çÕ­³
-Í‹¼Ã	¨¥ì1…€º‰!Êñ¦Ï¢í—“ª¨¹‡á•áõÅ©å°	½
+ÿş«Nƒ¢	Çı×å­ô†!Ô€‘ÜÏÊ‚Ò£æ‘
+×ã
+ëåÌ­·§B£
+ÙÓ=¿— !•‹õÉ¹„Í	—¡Æƒî‡x¯Ë…	±¯í••ø•Êñ¦Ï¢í—“ª¨¹‡á•áõÅ©å°	½
 î·¢©ÊŸ
 ”˜ƒö¥¶UşãØºò<€ò
 ¢	êÔš¼Âå¦ì	¬ºàÔ¬€ÒŞ¦¹‚	–
 Ê¬ä¼â“€ÿÎÕ¶‡’
-ø	ÔšÈ	÷¾œ€‰‚ÃÎÂì¯êå­ô†!Ô€‘ÜÏÊ‚Ò£æ‘
-×ã
-ëåÌ­·§B£
-ÙÓ¿— !•‹õÉ¹„Í	—¡Æƒî‡x¯Ë…	±¯í••ø•¿éÛ&Èó+Ş¯¤ïª
+ø	ÔšÈ	÷¾œ€‰‚ÃÎÂì¯ê¿éÛ&Èó+Ş¯¤ïª
 ÑÄ	—	œóŒãæÇşÄáïŠ‰Ì	¡
 “é¶½åæ­¦Åø
 ×	àÍÚÍßß’
@@ -1393,7 +1392,7 @@ tÒºtì|–	´ŒÿÖ.ğ˜Æ†’	–º¾ 	¤¸æ	ä¼ªî
 â·è‡ö‡Øu´ëå±C¹…‘	Í;»×	ç‚±Àñè¥
 ¦Ë
 Õ
-áÕ“2ü¶;Şüî¢ÒšúØÀ¨œ®ö®Î–ŞöÚÆÚš¸Şšš€Ø¼šÂÖ¼–ö¤¢Äà¶èÒà¨´š”ÔÌ˜ÎÜêÀ–¦ˆ˜¨ê®¾–ÈÌ®Š® Şø†ú¤ØğÎ‚ô¼¼¬Òv¶„Š’¦ÂÔ˜Œ¤¦äöÔ¢Ä¶ˆ¦ĞØŒˆÖĞ‚– şÆşâ´ÜöÒŠê´ˆ	„ÂœàÖşŒÔ
+ËúØGÇƒ‰²¾ıóïáÕ“2ü¶;Şüî¢ÒšúØÀ¨œ®ö®Î–ŞöÚÆÚš¸Şšš€Ø¼šÂÖ¼–ö¤¢Äà¶èÒà¨´š”ÔÌ˜ÎÜêÀ–¦ˆ˜¨ê®¾–ÈÌ®Š® Şø†ú¤ØğÎ‚ô¼¼¬Òv¶„Š’¦ÂÔ˜Œ¤¦äöÔ¢Ä¶ˆ¦ĞØŒˆÖĞ‚– şÆşâ´ÜöÒŠê´ˆ	„ÂœàÖşŒÔ
 Ò
 ¾
 ú	à
@@ -1417,7 +1416,19 @@ tÒºtì|–	´ŒÿÖ.ğ˜Æ†’	–º¾ 	¤¸æ	ä¼ªî
 Ò	‚à¦	–Î	ô¸4ôº¾º–
 ö¶6’?Œ\”=Ú†”<îÔ–ŠhÆ°††äêŒp˜„ŒÆ°æÜÚøˆ|ø´€”ğÎš4pÃ¤
 ü˜Œ>ú¦’&”!B„v†n˜!”:”"N€ Şş„ˆú®úÀˆ–„¼¤¢;†Õ¢QœDŒ®²îöê B 1 'œ6ˆnşœŒd”(šC–N”JøÀ¬%ÏšfHÊÈ˜Š–^¨¤&ì€şÒ¨Ajœy»¨¢BˆÓ’±†ª¢ ’d”V¤‚Äà’š`šœœ˜2UˆË”—¢šB ¢
-Š¨š†œ˜š˜˜š1˜$„Ó”‡œ š\¢5î£¤QËúØGÇƒ‰²¾ıóï‘ùòäâ,¬Ã	èã	Äó	úÙ	¸ù®Å	ö¥	È©
+Š¨š†œ˜š˜˜š1˜$„Ó”‡œ š\¢5î£¤Qƒ¡îë?›	åóÛ	•«Û‰	³«	¥ŸÛÛÃ©	©‹
+ù­
+ïÑıãÅ»ÿÁ£	‡	ıåíéÙ—	¯ÿ‹Û½ù‡	£	£³Õı·	í	ƒ÷é±
+Ùñµû	óÏÁ»Ÿ	ù	ï³	£	×	·Ñƒ	±¯ÁïÁí™Íñ©¥	ñ‹	
+ßÕï“…	‘Í	ÓíÕ»	å	ñ…	£Óµ±Ã
+áõ
+ŸÃ¿µÅ—§	­ÇÙçÇ½	í«	ç…	—Ÿ	ùı×é³	í	ã«Ã‘ùı	½™	»Û	
+×Õ	ïã	÷×Ë	™Ã	µéï	›Ç÷…	ß	á•
+Å—	ıÿ‰Å‘	û‘‡Ç	õ	ï•›»‡ñ‰»»İ…›	İ	×ıÇÍ×¡	£¹	ÛÉ	íÛÏ	©“	óÇÛ‹	ÿ™‘	¯Ûƒ¹¯‹	‡½ÿŸ	éÅ	ù¿	¹‹	¡åÙ§	·±	É•ïÁñÃÅ	Ñ€û‚—)áÙØ²6Ô
+Ö¡À	ßä
+ï¤½‚
+µ”Í ½üøƒ†¯›Š›òãæƒÀò‰Æ©¶¹Â«Üé™ĞéÈíŞ¥€½­¾§úºóš•ÆÂñ¼óÖ§Œ±
+Åğ·›¤¯ñ‰ÿ”3¦ıöëä™	¨‘	î‰	¼Ùæïª·Ğ	v£	ğ›	¶ıˆãúéÂ	˜ãÌ×îŸæÍ¶Ûâ‘	f­	€‰	úí˜ûŒÿö•	¢‘	¶•	$«	Ú‹	€é¤ı²Ûê‰	´£	–ÿ¤ı¸Ûî™îéÀ	Š¥	–	v¥	ˆ	ö•	¤	º	¬“	¼÷Šãº¡	l¥	N¥	˜£	²“	V«	Æ¡	šÿÖïúãœ	··×ïûÍû‡“ïµ‰«™‹ıç™£•¥õ™Õ…ÿ¯Õùó³µáõµİ¿ÍùıéÇÇ‹³³ƒÑ½‰¡±ËçëÅ÷¡ù“ñ³¬Ã	èã	Äó	úÙ	¸ù®Å	ö¥	È©
 †›	¨…
 †“
 öé
@@ -1496,25 +1507,7 @@ tÒºtì|–	´ŒÿÖ.ğ˜Æ†’	–º¾ 	¤¸æ	ä¼ªî
 öä	¨´	Ò¨´
 Ä¦	è	¦Ì	ºğÌ	Ì–	ê„	„
 ’Ê˜	ÚØ	š	âø	œÔà	Ø	¾ª
-şŠ¦Ø˜	â	º†	ø¶	Ú¢ü	¾ª	‚Èƒ¡îë?›	åóÛ	•«Û‰	³«	¥ŸÛÛÃ©	©‹
-ù­
-ïÑıãÅ»ÿÁ£	‡	ıåíéÙ—	¯ÿ‹Û½ù‡	£	£³Õı·	í	ƒ÷é±
-Ùñµû	óÏÁ»Ÿ	ù	ï³	£	×	·Ñƒ	±¯ÁïÁí™Íñ©¥	ñ‹	
-ßÕï“…	‘Í	ÓíÕ»	å	ñ…	£Óµ±Ã
-áõ
-ŸÃ¿µÅ—§	­ÇÙçÇ½	í«	ç…	—Ÿ	ùı×é³	í	ã«Ã‘ùı	½™	»Û	
-×Õ	ïã	÷×Ë	™Ã	µéï	›Ç÷…	ß	á•
-Å—	ıÿ‰Å‘	û‘‡Ç	õ	ï•›»‡ñ‰»»İ…›	İ	×ıÇÍ×¡	£¹	ÛÉ	íÛÏ	©“	óÇÛ‹	ÿ™‘	¯Ûƒ¹¯‹	‡½ÿŸ	éÅ	ù¿	¹‹	¡åÙ§	·±	É•ïÁñÃÅ	Ñ€û‚—)áÙØ²6Ô
-Ö¡À	ßä
-ï¤½‚
-µ”Í ½üøƒ†¯›Š›òãæƒÀò‰Æ©¶¹Â«Üé™ĞéÈíŞ¥€½­¾§úºóš•ÆÂñ¼óÖ§Œ±
-Åğ·›¤¯a‰ÿ”3¦ıöëä™	¨‘	î‰	¼Ùæïª·Ğ	v£	ğ›	¶ıˆãúéÂ	˜ãÌ×îŸæÍ¶Ûâ‘	f­	€‰	úí˜ûŒÿö•	¢‘	¶•	$«	Ú‹	€é¤ı²Ûê‰	´£	–ÿ¤ı¸Ûî™îéÀ	Š¥	–	v¥	ˆ	ö•	¤	º	¬“	¼÷Šãº¡	l¥	N¥	˜£	²“	V«	Æ¡	šÿÖïúãœ	··×ïûÍû‡“ïµ‰«™‹ıç™£•¥õ™Õ…ÿ¯Õùó³µáõµİ¿ÍùıéÇÇ‹³³ƒÑ½‰¡±ËçëÅ÷¡ù“ñ³ùª ¼œâ“œ{Á——Ø—Œ– ¦îôş¬ôüÀˆÎ„ˆ‚ê¸Ôäˆü´Âø€‚„®Ì¨¬°ÊàŒ˜¸Ş¶„‚ÆªÖ–Ò¤˜Òìğ¦´¼òªŠŞğ¢„şŞ´ÖèÎ¢æ ª”ââš†È‚¼ºüTÀ¼®¬˜¼”Œ¤®Ôø¦zÂôÚ¨ô¤ÌØŒüü¬¦’’”¦¤Ô„À¾®Ä¦ŒşÚ¢ú€ˆ „Ü¼ÄşÚÔø²ÔŠ€œê¶¨úÀî”˜„†Êº˜¬¦ª´®Äò øú‚àŒÜ¾ğŠú´ĞŒ¾€‚Ì¨œ´ê¦öº¦€â¸”€’˜ˆšºÎ²œªÒ˜‚´–ä¦îŠ¢šîê¬œRÆêªÆ¦øªö†ş®–şŞì†”úÈâˆÊÈÒ¼ÂŒÈÊ øÔâœŒèÆ¶¦šºÖ¶„Â¼à°œ¬òÌ˜ªşÔŒ€ôØş¬‚òª¬úÒª ²â¼–ÌĞ²àŠöØ¨ŒÖÔâÀô¦°æüØÂğ¾¦ôÚÎú²Âò„˜ìè€ºŠÆòö®¤¬œà ìÖêş¬ŞÂêÖÔâà¨Ú¼ÊîæœÄÆŒú†®†AÓ®Ô"š®	´º	ü°	òœ	€²	|À	º¼	Æ	àœ	’	œ	¤¨	È¦	ÀŠ	rÂ	Œ²	<È	WÄ	Ê¬	BÊ	Ú¨	üüìº	‚Ä	lÆ	Î¬	¬°	’ø3È	äº	Æ	À¾	Œ¾	€°	’®	®	ü°	Ô´	Æ	ğ¶		Æ	ú¶	æ´	º¦	î¸	<Æ	˜ôš¶	Ä	uÆ	î¶	º¼	Ú¤	¬	 À	ø 	˜	xÂ	Æ¸	‚¼	¨¦	ş°	Æ¢	Š¬	Õ“2ü¶;Üè¿š(!Ó®Ô"Š
-Ç	à	é	¬¥Î
-•	œ¥º—¶¡ÄïŒµì
-ãÚ
-÷ ›ØíĞóà
-ëÖ
-ó¦Ñ²©ÊÓ«Æ£Äµ¦Í¬±Àá†·ºñ›­Œ³˜ù°•å­ô†!’çŠÿòçì…˜éÂaÎ³ìáî¿†ëÚ‹¢…²áàíì¿ğµ"Â°¡'¿
+şŠ¦Ø˜	â	º†	ø¶	Ú¢ü	¾ª	‚ÈÁ——Ø—Œ– ¦îôş¬ôüÀˆÎ„ˆ‚ê¸Ôäˆü´Âø€‚„®Ì¨¬°ÊàŒ˜¸Ş¶„‚ÆªÖ–Ò¤˜Òìğ¦´¼òªŠŞğ¢„şŞ´ÖèÎ¢æ ª”ââš†È‚¼ºüTÀ¼®¬˜¼”Œ¤®Ôø¦zÂôÚ¨ô¤ÌØŒüü¬¦’’”¦¤Ô„À¾®Ä¦ŒşÚ¢ú€ˆ „Ü¼ÄşÚÔø²ÔŠ€œê¶¨úÀî”˜„†Êº˜¬¦ª´®Äò øú‚àŒÜ¾ğŠú´ĞŒ¾€‚Ì¨œ´ê¦öº¦€â¸”€’˜ˆšºÎ²œªÒ˜‚´–ä¦îŠ¢šîê¬œRÆêªÆ¦øªö†ş®–şŞì†”úÈâˆÊÈÒ¼ÂŒÈÊ øÔâœŒèÆ¶¦šºÖ¶„Â¼à°œ¬òÌ˜ªşÔŒ€ôØş¬‚òª¬úÒª ²â¼–ÌĞ²àŠöØ¨ŒÖÔâÀô¦°æüØÂğ¾¦ôÚÎú²Âò„˜ìè€ºŠÆòö®¤¬œà ìÖêş¬ŞÂêÖÔâà¨Ú¼ÊîæœÄÆŒú†®†AÓ®Ô"š®	´º	ü°	òœ	€²	|À	º¼	Æ	àœ	’	œ	¤¨	È¦	ÀŠ	rÂ	Œ²	<È	WÄ	Ê¬	BÊ	Ú¨	üüìº	‚Ä	lÆ	Î¬	¬°	’ø3È	äº	Æ	À¾	Œ¾	€°	’®	®	ü°	Ô´	Æ	ğ¶		Æ	ú¶	æ´	º¦	î¸	<Æ	˜ôš¶	Ä	uÆ	î¶	º¼	Ú¤	¬	 À	ø 	˜	xÂ	Æ¸	‚¼	¨¦	ş°	Æ¢	Š¬	Õ“2ü¶;Üè¿š(â“œ{¿XìğÁÀ‹º¼ıÖĞWÎ‡ĞOÌÄØKÒ8Ô¾ñÀãÔM¼•"Â°¡'¿
 ÓË
 •¿
 ÓÅ
@@ -1546,7 +1539,13 @@ e¿
 ×Ó
 A·
 ñ©
-‘ê¿XìğÁÀ‹º¼ıÖĞWÎ‡ĞOÌÄØKÒ8Ô¾ñÀãÔM¼•——Ø—’Â<›{ğ†€AŒ¾ğ1œ	åì£°	ÇÈ	£®	ËÂÓ„	ÌÃôä«ğŸ¢ñî£Ì	¡Œ	ùÎÇœ	í¨õÔ»¢á€	Š	ó„	ûŞ«ğ“†	÷È	Ä	•Ò¹Ê¿Ü	óœ	Ùì“Š	é¶ËÌ¿Ú£†	í¼Åôîê™ŞŸÆ·Ü›€ÿ¼¿Ø¥È·Ò§œáº¿øóÄ³¢Ûˆ	ßæ¬	©ê‰è—€ûô÷¤ÑÈ§!öÖ¢ş,¶€ø¶¼ş¸¬¶„¤¢=Ê²¸öòˆ¶äö’²¤æö¦Â”¤šĞ®¸†ˆğŞú¾ºÄº†ÂÌ¼şà’˜ŠŒÊø–®À¦ê²„	–„ï1<Èü
+‘ê!Ó®Ô"Š
+Ç	à	é	¬¥Î
+•	œ¥º—¶¡ÄïŒµì
+ãÚ
+÷ ›ØíĞóà
+ëÖ
+ó¦Ñ²©ÊÓ«Æ£Äµ¦Í¬±Àá†·ºñ›­Œ³˜ù°•å­ô†!’çŠÿòçì…˜éÂaÎ³ìáî¿†ëÚ‹¢…²áàíì¿ğµ——Ø—’Â<›{ğ†€!öÖ¢ş,¶€ø¶¼ş¸¬¶„¤¢=Ê²¸öòˆ¶äö’²¤æö¦Â”¤šĞ®¸†ˆğŞú¾ºÄº†ÂÌ¼şà’˜ŠŒÊø–®À¦ê²„	–„ï1<Èü
 ö„‚Ü
 ª®
 ÜÄ
@@ -1561,4 +1560,4 @@ A·
 ÓÏ›Å§Ï
 ßÏ»­Ã‘›ù«	§•ùÑ	“±£Å
 ‘÷—µ·İÛÇñ	³
-áå	‘õ¿ÑÁáç	¶çªå1°,üø¨(˜Ü¤°¬¤¶ö”                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    
+áå	‘õ¿ÑÁáçAŒ¾ğ1œ	åì£°	ÇÈ	£®	ËÂÓ„	ÌÃôä«ğŸ¢ñî£Ì	¡Œ	ùÎÇœ	í¨õÔ»¢á€	Š	ó„	ûŞ«ğ“†	÷È	Ä	•Ò¹Ê¿Ü	óœ	Ùì“Š	é¶ËÌ¿Ú£†	í¼Åôîê™ŞŸÆ·Ü›€ÿ¼¿Ø¥È·Ò§œáº¿øóÄ³¢Ûˆ	ßæ¬	©ê‰è—€ûô÷¤ÑÈ§	¶çªå1°,üø¨(˜Ü¤°¬¤¶ö”                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      

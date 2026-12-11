@@ -1,7 +1,7 @@
 // The Calendar of Harptos, day by day: Orbcraft's day calendar (/content/days) built from data/calendar.ts. Day 1 is
 // 1 Hammer; festival days are intercalary slots between months; Shieldmeet exists only in years divisible by four.
 // Days count from the start of 0 DR on the same axis as the Dale Reckoning time system (epochOffset DR_EPOCH).
-import { createDayCalendar } from '@dajiaohuang/orbcraft/content/days'
+import { createDayCalendar, yearSlots } from '@dajiaohuang/orbcraft/content/days'
 import { FESTIVALS, MONTHS, type Festival, type Month } from '../../data/calendar'
 import { DR_EPOCH } from '../world/time'
 
@@ -24,12 +24,9 @@ export const daysInYear = (year: number) => harptos.daysInYear(year)
 export type Slot = { kind: 'month'; month: Month; start: number } | { kind: 'festival'; festival: Festival; day: number }
 /** The year in order: months (thirty days each) and the festival days between them. */
 export function yearLayout(year: number): Slot[] {
-  const start = harptos.yearStart(year)
-  return harptos.definition.slots.flatMap((slot, i): Slot[] => {
-    if (!harptos.slotDays(year, i)) return []
-    const day = harptos.dayNumber({ year, slot: i, day: 1 }) - start + 1
-    const item = slotOf.get(slot.id)!
-    return item.kind === 'month' ? [{ kind: 'month', month: item, start: day }] : [{ kind: 'festival', festival: item, day }]
+  return yearSlots(harptos, year).map(({ id, dayOfYear }): Slot => {
+    const item = slotOf.get(id)!
+    return item.kind === 'month' ? { kind: 'month', month: item, start: dayOfYear } : { kind: 'festival', festival: item, day: dayOfYear }
   })
 }
 

@@ -74,3 +74,23 @@ The site moved from 0.15.9 to 0.17.0. Every capability added in 0.16.0 and 0.17.
 The first version's five needs are met by the library: seeded partition within a mask (0.16 `seedPartition`, 0.17 mask
 steps), day-level calendars (0.16 `/content/days`), a plane frame defined as a projection of its parent (0.16
 `FrameLink`), point and region labels in one budget (0.17 `./labels`), and a shared phone measurement (0.16 `./perf`).
+
+## Orbcraft 0.20.0 upgrade (2026-12-12)
+
+The site now uses these library features in place of its own code:
+
+- 1: `ringStarts` is false by default. The site's ring-start reordering is gone, and the map has 284 → 259 arcs and 71,381 → 71,070 B. The vertices are unchanged.
+- 2: d3 projections are used directly as `LabelProjection`.
+- 9: `transformRegionLayer` is called without `maxSegment`.
+- 10: `yearSlots`.
+
+Shipped in the library but not adopted in this round:
+
+- 5: `orbcraft-site size`.
+- 6: `routePreload`.
+- 7: `perf.interactions` and `./perf/steps`.
+- 8: `--site`.
+- 11: faster `graticuleLabelRequests`.
+- 12: `./react/model` `PlacementBadge`.
+
+Still open: 3 (more candidates per region label), now partly covered by `visibleRegionLabelCandidates`.

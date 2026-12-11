@@ -7,7 +7,7 @@ import { topologyToLayers, type Region } from '@dajiaohuang/orbcraft/content'
 import { graticule } from '@dajiaohuang/orbcraft/guides'
 import {
   graticuleLabelRequests, layoutLabels, pointLabelCandidates, regionLabelAnchors, regionLabelCandidates,
-  type LabelBox, type LabelProjection, type LabelRequest, type RegionLabelAnchor,
+  type LabelBox, type LabelRequest, type RegionLabelAnchor,
 } from '@dajiaohuang/orbcraft/labels'
 import { createRegionPainter, featurePaths, pointInView, type RegionPainter } from '@dajiaohuang/orbcraft/overlays'
 import { pickFirst, pointPicker, regionPicker } from '@dajiaohuang/orbcraft/overlays/pick'
@@ -205,9 +205,7 @@ export default function MapPage() {
             data: { text, font, color: dark ? '#f1ece4' : '#1f1a16', halo: dark ? '#000000aa' : '#ffffffcc' },
           })
         }
-        // Orbcraft 0.17's LabelProjection does not accept d3's GeoProjection type (its `stream` signature differs);
-        // the object is a d3 projection, as the labels entry expects (docs/library-needs.md).
-        const labelProjection = p as unknown as LabelProjection
+        const labelProjection = p
         // Region names when zoomed in, macro-region names (not the seas) at the overview.
         const named = detailed ? regionLayer.regions : groupLayer.regions.filter(region => region.kind !== 'water')
         const regionFont = detailed ? `${s.lang === 'zh' ? 12 : 11}px system-ui, sans-serif` : `600 ${s.lang === 'zh' ? 13 : 12}px system-ui, sans-serif`
