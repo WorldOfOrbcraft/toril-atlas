@@ -47,4 +47,4 @@ Write exactly one file, the path given in your task, containing one JSON object 
 - `bgdia-2019` Baldur's Gate: Descent into Avernus (Wizards of the Coast, 2019)
 - `realmspace-1991` Realmspace (TSR, 1991) — Spelljammer accessory
 - `sjaais-2022` Spelljammer: Adventures in Space (Wizards of the Coast, 2022)
-- `fr-wiki` Forgotten Realms Wiki (fan wiki; use only alongside a book)
+- (The Forgotten Realms Wiki is not a source: its robots.txt could not be read, see docs/licensing.md.)
