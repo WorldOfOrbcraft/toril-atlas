@@ -7,7 +7,7 @@ import { dateOfDay, dayOfDate, daysInYear, isShieldmeetYear, yearLayout } from '
 import { loadOutline, type Outline } from '../content'
 import { pick, useLang, useT } from '../i18n'
 import { Link } from '../link'
-import { axisToDr, daleReckoning, drToAxis } from '../world/world'
+import { axisToDr, daleReckoning, drToAxis } from '../world/time'
 
 const DR = daleReckoning.calendars[0]
 

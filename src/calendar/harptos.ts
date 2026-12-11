@@ -3,7 +3,7 @@
 // Days count from the start of 0 DR on the same axis as the Dale Reckoning time system (epochOffset DR_EPOCH).
 import { createDayCalendar } from '@dajiaohuang/orbcraft/content/days'
 import { FESTIVALS, MONTHS, type Festival, type Month } from '../../data/calendar'
-import { DR_EPOCH } from '../world/world'
+import { DR_EPOCH } from '../world/time'
 
 const slotOf = new Map<string, Month | Festival>()
 export const harptos = createDayCalendar({

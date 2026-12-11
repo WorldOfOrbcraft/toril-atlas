@@ -1,7 +1,7 @@
 import { expect, test } from 'bun:test'
 import { dayToAxis } from '@dajiaohuang/orbcraft/content/days'
 import { dateOfDay, dayOfDate, daysInYear, harptos, yearLayout } from '../src/calendar/harptos'
-import { drToAxis } from '../src/world/world'
+import { drToAxis } from '../src/world/time'
 
 test('a common year has 365 days, a Shieldmeet year 366', () => {
   expect(daysInYear(1491)).toBe(365)

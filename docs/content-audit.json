@@ -33,7 +33,8 @@
   "regions": 0,
   "regionAssignments": 0,
   "frames": 3,
-  "ephemerides": 0
+  "ephemerides": 0,
+  "placement:inferred": 155
  },
  "coverage": [
   {
