@@ -113,6 +113,9 @@ export default function MapPage() {
     const groupIds = groupLayer.regions.map(r => r.id)
     const nameOf = (region: Region, l: Lang) => pick(region.name as { en: string; zh: string }, l)
     const graticuleLines = graticule({ step: [10, 10], precision: 1 })
+    // While the camera moves, graticule labels are found on a coarser copy of the lines (about 4x cheaper); the frame
+    // drawn when it settles uses the full lines.
+    const graticuleCoarse = graticule({ step: [10, 10], precision: 5 })
     // Where in each region its name may go (pole, centre of area, other islands); worked out once, when first shown.
     const anchors = new Map<string, RegionLabelAnchor[]>()
     const anchorsOf = (region: Region) => {
@@ -121,6 +124,8 @@ export default function MapPage() {
       return found
     }
     let screenPlaces: { id: string; x: number; y: number; radius: number }[] = []
+    // Label widths by font and text: measured once, not on every frame.
+    const widths = new Map<string, number>()
     let drawn = false
     const mounted = view.current = mountMapView(host.current, {
       input: canvas.current,
@@ -170,7 +175,12 @@ export default function MapPage() {
         const visible = pointInView(p)
         const requests: LabelRequest<MapText>[] = []
         const markers: LabelBox[] = []
-        const measure = (text: string, font: string) => { ctx.font = font; return ctx.measureText(text).width + 2 }
+        const measure = (text: string, font: string) => {
+          const key = `${font}|${text}`
+          let width = widths.get(key)
+          if (width === undefined) { ctx.font = font; widths.set(key, width = ctx.measureText(text).width + 2) }
+          return width
+        }
         screenPlaces = []
         for (const place of places) {
           if (place.rank > (detailed ? 3 : 1) || !visible(place.position)) continue
@@ -208,7 +218,7 @@ export default function MapPage() {
           if (candidates.length) requests.push({ kind: 'region', width, height: 14, candidates: nudged(candidates, width), data: { text, font: regionFont, color: '#2b2118' } })
         }
         const graticuleFont = '10px system-ui, sans-serif'
-        for (const request of graticuleLabelRequests(graticuleLines, labelProjection, {
+        for (const request of graticuleLabelRequests(frame.interacting ? graticuleCoarse : graticuleLines, labelProjection, {
           measure: text => [measure(text, graticuleFont), 12], extent: [[0, 0], [width, height]], meridianLatitude: 12, parallelLongitude: -44,
         })) requests.push({ ...request, data: { text: request.data!.text, font: graticuleFont, color: dark ? '#cfd6de' : '#3d4650' } })
         ctx.textAlign = 'center'
