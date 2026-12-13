@@ -1,3 +1,4 @@
+import { createDrawMarker } from '@dajiaohuang/orbcraft/view'
 // The map of Faerûn on Toril. The default view is the Faerûn regional plane: the azimuthal equidistant projection
 // about the plane's anchor, so distances from the centre read true in miles. The globe and other projections show
 // the same data on Toril; switching keeps the scale at the centre (matchZoom).
@@ -126,7 +127,7 @@ export default function MapPage() {
     let screenPlaces: { id: string; x: number; y: number; radius: number }[] = []
     // Label widths by font and text: measured once, not on every frame.
     const widths = new Map<string, number>()
-    let drawn = false
+    const markDrawn = createDrawMarker()
     const mounted = view.current = mountMapView(host.current, {
       input: canvas.current,
       getState: () => {
@@ -143,7 +144,7 @@ export default function MapPage() {
       onCameraChange: camera => { state.current.camera = camera },
       render(frame) {
         const s = state.current, p = frame.projection, { width, height } = frame.viewport
-        if (!drawn) { drawn = true; performance.mark('map-drawn') }
+        markDrawn()
         const ctx = prepareMapCanvas(canvas.current!, frame)
         const dark = matchMedia('(prefers-color-scheme: dark)').matches
         ctx.fillStyle = dark ? '#101319' : '#e9ecef'
