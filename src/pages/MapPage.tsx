@@ -4,11 +4,11 @@ import { createDrawMarker } from '@dajiaohuang/orbcraft/view'
 // the same data on Toril; switching keeps the scale at the centre (matchZoom).
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { createProjection, matchZoom, type Camera, type ProjectionId } from '@dajiaohuang/orbcraft'
-import { topologyToLayers, type Region } from '@dajiaohuang/orbcraft/content'
+import { type RegionInfo } from '@dajiaohuang/orbcraft/content'
 import { graticule } from '@dajiaohuang/orbcraft/guides'
 import {
   graticuleLabelRequests, layoutLabels, pointLabelCandidates, regionLabelAnchors, regionLabelCandidates,
-  type LabelBox, type LabelRequest, type RegionLabelAnchor,
+  type LabelBox, type LabelRequest,
 } from '@dajiaohuang/orbcraft/labels'
 import { createRegionPainter, featurePaths, pointInView, type RegionPainter } from '@dajiaohuang/orbcraft/overlays'
 import { pickFirst, pointPicker, regionPicker } from '@dajiaohuang/orbcraft/overlays/pick'
@@ -110,20 +110,13 @@ export default function MapPage() {
 
   useEffect(() => {
     if (!painters || !outline || !host.current || !canvas.current) return
-    const [regionLayer, groupLayer] = topologyToLayers(atlas!.topology)
+    const [regionLayer, groupLayer] = atlas!.topology.layers
     const groupIds = groupLayer.regions.map(r => r.id)
-    const nameOf = (region: Region, l: Lang) => pick(region.name as { en: string; zh: string }, l)
+    const nameOf = (region: RegionInfo, l: Lang) => pick(region.name as { en: string; zh: string }, l)
     const graticuleLines = graticule({ step: [10, 10], precision: 1 })
     // While the camera moves, graticule labels are found on a coarser copy of the lines (about 4x cheaper); the frame
     // drawn when it settles uses the full lines.
     const graticuleCoarse = graticule({ step: [10, 10], precision: 5 })
-    // Where in each region its name may go (pole, centre of area, other islands); worked out once, when first shown.
-    const anchors = new Map<string, RegionLabelAnchor[]>()
-    const anchorsOf = (region: Region) => {
-      let found = anchors.get(region.id)
-      if (!found) anchors.set(region.id, found = regionLabelAnchors(region.geometry))
-      return found
-    }
     let screenPlaces: { id: string; x: number; y: number; radius: number }[] = []
     // Label widths by font and text: measured once, not on every frame.
     const widths = new Map<string, number>()
@@ -213,7 +206,7 @@ export default function MapPage() {
         for (const region of named) {
           const text = nameOf(region, s.lang)
           const width = measure(text, regionFont)
-          const candidates = regionLabelCandidates(anchorsOf(region), labelProjection, width, 14, { minSize: detailed ? 46 : 60 })
+          const candidates = regionLabelCandidates((detailed ? painters.regions : painters.groups).labelAnchors(region.id, regionLabelAnchors), labelProjection, width, 14, { minSize: detailed ? 46 : 60 })
           if (candidates.length) requests.push({ kind: 'region', width, height: 14, candidates: nudged(candidates, width), data: { text, font: regionFont, color: '#2b2118' } })
         }
         const graticuleFont = '10px system-ui, sans-serif'
