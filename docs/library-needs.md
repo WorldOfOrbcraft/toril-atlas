@@ -94,3 +94,7 @@ Shipped in the library but not adopted in this round:
 - 12: `./react/model` `PlacementBadge`.
 
 Still open: 3 (more candidates per region label), now partly covered by `visibleRegionLabelCandidates`.
+
+## orbcraft 0.23.0 (2026-12-15)
+
+- Adopted `localized` and `NAME_STANDING_LABELS` of `./content`. Nothing new is missing; item 3 (more candidates per region label) is still open.
