@@ -98,3 +98,25 @@ Still open: 3 (more candidates per region label), now partly covered by `visible
 ## orbcraft 0.23.0 (2026-12-15)
 
 - Adopted `localized` and `NAME_STANDING_LABELS` of `./content`. Nothing new is missing; item 3 (more candidates per region label) is still open.
+
+## orbcraft 0.24.0 (2026-12-15)
+
+Adopted (items of the 0.20.0 list closed):
+
+- 5: `orbcraft-site size` (`firstScreen: {from: 'html', route: '/', data: [...], budget: 160 KiB}`); `scripts/first-screen-size.ts` deleted. The atlas `.bin` files and the outline are reported apart (`firstScreen.data`, 0.24.0).
+- 6: `routePreload` of `./bundler` (0.24.0 takes `{public: 'content/outline.json'}` as data; `checkData: 'error'`); the site's 40-line plugin deleted.
+- 12: `PlacementBadge` of `./react/model` on entry pages; names through `NameList` of `./react/content`.
+- 3: more candidates per region label: resolved, `regionLabelCandidates(..., {offsets: nudgeOffsets(width, 13)})` replaces `nudged()`.
+- `fetchBytes` of `./data/bytes` replaces `bytes()` in `src/map/atlas.ts`.
+
+Still open:
+
+- 7, 8: `perf.interactions` / `orbcraft-phone-perf --site` not wired (measurement only; nothing to delete).
+- 11: faster `graticuleLabelRequests` (the map still uses a coarse graticule while the camera moves).
+- A projection menu table shared by the sites (`PROJECTIONS` in `MapPage.tsx`, with hand-written Chinese names).
+
+Deferred this round (from the 2026-12-15 plan):
+
+- `TimeText` / `EraList` on the calendar page: Dale Reckoning is the only era, and the day and festival dates come from the site's Harptos converter; nothing to replace yet.
+- `placeDescribed` notes: the places have no relative descriptions ("at the mouth of", "between") to place from; writing them is content work.
+- Curved river and mountain names (`curvedLabelCandidates`): medium; needs a frame-time check while dragging.
