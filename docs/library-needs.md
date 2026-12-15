@@ -134,3 +134,18 @@ Still open:
 - 7, 8: `perf.interactions` / `orbcraft-phone-perf --site` not wired (measurement only; nothing to delete).
 - `createMapLabels`: the macro-region layer is only outlined (`painter.outline`), not drawn, so its names cannot be handed over through `painter.draw`; the page keeps its own request loop (`regionLabelCandidates` with `nudgeOffsets`), which is already one layout.
 - `TimeText` / `EraList` and `placeDescribed`: unchanged from 0.24.0 (nothing to replace; no relative descriptions to place from).
+
+## orbcraft 0.26.0 (2026-12-15)
+
+Resolved by the library:
+
+- **`createMapLabels` on a painter's outline-only layer** (0.25.0 entry): `addAreaLabels(labels, regions, p, {anchors: item => painter.labelAnchors(item.id, regionLabelAnchors)})` hands the macro-region names over without drawing the layer; with `addCurvedLineLabels` for ranges and rivers and `labels.graticule(...)`, the page's request loop and its three draw branches are gone (`drawMapLabel` / `drawCurvedLabel`). One more river name fits at Baldur's Gate's zoom.
+- **`orbcraft-phone-perf --site`, `perf.interactions`** (0.24.0/0.25.0 entries 7, 8): wired, a `perf` block in `site.config.mjs` (pages, mobile preset, `map-drawn`, a drag and a wheel step on the canvas); `npm run perf` is `orbcraft-phone-perf --site`. First frame 1.7 s (throttled phone profile), drag p95 152 ms, wheel p95 161 ms.
+- **`TimeText`** on the calendar page's chronicle (`calendar` `yearFormat`, `grouping: false` give "1358 DR"). `EraList` has nothing to show: DR is the only era.
+
+Still open:
+
+- `placeDescribed` notes: the places have no relative descriptions ("at the mouth of", "between") to place from; writing them would be inventing placements, so it stays out.
+- Faster `graticuleLabelRequests` while the camera moves (the map still uses the coarse graticule then).
+
+New: none.
