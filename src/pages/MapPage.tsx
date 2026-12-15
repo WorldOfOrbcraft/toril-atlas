@@ -7,7 +7,7 @@ import { createProjection, matchZoom, type Camera, type ProjectionId } from '@da
 import { type RegionInfo } from '@dajiaohuang/orbcraft/content'
 import { graticule } from '@dajiaohuang/orbcraft/guides'
 import {
-  graticuleLabelRequests, layoutLabels, pointLabelCandidates, regionLabelAnchors, regionLabelCandidates,
+  graticuleLabelRequests, layoutLabels, nudgeOffsets, pointLabelCandidates, regionLabelAnchors, regionLabelCandidates,
   type LabelBox, type LabelRequest,
 } from '@dajiaohuang/orbcraft/labels'
 import { createRegionPainter, featurePaths, pointInView, type RegionPainter } from '@dajiaohuang/orbcraft/overlays'
@@ -34,6 +34,8 @@ const PROJECTIONS: { id: ProjectionId; en: string; zh: string; load?: () => Prom
   { id: 'stereographic', en: 'Stereographic', zh: '球极平面', load: () => import('@dajiaohuang/orbcraft/projections/stereographic') },
   { id: 'azimuthal-equal-area', en: 'Azimuthal equal-area', zh: '方位等积', load: () => import('@dajiaohuang/orbcraft/projections/azimuthal-equal-area') },
   { id: 'conic-equidistant', en: 'Conic equidistant', zh: '等距圆锥', load: () => import('@dajiaohuang/orbcraft/projections/conic-equidistant') },
+  // Faerûn is a mid-latitude continent running east to west: a conformal conic keeps its local shapes (0.24.0 round).
+  { id: 'conic-conformal', en: 'Conic conformal', zh: '等角圆锥', load: () => import('@dajiaohuang/orbcraft/projections/conic-conformal') },
   { id: 'mollweide', en: 'Mollweide', zh: '摩尔威德', load: () => import('@dajiaohuang/orbcraft/projections/mollweide') },
 ]
 
@@ -56,20 +58,6 @@ const PLACE_RANK: Record<string, number> = { metropolis: 0, city: 1, fortress: 2
 const fitZoom = (width: number, height: number) => Math.max(1.5, Math.min(Math.log2(width * 0.92 / 64), Math.log2(height * 0.92 / 31)))
 
 interface Selection { id: string; kind: 'region' | 'place' }
-/**
- * More places for a region's name: each anchor's candidate (x, y, cost triples) also a line above and below and a
- * third of the label to either side, at a higher cost, so that a name can step round a city's marker.
- */
-function nudged(candidates: Float64Array, width: number): Float64Array {
-  const steps = [[0, -13, 0.4], [0, 13, 0.4], [-width / 3, 0, 0.6], [width / 3, 0, 0.6], [0, -26, 0.9], [0, 26, 0.9]]
-  const out = new Float64Array(candidates.length * (steps.length + 1))
-  out.set(candidates)
-  let k = candidates.length
-  for (const [dx, dy, extra] of steps) for (let i = 0; i < candidates.length; i += 3) {
-    out[k++] = candidates[i] + dx; out[k++] = candidates[i + 1] + dy; out[k++] = candidates[i + 2] + extra
-  }
-  return out
-}
 /** A label of the map: its text and how it is drawn. */
 interface MapText { text: string; font: string; color: string; halo?: string }
 /**
@@ -206,8 +194,11 @@ export default function MapPage() {
         for (const region of named) {
           const text = nameOf(region, s.lang)
           const width = measure(text, regionFont)
-          const candidates = regionLabelCandidates((detailed ? painters.regions : painters.groups).labelAnchors(region.id, regionLabelAnchors), labelProjection, width, 14, { minSize: detailed ? 46 : 60 })
-          if (candidates.length) requests.push({ kind: 'region', width, height: 14, candidates: nudged(candidates, width), data: { text, font: regionFont, color: '#2b2118' } })
+          const candidates = regionLabelCandidates((detailed ? painters.regions : painters.groups).labelAnchors(region.id, regionLabelAnchors), labelProjection, width, 14,
+            // More places for the name: a line above and below and a third of the label to either side, at a higher
+            // cost, so that a name can step round a city's marker (Orbcraft's nudgeOffsets, 0.24.0).
+            { minSize: detailed ? 46 : 60, offsets: nudgeOffsets(width, 13) })
+          if (candidates.length) requests.push({ kind: 'region', width, height: 14, candidates, data: { text, font: regionFont, color: '#2b2118' } })
         }
         const graticuleFont = '10px system-ui, sans-serif'
         for (const request of graticuleLabelRequests(frame.interacting ? graticuleCoarse : graticuleLines, labelProjection, {
