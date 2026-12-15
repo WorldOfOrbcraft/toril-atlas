@@ -26,7 +26,7 @@ bun install
 bun run dev          # content + Vite dev server
 bun run check        # typecheck, content validation, map verify, vercel.json (orbcraft-site), tests
 bun run build        # content pack + production build
-bun run size         # first-screen JS/CSS at Brotli 11 (budget 160 KB)
+bun run size         # first-screen JS/CSS at Brotli 11 (reported, no budget)
 bun run precompress  # Brotli copies of /assets and /content, the extensions vercel.json routes (site.config.mjs)
 bun run smoke        # every route at desktop and phone size in headless Chromium, served as vercel.json says
 bun run site:check   # vercel.json against the build, .vercelignore, docs/licensing.md
