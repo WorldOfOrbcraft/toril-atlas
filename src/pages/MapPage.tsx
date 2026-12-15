@@ -7,8 +7,7 @@ import { createProjection, matchZoom, type Camera, type ProjectionId } from '@da
 import { type RegionInfo } from '@dajiaohuang/orbcraft/content'
 import { graticule } from '@dajiaohuang/orbcraft/guides'
 import {
-  curvedLineLabelCandidates, drawGlyphs, glyphAdvances, graticuleLabelRequests, layoutLabels, nudgeOffsets, pointLabelCandidates,
-  regionLabelAnchors, regionLabelCandidates, type CurvedLabelCandidates, type LabelBox, type LabelRequest,
+  addAreaLabels, addCurvedLineLabels, createMapLabels, drawCurvedLabel, drawMapLabel, regionLabelAnchors, type MapLabelData,
 } from '@dajiaohuang/orbcraft/labels'
 import { createRegionPainter, featurePaths, pointInView, type RegionPainter } from '@dajiaohuang/orbcraft/overlays'
 import { pickFirst, pointPicker, regionPicker } from '@dajiaohuang/orbcraft/overlays/pick'
@@ -59,8 +58,8 @@ const PLACE_RANK: Record<string, number> = { metropolis: 0, city: 1, fortress: 2
 const fitZoom = (width: number, height: number) => Math.max(1.5, Math.min(Math.log2(width * 0.92 / 64), Math.log2(height * 0.92 / 31)))
 
 interface Selection { id: string; kind: 'region' | 'place' }
-/** A label of the map: its text and how it is drawn. */
-interface MapText { text: string; font: string; color: string; halo?: string; curved?: { glyphs: string[]; along: CurvedLabelCandidates } }
+/** What a label of the map carries besides its text: how it is drawn (a place name has a halo, a line's name its colour). */
+interface MapStyle { color: string; halo?: string }
 /**
  * Region and macro-region names first (each has only a few anchors inside its region), then places (eight places
  * round each marker, so they make way), then river and range names along their lines, then the graticule; each label
@@ -157,8 +156,7 @@ export default function MapPage() {
         ctx.setLineDash([])
         // Places, most important first; their markers keep every label off them.
         const visible = pointInView(p)
-        const requests: LabelRequest<MapText>[] = []
-        const markers: LabelBox[] = []
+        const labels = createMapLabels<MapStyle>()
         const measure = (text: string, font: string) => {
           const key = `${font}|${text}`
           let width = widths.get(key)
@@ -173,7 +171,6 @@ export default function MapPage() {
           const [x, y] = at
           const radius = place.rank === 0 ? 4.2 : place.rank === 3 ? 2.6 : 3.3
           screenPlaces.push({ id: place.entity.id, x, y, radius })
-          markers.push([x - radius - 1, y - radius - 1, x + radius + 1, y + radius + 1])
           ctx.beginPath()
           ctx.arc(x, y, radius, 0, Math.PI * 2)
           ctx.fillStyle = s.selected?.id === place.entity.id ? '#b8322a' : place.entity.type === 'ruin' ? '#7d6c5c' : '#1f1a16'
@@ -184,61 +181,44 @@ export default function MapPage() {
           const text = pick(place.entity.name as { en: string; zh: string }, s.lang)
           const font = `${place.rank === 0 ? '600 ' : ''}${place.rank === 0 ? 12.5 : 11}px system-ui, sans-serif`
           const width = measure(text, font)
-          requests.push({
-            kind: 'point', priority: 10 - place.rank, width, height: 14, candidates: pointLabelCandidates(x, y, width, 14),
-            data: { text, font, color: dark ? '#f1ece4' : '#1f1a16', halo: dark ? '#000000aa' : '#ffffffcc' },
-          })
+          // The marker keeps every label off it (the set's markers); the name takes one of the eight places round it.
+          labels.point(x, y, width, 14, text, { id: place.entity.id, font, priority: 10 - place.rank, marker: radius + 1,
+            source: { color: dark ? '#f1ece4' : '#1f1a16', halo: dark ? '#000000aa' : '#ffffffcc' } })
         }
-        const labelProjection = p
-        // Region names when zoomed in, macro-region names (not the seas) at the overview.
+        // Region names when zoomed in, macro-region names (not the seas) at the overview: addAreaLabels (orbcraft 0.26) puts
+        // them in the same set although the macro regions are only outlined, from the painter's own anchors, with a shifted
+        // copy of each candidate (a line above and below, a third of the label to either side) so that a name can step round
+        // a city's marker, and a smaller or shifted name before one is given up.
         const named = detailed ? regionLayer.regions : groupLayer.regions.filter(region => region.kind !== 'water')
         const regionFont = detailed ? `${s.lang === 'zh' ? 12 : 11}px system-ui, sans-serif` : `600 ${s.lang === 'zh' ? 13 : 12}px system-ui, sans-serif`
-        for (const region of named) {
-          const text = nameOf(region, s.lang)
-          const width = measure(text, regionFont)
-          const candidates = regionLabelCandidates((detailed ? painters.regions : painters.groups).labelAnchors(region.id, regionLabelAnchors), labelProjection, width, 14,
-            // More places for the name: a line above and below and a third of the label to either side, at a higher
-            // cost, so that a name can step round a city's marker (Orbcraft's nudgeOffsets, 0.24.0).
-            { minSize: detailed ? 46 : 60, offsets: nudgeOffsets(width, 13) })
-          if (candidates.length) requests.push({ kind: 'region', width, height: 14, candidates, data: { text, font: regionFont, color: '#2b2118' } })
-        }
-        // River and range names bent along their lines (orbcraft 0.25's curvedLineLabelCandidates), zoomed in and at rest:
-        // a drag keeps the straight labels only.
-        if (detailed && !frame.interacting) for (const line of atlas!.lines) {
-          if (line.kind === 'road') continue
-          const text = pick(line.name, s.lang)
+        const areaPainter = detailed ? painters.regions : painters.groups
+        addAreaLabels(labels, named.map(region => ({ id: region.id, text: nameOf(region, s.lang), source: { color: '#2b2118' } })), p, {
+          measure: text => [measure(text, regionFont), 14], font: regionFont, minSize: detailed ? 46 : 60,
+          anchors: item => areaPainter.labelAnchors(item.id, regionLabelAnchors),
+        })
+        // River and range names bent along their lines (addCurvedLineLabels), zoomed in and at rest: a drag keeps the
+        // straight labels only.
+        if (detailed && !frame.interacting) for (const kind of ['range', 'river'] as const) {
           const font = `italic ${s.lang === 'zh' ? 11.5 : 11}px system-ui, sans-serif`
           ctx.font = font
-          const { glyphs, advances } = glyphAdvances(line.kind === 'range' && s.lang !== 'zh' ? text.toUpperCase() : text, glyph => ctx.measureText(glyph).width)
-          const along = curvedLineLabelCandidates(line.geometry, labelProjection, advances, 13, { offset: line.kind === 'range' ? 9 : 6, maxTurn: Math.PI / 3, spacing: 12 })
-          if (!along.candidates.length) continue
-          requests.push({ kind: 'line', priority: line.kind === 'range' ? 2 : 1, width: advances.reduce((a, b) => a + b, 0), height: 13,
-            candidates: along.candidates, parts: c => along.parts(c),
-            data: { text, font, color: line.kind === 'river' ? (dark ? '#8fc3ea' : '#1f5d8c') : (dark ? '#d8c3a8' : '#5b4430'), curved: { glyphs, along } } })
+          addCurvedLineLabels(labels, atlas!.lines.filter(line => line.kind === kind).map(line => ({
+            id: line.id, text: kind === 'range' && s.lang !== 'zh' ? pick(line.name, s.lang).toUpperCase() : pick(line.name, s.lang), line: line.geometry, priority: kind === 'range' ? 2 : 1,
+            source: { color: kind === 'river' ? (dark ? '#8fc3ea' : '#1f5d8c') : (dark ? '#d8c3a8' : '#5b4430') },
+          })), p, { measure: glyph => ctx.measureText(glyph).width, height: 13, font, offset: kind === 'range' ? 9 : 6, maxTurn: Math.PI / 3, spacing: 12 })
         }
         const graticuleFont = '10px system-ui, sans-serif'
-        for (const request of graticuleLabelRequests(frame.interacting ? graticuleCoarse : graticuleLines, labelProjection, {
-          measure: text => [measure(text, graticuleFont), 12], extent: [[0, 0], [width, height]], meridianLatitude: 12, parallelLongitude: -44,
-        })) requests.push({ ...request, data: { text: request.data!.text, font: graticuleFont, color: dark ? '#cfd6de' : '#3d4650' } })
+        labels.graticule(frame.interacting ? graticuleCoarse : graticuleLines, p, {
+          measure: text => [measure(text, graticuleFont), 12], extent: [[0, 0], [width, height]], meridianLatitude: 12, parallelLongitude: -44, font: graticuleFont,
+        })
         ctx.textAlign = 'center'
         ctx.textBaseline = 'middle'
-        const placed = layoutLabels(requests, { width, height, order: LABEL_ORDER, keepOut: markers })
+        const placed = labels.layout({ width, height, order: LABEL_ORDER })
         canvas.current!.dataset.lineLabels = String(placed.filter(label => label.request.kind === 'line').length)
-        for (const { request, x, y, candidate } of placed) {
-          const label = request.data!
-          ctx.font = label.font
-          if (label.curved) {
-            ctx.fillStyle = label.color
-            drawGlyphs(ctx, label.curved.glyphs, label.curved.along.glyphs(candidate))
-            continue
-          }
-          if (label.halo) {
-            ctx.lineWidth = 3
-            ctx.strokeStyle = label.halo
-            ctx.strokeText(label.text, x, y)
-          }
-          ctx.fillStyle = label.color
-          ctx.fillText(label.text, x, y)
+        for (const label of placed) {
+          const data = label.request.data as MapLabelData<MapStyle>
+          const style = data.source as MapStyle | undefined
+          if (data.curve) { ctx.fillStyle = style!.color; drawCurvedLabel(ctx, label); continue }
+          drawMapLabel(ctx, label, { fill: style?.color ?? (dark ? '#cfd6de' : '#3d4650'), halo: style?.halo })
         }
         ctx.textAlign = 'start'
       },
