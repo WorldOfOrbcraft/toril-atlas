@@ -7,12 +7,17 @@ import { createProjection, matchZoom, type Camera, type ProjectionId } from '@da
 import { type RegionInfo } from '@dajiaohuang/orbcraft/content'
 import { graticule } from '@dajiaohuang/orbcraft/guides'
 import {
-  graticuleLabelRequests, layoutLabels, nudgeOffsets, pointLabelCandidates, regionLabelAnchors, regionLabelCandidates,
-  type LabelBox, type LabelRequest,
+  curvedLineLabelCandidates, drawGlyphs, glyphAdvances, graticuleLabelRequests, layoutLabels, nudgeOffsets, pointLabelCandidates,
+  regionLabelAnchors, regionLabelCandidates, type CurvedLabelCandidates, type LabelBox, type LabelRequest,
 } from '@dajiaohuang/orbcraft/labels'
 import { createRegionPainter, featurePaths, pointInView, type RegionPainter } from '@dajiaohuang/orbcraft/overlays'
 import { pickFirst, pointPicker, regionPicker } from '@dajiaohuang/orbcraft/overlays/pick'
 import { register as registerAzimuthalEquidistant } from '@dajiaohuang/orbcraft/projections/azimuthal-equidistant'
+import {
+  azimuthalEqualAreaChoice, azimuthalEquidistantChoice, conicConformalChoice, conicEquidistantChoice, equalEarthChoice,
+  equirectangularChoice, mercatorChoice, mollweideChoice, naturalEarthChoice, orthographicChoice, stereographicChoice,
+  type ProjectionChoice,
+} from '@dajiaohuang/orbcraft/projections/catalog'
 import { mountMapView, prepareMapCanvas } from '@dajiaohuang/orbcraft/view'
 import type { ContentEntity } from '@dajiaohuang/orbcraft/content'
 import { loadOutline, type Outline } from '../content'
@@ -23,20 +28,16 @@ import { FAERUN_ON_TORIL } from '../world/frames'
 
 registerAzimuthalEquidistant()
 
-/** Projections offered; the extended ones are registered when chosen. */
-const PROJECTIONS: { id: ProjectionId; en: string; zh: string; load?: () => Promise<{ register(): void }> }[] = [
-  { id: 'azimuthal-equidistant', en: 'Faerûn plane (azimuthal equidistant)', zh: '费伦平面（方位等距）' },
-  { id: 'orthographic', en: 'Globe of Toril', zh: '托瑞尔球面' },
-  { id: 'equal-earth', en: 'Equal Earth', zh: '等地球' },
-  { id: 'natural-earth', en: 'Natural Earth', zh: '自然地球' },
-  { id: 'mercator', en: 'Mercator', zh: '墨卡托' },
-  { id: 'equirectangular', en: 'Plate carrée', zh: '等距圆柱' },
-  { id: 'stereographic', en: 'Stereographic', zh: '球极平面', load: () => import('@dajiaohuang/orbcraft/projections/stereographic') },
-  { id: 'azimuthal-equal-area', en: 'Azimuthal equal-area', zh: '方位等积', load: () => import('@dajiaohuang/orbcraft/projections/azimuthal-equal-area') },
-  { id: 'conic-equidistant', en: 'Conic equidistant', zh: '等距圆锥', load: () => import('@dajiaohuang/orbcraft/projections/conic-equidistant') },
-  // Faerûn is a mid-latitude continent running east to west: a conformal conic keeps its local shapes (0.24.0 round).
-  { id: 'conic-conformal', en: 'Conic conformal', zh: '等角圆锥', load: () => import('@dajiaohuang/orbcraft/projections/conic-conformal') },
-  { id: 'mollweide', en: 'Mollweide', zh: '摩尔威德', load: () => import('@dajiaohuang/orbcraft/projections/mollweide') },
+/**
+ * Projections offered, from orbcraft's projection table (0.25.0, ./projections/catalog): names in both languages and
+ * loaders that register a catalogue map when chosen. The Faerûn plane and the globe keep the site's own names. Faerûn
+ * is a mid-latitude continent running east to west: a conformal conic keeps its local shapes (0.24.0 round).
+ */
+const PROJECTIONS: { choice: ProjectionChoice; name?: { en: string; zh: string } }[] = [
+  { choice: azimuthalEquidistantChoice, name: { en: 'Faerûn plane (azimuthal equidistant)', zh: '费伦平面（方位等距）' } },
+  { choice: orthographicChoice, name: { en: 'Globe of Toril', zh: '托瑞尔球面' } },
+  ...[equalEarthChoice, naturalEarthChoice, mercatorChoice, equirectangularChoice, stereographicChoice, azimuthalEqualAreaChoice,
+    conicEquidistantChoice, conicConformalChoice, mollweideChoice].map(choice => ({ choice })),
 ]
 
 // Fills by macro-region (muted, distinct in light and dark), seas in blues.
@@ -59,12 +60,13 @@ const fitZoom = (width: number, height: number) => Math.max(1.5, Math.min(Math.l
 
 interface Selection { id: string; kind: 'region' | 'place' }
 /** A label of the map: its text and how it is drawn. */
-interface MapText { text: string; font: string; color: string; halo?: string }
+interface MapText { text: string; font: string; color: string; halo?: string; curved?: { glyphs: string[]; along: CurvedLabelCandidates } }
 /**
  * Region and macro-region names first (each has only a few anchors inside its region), then places (eight places
- * round each marker, so they make way), then the graticule; each label takes the cheapest free place.
+ * round each marker, so they make way), then river and range names along their lines, then the graticule; each label
+ * takes the cheapest free place.
  */
-const LABEL_ORDER = ['region', 'point', 'graticule']
+const LABEL_ORDER = ['region', 'point', 'line', 'graticule']
 
 export default function MapPage() {
   const lang = useLang()
@@ -200,15 +202,36 @@ export default function MapPage() {
             { minSize: detailed ? 46 : 60, offsets: nudgeOffsets(width, 13) })
           if (candidates.length) requests.push({ kind: 'region', width, height: 14, candidates, data: { text, font: regionFont, color: '#2b2118' } })
         }
+        // River and range names bent along their lines (orbcraft 0.25's curvedLineLabelCandidates), zoomed in and at rest:
+        // a drag keeps the straight labels only.
+        if (detailed && !frame.interacting) for (const line of atlas!.lines) {
+          if (line.kind === 'road') continue
+          const text = pick(line.name, s.lang)
+          const font = `italic ${s.lang === 'zh' ? 11.5 : 11}px system-ui, sans-serif`
+          ctx.font = font
+          const { glyphs, advances } = glyphAdvances(line.kind === 'range' && s.lang !== 'zh' ? text.toUpperCase() : text, glyph => ctx.measureText(glyph).width)
+          const along = curvedLineLabelCandidates(line.geometry, labelProjection, advances, 13, { offset: line.kind === 'range' ? 9 : 6, maxTurn: Math.PI / 3, spacing: 12 })
+          if (!along.candidates.length) continue
+          requests.push({ kind: 'line', priority: line.kind === 'range' ? 2 : 1, width: advances.reduce((a, b) => a + b, 0), height: 13,
+            candidates: along.candidates, parts: c => along.parts(c),
+            data: { text, font, color: line.kind === 'river' ? (dark ? '#8fc3ea' : '#1f5d8c') : (dark ? '#d8c3a8' : '#5b4430'), curved: { glyphs, along } } })
+        }
         const graticuleFont = '10px system-ui, sans-serif'
         for (const request of graticuleLabelRequests(frame.interacting ? graticuleCoarse : graticuleLines, labelProjection, {
           measure: text => [measure(text, graticuleFont), 12], extent: [[0, 0], [width, height]], meridianLatitude: 12, parallelLongitude: -44,
         })) requests.push({ ...request, data: { text: request.data!.text, font: graticuleFont, color: dark ? '#cfd6de' : '#3d4650' } })
         ctx.textAlign = 'center'
         ctx.textBaseline = 'middle'
-        for (const { request, x, y } of layoutLabels(requests, { width, height, order: LABEL_ORDER, keepOut: markers })) {
+        const placed = layoutLabels(requests, { width, height, order: LABEL_ORDER, keepOut: markers })
+        canvas.current!.dataset.lineLabels = String(placed.filter(label => label.request.kind === 'line').length)
+        for (const { request, x, y, candidate } of placed) {
           const label = request.data!
           ctx.font = label.font
+          if (label.curved) {
+            ctx.fillStyle = label.color
+            drawGlyphs(ctx, label.curved.glyphs, label.curved.along.glyphs(candidate))
+            continue
+          }
           if (label.halo) {
             ctx.lineWidth = 3
             ctx.strokeStyle = label.halo
@@ -246,8 +269,7 @@ export default function MapPage() {
   }, [outline])
 
   async function chooseProjection(id: ProjectionId) {
-    const option = PROJECTIONS.find(p => p.id === id)!
-    if (option.load) (await option.load()).register()
+    await PROJECTIONS.find(p => p.choice.id === id)!.choice.load()
     const s = state.current
     if (s.camera) {
       const zoom = matchZoom(s.projection, id, s.camera)
@@ -270,7 +292,7 @@ export default function MapPage() {
       <div className="map-tools">
         <label>{t('Projection', '投影')}{' '}
           <select value={projection} onChange={event => void chooseProjection(event.target.value as ProjectionId)}>
-            {PROJECTIONS.map(p => <option key={p.id} value={p.id}>{lang === 'zh' ? p.zh : p.en}</option>)}
+            {PROJECTIONS.map(({ choice, name }) => <option key={choice.id} value={choice.id}>{(name ?? choice.name)[lang === 'zh' ? 'zh' : 'en']}</option>)}
           </select>
         </label>
         <p className="map-note">{t('Borders and positions are the editors’ drawing, not traced from official maps. Placement on Toril and the graticule are editorial.', '边界与位置为编者自绘，非描摹官方地图；在托瑞尔上的定位与经纬网为编者设定。')}</p>
