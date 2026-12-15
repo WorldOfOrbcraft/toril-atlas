@@ -120,3 +120,17 @@ Deferred this round (from the 2026-12-15 plan):
 - `TimeText` / `EraList` on the calendar page: Dale Reckoning is the only era, and the day and festival dates come from the site's Harptos converter; nothing to replace yet.
 - `placeDescribed` notes: the places have no relative descriptions ("at the mouth of", "between") to place from; writing them is content work.
 - Curved river and mountain names (`curvedLabelCandidates`): medium; needs a frame-time check while dragging.
+
+## orbcraft 0.25.0 (2026-12-15)
+
+Resolved by the library:
+
+- **Projection menu table** (0.24.0 entry): resolved, `./projections/catalog`'s choices (`<name>Choice`, `choice.load()`) in place of `PROJECTIONS`' hand-written names and loaders in `MapPage.tsx`; the Faerûn plane and the globe keep the site's names. The other names are now the library's (等积地球, 球面投影（立体）, 兰伯特方位等积, 兰伯特等角圆锥).
+- **Curved river and range names** (deferred in 0.24.0): done with `curvedLineLabelCandidates` (lines in Toril's positions, `maxTurn` π/3, `spacing` 12), `glyphAdvances` and `drawGlyphs`, zoomed in and at rest only. The editors' lines are short against their names, so few fit (one or two per view at the zoom of a city); the canvas reports `data-line-labels`.
+- **Budget items**: closed. `firstScreen.budget` removed; `orbcraft-site size` reports only.
+
+Still open:
+
+- 7, 8: `perf.interactions` / `orbcraft-phone-perf --site` not wired (measurement only; nothing to delete).
+- `createMapLabels`: the macro-region layer is only outlined (`painter.outline`), not drawn, so its names cannot be handed over through `painter.draw`; the page keeps its own request loop (`regionLabelCandidates` with `nudgeOffsets`), which is already one layout.
+- `TimeText` / `EraList` and `placeDescribed`: unchanged from 0.24.0 (nothing to replace; no relative descriptions to place from).
