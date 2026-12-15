@@ -1,15 +1,14 @@
 // The Calendar of Harptos for any year in Dale Reckoning, a date converter, and the chronicle on the DR axis. Years
 // are placed with Orbcraft's time system (formatInCalendar) and the events found with its time index.
 import { useEffect, useMemo, useState } from 'react'
-import { createTimeIndex, formatInCalendar, type ContentEvent } from '@dajiaohuang/orbcraft/content'
+import { createTimeIndex, type ContentEvent } from '@dajiaohuang/orbcraft/content'
+import { TimeText } from '@dajiaohuang/orbcraft/react/model'
 import { MONTHS } from '../../data/calendar'
 import { dateOfDay, dayOfDate, daysInYear, isShieldmeetYear, yearLayout } from '../calendar/harptos'
 import { loadOutline, type Outline } from '../content'
 import { pick, useLang, useT } from '../i18n'
 import { Link } from '../link'
 import { axisToDr, daleReckoning, drToAxis } from '../world/time'
-
-const DR = daleReckoning.calendars[0]
 
 export default function CalendarPage() {
   const lang = useLang(), t = useT()
@@ -22,7 +21,6 @@ export default function CalendarPage() {
   const index = useMemo(() => createTimeIndex(outline?.events ?? [], (e: ContentEvent) => e.time), [outline])
   const events = useMemo(() => [...(outline?.events ?? [])].sort((a, b) => b.time.older - a.time.older), [outline])
   const atYear = index.at(drToAxis(year))
-  const fmt = (value: number) => formatInCalendar(DR, value, lang)
   const dateText = date.kind === 'month'
     ? (lang === 'zh' ? `${year} DR ${date.month.zh}${date.day}日（第${date.tenday}旬）` : `${date.day} ${date.month.en}, ${year} DR (tenday ${date.tenday})`)
     : (lang === 'zh' ? `${year} DR ${date.festival.zh}` : `${date.festival.en}, ${year} DR`)
@@ -61,7 +59,7 @@ export default function CalendarPage() {
         {events.map(event => (
           <li key={event.id}>
             <button className="year" onClick={() => setYear(axisToDr(event.time.older))}>
-              {fmt(event.time.older)}{event.time.younger !== event.time.older ? ` – ${axisToDr(event.time.younger)}` : ''}
+              <TimeText time={event.time} system={daleReckoning} language={lang} />
               {event.time.uncertaintyLevel ? (lang === 'zh' ? '（约）' : ' (c.)') : ''}
             </button>
             <div>
