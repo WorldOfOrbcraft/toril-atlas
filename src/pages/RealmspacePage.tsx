@@ -4,8 +4,8 @@ import { useEffect, useState } from 'react'
 import { REALMSPACE } from '../../data/realmspace'
 import { loadOutline, type Outline } from '../content'
 import { pick, useLang, useT } from '../i18n'
-import { Link } from '../link'
-import { navigate } from '../nav'
+import { Link } from '@dajiaohuang/orbcraft/react/shell'
+import { navigate } from '@dajiaohuang/orbcraft/react/shell'
 
 const SIZE = 520, C = SIZE / 2, STEP = 27
 const COLORS: Record<string, string> = {

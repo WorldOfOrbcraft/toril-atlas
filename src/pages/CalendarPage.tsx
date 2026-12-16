@@ -7,7 +7,7 @@ import { MONTHS } from '../../data/calendar'
 import { dateOfDay, dayOfDate, daysInYear, isShieldmeetYear, yearLayout } from '../calendar/harptos'
 import { loadOutline, type Outline } from '../content'
 import { pick, useLang, useT } from '../i18n'
-import { Link } from '../link'
+import { Link } from '@dajiaohuang/orbcraft/react/shell'
 import { axisToDr, daleReckoning, drToAxis } from '../world/time'
 
 export default function CalendarPage() {
