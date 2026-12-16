@@ -197,6 +197,18 @@ export interface Place extends Named { type: PlaceType; at: XY; region: string }
 const place = (id: string, en: string, zh: string, type: PlaceType, at: XY, region: string): Place => ({ id, en, zh, type, at, region })
 
 export const PLACES: Place[] = [
+  place("wd-sea-ward", "Sea Ward", "海区", "landmark", [-0.009, 0.058], "waterdeep"),
+  place("wd-north-ward", "North Ward", "北区", "landmark", [0.008, 0.058], "waterdeep"),
+  place("wd-castle-ward", "Castle Ward", "城堡区", "landmark", [-0.009, 0.047], "waterdeep"),
+  place("wd-trades-ward", "Trades Ward", "商贸区", "landmark", [0.006, 0.045], "waterdeep"),
+  place("wd-southern-ward", "Southern Ward", "南区", "landmark", [0.008, 0.034], "waterdeep"),
+  place("wd-dock-ward", "Dock Ward", "码头区", "landmark", [-0.006, 0.033], "waterdeep"),
+  place("wd-city-of-dead", "City of the Dead", "亡者之城", "landmark", [0.017, 0.05], "waterdeep"),
+  place("wd-field-ward", "Field Ward", "田野区", "landmark", [0.003, 0.069], "waterdeep"),
+  place("wd-castle", "Castle Waterdeep", "深水城堡", "fortress", [-0.017, 0.043], "waterdeep"),
+  place("wd-field-of-triumph", "Field of Triumph", "凯旋竞技场", "landmark", [-0.017, 0.055], "waterdeep"),
+  place("wd-waymoot", "Waymoot", "汇道路口", "landmark", [0.004, 0.028], "waterdeep"),
+  place("wd-yawning-portal", "Yawning Portal", "哈欠之门", "landmark", [-0.01, 0.041], "waterdeep"),
   place('waterdeep-city', 'Waterdeep', '深水城', 'metropolis', [0.0, 0.05], 'waterdeep'),
   place('neverwinter-city', 'Neverwinter', '无冬城', 'city', [-0.3, 1.25], 'neverwinter'),
   place('luskan-city', 'Luskan', '路斯坎', 'city', [-0.55, 2.5], 'luskan'),

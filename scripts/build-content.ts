@@ -23,7 +23,7 @@ import { drToAxis } from '../src/world/time'
 import { torilWorld } from '../src/world/world'
 
 export interface DraftEntry {
-  summary?: { en: string; zh: string }; body?: { en: string; zh: string }; sources?: string[]; uncertain?: string[]
+  summary?: { en: string; zh: string }; body?: { en: string; zh: string }; sources?: string[]; uncertain?: string[]; locator?: string
 }
 const check = process.argv.includes('--check')
 const entries: Record<string, DraftEntry> = existsSync('data/entries.json') ? JSON.parse(readFileSync('data/entries.json', 'utf8')) : {}
@@ -40,7 +40,7 @@ const claimFor = (id: string, sources: string[] | undefined): string[] => {
   const links = (sources ?? []).filter(source => SOURCE_IDS.has(source))
   if (!links.length) return []
   claims.push({
-    id: `claim-${id}`, subject: id, nature: 'editorial', confidence: 'medium', links: links.map(sourceId => ({ sourceId, relation: 'supports' })),
+    id: `claim-${id}`, subject: id, nature: 'editorial', confidence: 'medium', links: links.map(sourceId => ({ sourceId, relation: 'supports', locator: entries[id]?.locator })),
     statement: { en: 'Setting lore as described in the cited sources, summarised in the editors’ words.', zh: '设定内容依据所列出处，由编者自行概述。' },
   })
   return [`claim-${id}`]
@@ -74,6 +74,13 @@ const DRAWN: Placement = { basis: 'inferred', claims: ['claim-map-editorial'] }
 
 const relations: ContentRelation[] = []
 const partOf = (from: string, to: string) => relations.push({ id: `${from}--part-of--${to}`, type: 'part-of', from, to, claims: [] })
+
+relations.push({ id: 'wd-north-ward--near--wd-sea-ward', type: 'near', from: 'wd-north-ward', to: 'wd-sea-ward', claims: ['claim-wd-north-ward'] })
+relations.push({ id: 'wd-castle-ward--near--wd-castle', type: 'near', from: 'wd-castle-ward', to: 'wd-castle', claims: ['claim-wd-castle-ward'] })
+relations.push({ id: 'wd-trades-ward--near--wd-castle', type: 'near', from: 'wd-trades-ward', to: 'wd-castle', claims: ['claim-wd-trades-ward'] })
+relations.push({ id: 'wd-trades-ward--near--wd-city-of-dead', type: 'near', from: 'wd-trades-ward', to: 'wd-city-of-dead', claims: ['claim-wd-trades-ward'] })
+relations.push({ id: 'wd-southern-ward--near--wd-waymoot', type: 'near', from: 'wd-southern-ward', to: 'wd-waymoot', claims: ['claim-wd-southern-ward'] })
+relations.push({ id: 'wd-yawning-portal--near--wd-castle-ward', type: 'near', from: 'wd-yawning-portal', to: 'wd-castle-ward', claims: ['claim-wd-yawning-portal'] })
 
 const entities: ContentEntity[] = [
   ...GROUPS.filter(group => group.id !== 'seas').map(group => entity(group, 'macro-region', { regions: [group.id], places: at(group.id), attributes: { layer: 'groups' } }, ['claim-map-editorial'])),
@@ -143,7 +150,7 @@ const chunkOf = ({ kind, id }: { kind: string; id: string }): string | null | un
 }
 const chunks = splitContentPack(pack, { chunkOf: chunkOf as never })
 const manifest = await contentPackManifest(chunks, { index: true })
-const outline = outlineContentPack(pack, { relations: false })
+const outline = outlineContentPack(pack, { relations: true })
 const search = buildSearchIndex(searchDocumentsOf(pack, { fields: ['name', 'alias', 'summary'] }))
 
 const files: [string, unknown][] = [

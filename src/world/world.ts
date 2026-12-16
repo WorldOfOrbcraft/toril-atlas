@@ -40,6 +40,7 @@ export const torilProfile: ContentProfile = {
     { id: 'fall', label: label('Fall', '陷落') }, { id: 'invasion', label: label('Invasion', '入侵') },
   ],
   relationTypes: [
+    { id: 'near', label: label('near', '附近') },
     { id: 'part-of', label: label('part of', '属于'), inverse: { id: 'has-part', label: label('includes', '包括') } },
     { id: 'orbits', label: label('orbits', '环绕'), inverse: { id: 'orbited-by', label: label('orbited by', '被环绕') } },
   ],
