@@ -1,3 +1,6 @@
+import { currentColorScheme, labelStyle, mergeTheme, shade, themeFor, watchColorScheme } from '@dajiaohuang/orbcraft/themes'
+import { StateMessage } from '@dajiaohuang/orbcraft/react/ui'
+import { MapCard, ProjectionSelect } from '@dajiaohuang/orbcraft/react/map-ui'
 import { createDrawMarker } from '@dajiaohuang/orbcraft/view'
 // The map of Faerûn on Toril. The default view is the Faerûn regional plane: the azimuthal equidistant projection
 // about the plane's anchor, so distances from the centre read true in miles. The globe and other projections show
@@ -21,7 +24,7 @@ import { mountMapView, prepareMapCanvas } from '@dajiaohuang/orbcraft/view'
 import type { ContentEntity } from '@dajiaohuang/orbcraft/content'
 import { loadOutline, type Outline } from '../content'
 import { pick, useLang, useT, type Lang } from '../i18n'
-import { Link } from '../link'
+import { Link } from '@dajiaohuang/orbcraft/react/shell'
 import { loadAtlas, type Atlas } from '../map/atlas'
 import { FAERUN_ON_TORIL } from '../world/frames'
 
@@ -45,15 +48,12 @@ const GROUP_FILL: Record<string, string> = {
   'old-empires': '#dcc58c', vilhon: '#a9c3a2', 'lands-of-intrigue': '#d6a97f', 'shining-south': '#d8cf93', 'south-shore': '#9fbf8f',
   'far-east': '#cdbb99', isles: '#b5c9a5', seas: '#8fb3cc',
 }
-const shade = (hex: string, id: string) => {
-  let h = 0
-  for (const c of id) h = (h * 31 + c.charCodeAt(0)) | 0
-  const k = ((h >>> 0) % 7 - 3) * 6
-  const n = parseInt(hex.slice(1), 16)
-  const ch = (v: number) => Math.max(0, Math.min(255, v + k)).toString(16).padStart(2, '0')
-  return `#${ch(n >> 16)}${ch((n >> 8) & 255)}${ch(n & 255)}`
-}
 
+const DARK_GROUP_FILL: Record<string, string> = {
+  north: '#696353', 'sword-coast': '#856749', heartlands: '#586644', 'cold-lands': '#68747c', 'unapproachable-east': '#795655',
+  'old-empires': '#867348', vilhon: '#486752', 'lands-of-intrigue': '#865e45', 'shining-south': '#76704a', 'south-shore': '#566d42',
+  'far-east': '#796950', isles: '#526a50', seas: '#314e64',
+}
 const PLACE_RANK: Record<string, number> = { metropolis: 0, city: 1, fortress: 2, ruin: 2, town: 3, landmark: 3 }
 const fitZoom = (width: number, height: number) => Math.max(1.5, Math.min(Math.log2(width * 0.92 / 64), Math.log2(height * 0.92 / 31)))
 
@@ -110,6 +110,8 @@ export default function MapPage() {
     // Label widths by font and text: measured once, not on every frame.
     const widths = new Map<string, number>()
     const markDrawn = createDrawMarker()
+    const themeOf = (scheme: 'light' | 'dark') => mergeTheme(themeFor('parchment', scheme), {})
+    let theme = themeOf(currentColorScheme())
     const mounted = view.current = mountMapView(host.current, {
       input: canvas.current,
       getState: () => {
@@ -128,22 +130,23 @@ export default function MapPage() {
         const s = state.current, p = frame.projection, { width, height } = frame.viewport
         markDrawn()
         const ctx = prepareMapCanvas(canvas.current!, frame)
-        const dark = matchMedia('(prefers-color-scheme: dark)').matches
-        ctx.fillStyle = dark ? '#101319' : '#e9ecef'
+        const dark = theme.scheme === 'dark'
+        ctx.fillStyle = theme.background
         ctx.fillRect(0, 0, width, height)
         const paths = featurePaths(p)
-        ctx.fillStyle = dark ? '#1d2a36' : '#a9c4d8'
+        ctx.fillStyle = theme.ocean
         ctx.fill(paths({ type: 'Sphere' }))
         const zoom = frame.camera.zoom
-        const detailed = zoom > fitZoom(width, height) + 0.6
+        const localZoom = zoom - fitZoom(width, height)
+        const detailed = localZoom > 0.6
         painters.regions.draw(ctx, p, {
-          fill: region => shade(GROUP_FILL[String(region.attributes?.group ?? 'seas')] ?? '#ccc', region.id),
-          stroke: dark ? '#00000066' : '#5a4a3a55', strokeWidth: 0.7,
-          selected: s.selected?.kind === 'region' ? s.selected.id : null, hovered: s.hovered, selectedStroke: '#b8322a',
+          fill: region => shade((dark ? DARK_GROUP_FILL : GROUP_FILL)[String(region.attributes?.group ?? 'seas')] ?? theme.region.land, region.id),
+          stroke: theme.region.stroke.stroke, strokeWidth: theme.region.stroke.width,
+          selected: s.selected?.kind === 'region' ? s.selected.id : null, hovered: s.hovered, selectedStroke: theme.region.selected.stroke,
         })
-        painters.groups.outline(ctx, p, groupIds, { stroke: dark ? '#20160c' : '#4a3a2a', strokeWidth: 1.6 })
+        painters.groups.outline(ctx, p, groupIds, { stroke: theme.region.group.stroke, strokeWidth: 1.6 })
         // Graticule of Toril (body-fixed degrees, editorial placement).
-        ctx.strokeStyle = dark ? '#ffffff22' : '#00000022'
+        ctx.strokeStyle = theme.graticule.stroke
         ctx.lineWidth = 0.6
         for (const line of graticuleLines) ctx.stroke(paths(line))
         // Rivers, roads, ranges.
@@ -183,7 +186,7 @@ export default function MapPage() {
           const width = measure(text, font)
           // The marker keeps every label off it (the set's markers); the name takes one of the eight places round it.
           labels.point(x, y, width, 14, text, { id: place.entity.id, font, priority: 10 - place.rank, marker: radius + 1,
-            source: { color: dark ? '#f1ece4' : '#1f1a16', halo: dark ? '#000000aa' : '#ffffffcc' } })
+            source: { color: labelStyle(theme, 'place').fill, halo: labelStyle(theme, 'place').halo } })
         }
         // Region names when zoomed in, macro-region names (not the seas) at the overview: addAreaLabels (orbcraft 0.26) puts
         // them in the same set although the macro regions are only outlined, from the painter's own anchors, with a shifted
@@ -192,8 +195,8 @@ export default function MapPage() {
         const named = detailed ? regionLayer.regions : groupLayer.regions.filter(region => region.kind !== 'water')
         const regionFont = detailed ? `${s.lang === 'zh' ? 12 : 11}px system-ui, sans-serif` : `600 ${s.lang === 'zh' ? 13 : 12}px system-ui, sans-serif`
         const areaPainter = detailed ? painters.regions : painters.groups
-        addAreaLabels(labels, named.map(region => ({ id: region.id, text: nameOf(region, s.lang), source: { color: '#2b2118' } })), p, {
-          measure: text => [measure(text, regionFont), 14], font: regionFont, minSize: detailed ? 46 : 60,
+        addAreaLabels(labels, named.map(region => ({ id: region.id, text: nameOf(region, s.lang), source: { color: labelStyle(theme, 'region').fill, halo: labelStyle(theme, 'region').halo } })), p, {
+          measure: text => [measure(text, regionFont), 14], font: regionFont, minSize: localZoom >= 2.5 ? 26 : detailed ? 46 : 60,
           anchors: item => areaPainter.labelAnchors(item.id, regionLabelAnchors),
         })
         // River and range names bent along their lines (addCurvedLineLabels), zoomed in and at rest: a drag keeps the
@@ -212,7 +215,7 @@ export default function MapPage() {
         })
         ctx.textAlign = 'center'
         ctx.textBaseline = 'middle'
-        const placed = labels.layout({ width, height, order: LABEL_ORDER })
+        const placed = labels.layout({ width, height, order: localZoom >= 2.5 ? ['point', 'region', 'line', 'graticule'] : LABEL_ORDER })
         canvas.current!.dataset.lineLabels = String(placed.filter(label => label.request.kind === 'line').length)
         for (const label of placed) {
           const data = label.request.data as MapLabelData<MapStyle>
@@ -239,7 +242,8 @@ export default function MapPage() {
       const camera = state.current.camera
       return rect && camera ? createProjection(state.current.projection, camera, { width: rect.width, height: rect.height }) : null
     }
-    return () => { mounted.dispose(); view.current = null; (painters as { regions: RegionPainter }).regions.clear() }
+    const stopScheme = watchColorScheme(scheme => { theme = themeOf(scheme); mounted.invalidate() })
+    return () => { stopScheme(); mounted.dispose(); view.current = null; (painters as { regions: RegionPainter }).regions.clear() }
   }, [painters, places, atlas, outline])
 
   useEffect(() => { view.current?.invalidate() }, [lang, selected])
@@ -262,29 +266,26 @@ export default function MapPage() {
   }
 
   const entity: ContentEntity | undefined = selected ? outline?.byId.get(selected.id) : undefined
+  const parentId = entity?.regions?.find(id => id !== entity.id)
+  const parent = parentId ? outline?.byId.get(parentId) : undefined
   return (
     <div className="map-page">
       <div className="map-host" ref={host}>
         <canvas ref={canvas} tabIndex={0} aria-label={t('Map of Faerûn. Drag to pan, scroll or pinch to zoom, click a region or place.', '费伦地图。拖动平移，滚轮或双指缩放，点击地区或地点。')} />
-        {(!atlas || !outline) && !error && <p className="map-wait">{t('Loading the atlas…', '地图载入中…')}</p>}
-        {error && <p className="map-wait">{error}</p>}
+        {(!atlas || !outline) && !error && <StateMessage className="map-wait" kind="loading">{t('Loading the atlas…', '地图载入中…')}</StateMessage>}
+        {error && <StateMessage className="map-wait" kind="error">{error}</StateMessage>}
       </div>
       <div className="map-tools">
-        <label>{t('Projection', '投影')}{' '}
-          <select value={projection} onChange={event => void chooseProjection(event.target.value as ProjectionId)}>
-            {PROJECTIONS.map(({ choice, name }) => <option key={choice.id} value={choice.id}>{(name ?? choice.name)[lang === 'zh' ? 'zh' : 'en']}</option>)}
-          </select>
-        </label>
+        <ProjectionSelect choices={PROJECTIONS.map(({ choice, name }) => ({ ...choice, name: name ?? choice.name }))} value={projection} language={lang} grouped={false} load={false} onChange={choice => void chooseProjection(choice.id)} labels={{ projection: t('Projection', '投影') }} />
         <p className="map-note">{t('Borders and positions are the editors’ drawing, not traced from official maps. Placement on Toril and the graticule are editorial.', '边界与位置为编者自绘，非描摹官方地图；在托瑞尔上的定位与经纬网为编者设定。')}</p>
       </div>
       {entity && (
-        <aside className="map-card">
-          <button className="close" onClick={() => setSelected(null)} aria-label={t('Close', '关闭')}>×</button>
-          <h2>{pick(entity.name as { en: string; zh: string }, lang)}</h2>
+        <MapCard className="map-card" position="top-right" headingLevel={2} onClose={() => setSelected(null)} closeLabel={t('Close', '关闭')} title={pick(entity.name as { en: string; zh: string }, lang)}>
+          {parent && <p className="sub">{t('Area: ', '所属区域：')}{pick(parent.name as { en: string; zh: string }, lang)}</p>}
           <p className="sub">{pick(entity.name as { en: string; zh: string }, lang === 'zh' ? 'en' : 'zh')}</p>
           {entity.summary && <p>{pick(entity.summary as { en: string; zh: string }, lang)}</p>}
           <Link to={`/entries/${entity.id}`}>{t('Read the entry →', '阅读条目 →')}</Link>
-        </aside>
+        </MapCard>
       )}
     </div>
   )

@@ -149,3 +149,8 @@ Still open:
 - Faster `graticuleLabelRequests` while the camera moves (the map still uses the coarse graticule then).
 
 New: none.
+
+## Orbcraft 0.27.0
+
+- Adopted the shared style sheets and parchment preset with site colour overrides, shell and navigation, map cards, and UI states. Map painting follows live colour-scheme changes.
+- At high zoom the same editorial coordinates support smaller area labels and improved place-label priority. Cards surface the existing area relationship. Official-resolution geometry and additional locations require independently checked evidence.
