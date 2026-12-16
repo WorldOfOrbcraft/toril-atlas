@@ -121,9 +121,9 @@ export default function MapPage() {
           const zoom = fitZoom(rect.width, rect.height)
           const focus = new URLSearchParams(location.search).get('focus')
           const at = focus ? outline?.byId.get(focus)?.places?.[0]?.position : undefined
-          s.camera = at ? { longitude: at[0], latitude: at[1], zoom: zoom + 1.4 } : { longitude: FAERUN_ON_TORIL[0], latitude: FAERUN_ON_TORIL[1] - 1, zoom }
+          s.camera = at ? { longitude: at[0], latitude: at[1], zoom: focus?.startsWith('wd-') || focus === 'waterdeep-city' ? 12 : zoom + 1.4 } : { longitude: FAERUN_ON_TORIL[0], latitude: FAERUN_ON_TORIL[1] - 1, zoom }
         }
-        return { camera: s.camera, projection: s.projection, zoomLimits: { min: 0.5, max: 10 } }
+        return { camera: s.camera, projection: s.projection, zoomLimits: { min: 0.5, max: 13 } }
       },
       onCameraChange: camera => { state.current.camera = camera },
       render(frame) {
@@ -168,6 +168,7 @@ export default function MapPage() {
         }
         screenPlaces = []
         for (const place of places) {
+          if (place.entity.id.startsWith('wd-') && zoom < 10) continue
           if (place.rank > (detailed ? 3 : 1) || !visible(place.position)) continue
           const at = p(place.position)
           if (!at) continue
@@ -185,9 +186,11 @@ export default function MapPage() {
           const font = `${place.rank === 0 ? '600 ' : ''}${place.rank === 0 ? 12.5 : 11}px system-ui, sans-serif`
           const width = measure(text, font)
           // The marker keeps every label off it (the set's markers); the name takes one of the eight places round it.
+          if (frame.interacting) continue
           labels.point(x, y, width, 14, text, { id: place.entity.id, font, priority: 10 - place.rank, marker: radius + 1,
             source: { color: labelStyle(theme, 'place').fill, halo: labelStyle(theme, 'place').halo } })
         }
+        if (frame.interacting) return
         // Region names when zoomed in, macro-region names (not the seas) at the overview: addAreaLabels (orbcraft 0.26) puts
         // them in the same set although the macro regions are only outlined, from the painter's own anchors, with a shifted
         // copy of each candidate (a line above and below, a third of the label to either side) so that a name can step round
@@ -268,6 +271,12 @@ export default function MapPage() {
   const entity: ContentEntity | undefined = selected ? outline?.byId.get(selected.id) : undefined
   const parentId = entity?.regions?.find(id => id !== entity.id)
   const parent = parentId ? outline?.byId.get(parentId) : undefined
+  const nearby = outline?.pack.relations?.flatMap(relation => {
+    if (relation.type !== 'near' || !entity) return []
+    const id = relation.from === entity.id ? relation.to : relation.to === entity.id ? relation.from : null
+    const neighbor = id ? outline?.byId.get(id) : undefined
+    return neighbor ? [neighbor] : []
+  }) ?? []
   return (
     <div className="map-page">
       <div className="map-host" ref={host}>
@@ -275,18 +284,25 @@ export default function MapPage() {
         {(!atlas || !outline) && !error && <StateMessage className="map-wait" kind="loading">{t('Loading the atlas…', '地图载入中…')}</StateMessage>}
         {error && <StateMessage className="map-wait" kind="error">{error}</StateMessage>}
       </div>
-      <div className="map-tools">
-        <ProjectionSelect choices={PROJECTIONS.map(({ choice, name }) => ({ ...choice, name: name ?? choice.name }))} value={projection} language={lang} grouped={false} load={false} onChange={choice => void chooseProjection(choice.id)} labels={{ projection: t('Projection', '投影') }} />
-        <p className="map-note">{t('Borders and positions are the editors’ drawing, not traced from official maps. Placement on Toril and the graticule are editorial.', '边界与位置为编者自绘，非描摹官方地图；在托瑞尔上的定位与经纬网为编者设定。')}</p>
-      </div>
       {entity && (
         <MapCard className="map-card" position="top-right" headingLevel={2} onClose={() => setSelected(null)} closeLabel={t('Close', '关闭')} title={pick(entity.name as { en: string; zh: string }, lang)}>
           {parent && <p className="sub">{t('Area: ', '所属区域：')}{pick(parent.name as { en: string; zh: string }, lang)}</p>}
           <p className="sub">{pick(entity.name as { en: string; zh: string }, lang === 'zh' ? 'en' : 'zh')}</p>
           {entity.summary && <p>{pick(entity.summary as { en: string; zh: string }, lang)}</p>}
+          {nearby.length > 0 && <p className="sub">{t('Nearby: ', '附近：')}{nearby.map((item, i) => <span key={item.id}>{i > 0 && ' · '}<Link to={`/entries/${item.id}`}>{pick(item.name as { en: string; zh: string }, lang)}</Link></span>)}</p>}
+          {entity.id === 'waterdeep-city' && <button className="zoom-to" onClick={() => {
+            const at = entity.places?.[0]?.position
+            if (!at) return
+            state.current.camera = { longitude: at[0], latitude: at[1], zoom: 12 }
+            view.current?.invalidate()
+          }}>{t('Explore the wards', '查看城区')}</button>}
           <Link to={`/entries/${entity.id}`}>{t('Read the entry →', '阅读条目 →')}</Link>
         </MapCard>
       )}
+      <div className="map-tools">
+        <ProjectionSelect choices={PROJECTIONS.map(({ choice, name }) => ({ ...choice, name: name ?? choice.name }))} value={projection} language={lang} grouped={false} load={false} onChange={choice => void chooseProjection(choice.id)} labels={{ projection: t('Projection', '投影') }} />
+        <p className="map-note">{t('Borders and positions are the editors’ drawing, not traced from official maps. Placement on Toril and the graticule are editorial.', '边界与位置为编者自绘，非描摹官方地图；在托瑞尔上的定位与经纬网为编者设定。')}</p>
+      </div>
     </div>
   )
 }

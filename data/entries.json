@@ -1,4 +1,172 @@
 {
+ "wd-sea-ward": {
+  "summary": {
+   "en": "The Sea Ward occupies the coastal side of northern Waterdeep, with temples and wealthy residences.",
+   "zh": "海区位于深水城北部近海一侧，分布着神殿和富裕人家的宅邸。"
+  },
+  "body": {
+   "en": "The Sea Ward occupies the coastal side of northern Waterdeep, with temples and wealthy residences.\n\nSource location: Chapter 9, The Sea Ward. The marker is schematic.",
+   "zh": "海区位于深水城北部近海一侧，分布着神殿和富裕人家的宅邸。\n\n出处定位：Chapter 9, The Sea Ward。地图标记为示意位置。"
+  },
+  "sources": [
+   "wdh-2018"
+  ],
+  "locator": "Chapter 9, The Sea Ward"
+ },
+ "wd-north-ward": {
+  "summary": {
+   "en": "The North Ward is a residential part of northern Waterdeep on the inland side of the Sea Ward.",
+   "zh": "北区是深水城北部的住宅区，位于海区靠内陆的一侧。"
+  },
+  "body": {
+   "en": "The North Ward is a residential part of northern Waterdeep on the inland side of the Sea Ward.\n\nSource location: Chapter 9, The North Ward. The marker is schematic.",
+   "zh": "北区是深水城北部的住宅区，位于海区靠内陆的一侧。\n\n出处定位：Chapter 9, The North Ward。地图标记为示意位置。"
+  },
+  "sources": [
+   "wdh-2018"
+  ],
+  "locator": "Chapter 9, The North Ward"
+ },
+ "wd-castle-ward": {
+  "summary": {
+   "en": "The Castle Ward is the civic heart of Waterdeep, anchored by Castle Waterdeep.",
+   "zh": "城堡区是深水城的政务中心，深水城堡是这一带的地标。"
+  },
+  "body": {
+   "en": "The Castle Ward is the civic heart of Waterdeep, anchored by Castle Waterdeep.\n\nSource location: Chapter 9, The Castle Ward. The marker is schematic.",
+   "zh": "城堡区是深水城的政务中心，深水城堡是这一带的地标。\n\n出处定位：Chapter 9, The Castle Ward。地图标记为示意位置。"
+  },
+  "sources": [
+   "wdh-2018"
+  ],
+  "locator": "Chapter 9, The Castle Ward"
+ },
+ "wd-trades-ward": {
+  "summary": {
+   "en": "The Trades Ward sits at the city’s narrow waist between Castle Waterdeep and the City of the Dead.",
+   "zh": "商贸区位于城市的狭窄地带，介于深水城堡与亡者之城之间。"
+  },
+  "body": {
+   "en": "The Trades Ward sits at the city’s narrow waist between Castle Waterdeep and the City of the Dead.\n\nSource location: Chapter 9, Getting About and The Trades Ward. The marker is schematic.",
+   "zh": "商贸区位于城市的狭窄地带，介于深水城堡与亡者之城之间。\n\n出处定位：Chapter 9, Getting About and The Trades Ward。地图标记为示意位置。"
+  },
+  "sources": [
+   "wdh-2018"
+  ],
+  "locator": "Chapter 9, Getting About and The Trades Ward"
+ },
+ "wd-southern-ward": {
+  "summary": {
+   "en": "The Southern Ward serves travelers and caravan trade near the southern approach to Waterdeep.",
+   "zh": "南区靠近深水城的南部入口，为旅人和商队提供落脚点。"
+  },
+  "body": {
+   "en": "The Southern Ward serves travelers and caravan trade near the southern approach to Waterdeep.\n\nSource location: Chapter 9, The Southern Ward. The marker is schematic.",
+   "zh": "南区靠近深水城的南部入口，为旅人和商队提供落脚点。\n\n出处定位：Chapter 9, The Southern Ward。地图标记为示意位置。"
+  },
+  "sources": [
+   "wdh-2018"
+  ],
+  "locator": "Chapter 9, The Southern Ward"
+ },
+ "wd-dock-ward": {
+  "summary": {
+   "en": "The Dock Ward faces Waterdeep’s harbor and serves its maritime trade.",
+   "zh": "码头区面向深水城港湾，与海上贸易紧密相连。"
+  },
+  "body": {
+   "en": "The Dock Ward faces Waterdeep’s harbor and serves its maritime trade.\n\nSource location: Chapter 9, The Dock Ward. The marker is schematic.",
+   "zh": "码头区面向深水城港湾，与海上贸易紧密相连。\n\n出处定位：Chapter 9, The Dock Ward。地图标记为示意位置。"
+  },
+  "sources": [
+   "wdh-2018"
+  ],
+  "locator": "Chapter 9, The Dock Ward"
+ },
+ "wd-city-of-dead": {
+  "summary": {
+   "en": "Waterdeep’s walled cemetery also serves as a public green space during the day.",
+   "zh": "这片有围墙的墓园白天也是深水城的公共绿地。"
+  },
+  "body": {
+   "en": "Waterdeep’s walled cemetery also serves as a public green space during the day.\n\nSource location: Chapter 9, The City of the Dead. The marker is schematic.",
+   "zh": "这片有围墙的墓园白天也是深水城的公共绿地。\n\n出处定位：Chapter 9, The City of the Dead。地图标记为示意位置。"
+  },
+  "sources": [
+   "wdh-2018"
+  ],
+  "locator": "Chapter 9, The City of the Dead"
+ },
+ "wd-field-ward": {
+  "summary": {
+   "en": "The Field Ward grew between the northern walls and is commonly called a ward despite its unofficial status.",
+   "zh": "田野区在北部城墙之间发展起来。人们惯称它为一个城区，但它没有正式城区地位。"
+  },
+  "body": {
+   "en": "The Field Ward grew between the northern walls and is commonly called a ward despite its unofficial status.\n\nSource location: Chapter 9, The Field Ward. The marker is schematic.",
+   "zh": "田野区在北部城墙之间发展起来。人们惯称它为一个城区，但它没有正式城区地位。\n\n出处定位：Chapter 9, The Field Ward。地图标记为示意位置。"
+  },
+  "sources": [
+   "wdh-2018"
+  ],
+  "locator": "Chapter 9, The Field Ward"
+ },
+ "wd-castle": {
+  "summary": {
+   "en": "Castle Waterdeep stands on a spur of Mount Waterdeep above the central city.",
+   "zh": "深水城堡坐落于深水山的一道山脊上，俯瞰城市中部。"
+  },
+  "body": {
+   "en": "Castle Waterdeep stands on a spur of Mount Waterdeep above the central city.\n\nSource location: Chapter 9, Getting About. The marker is schematic.",
+   "zh": "深水城堡坐落于深水山的一道山脊上，俯瞰城市中部。\n\n出处定位：Chapter 9, Getting About。地图标记为示意位置。"
+  },
+  "sources": [
+   "wdh-2018"
+  ],
+  "locator": "Chapter 9, Getting About"
+ },
+ "wd-field-of-triumph": {
+  "summary": {
+   "en": "The city’s coliseum stands where the northern ridge of Mount Waterdeep descends toward the streets.",
+   "zh": "这座城市竞技场位于深水山北侧山脊向街区下降的位置。"
+  },
+  "body": {
+   "en": "The city’s coliseum stands where the northern ridge of Mount Waterdeep descends toward the streets.\n\nSource location: Chapter 9, Getting About. The marker is schematic.",
+   "zh": "这座城市竞技场位于深水山北侧山脊向街区下降的位置。\n\n出处定位：Chapter 9, Getting About。地图标记为示意位置。"
+  },
+  "sources": [
+   "wdh-2018"
+  ],
+  "locator": "Chapter 9, Getting About"
+ },
+ "wd-waymoot": {
+  "summary": {
+   "en": "The High Road and the Way of the Dragon meet at this junction near the southern gate.",
+   "zh": "高路和龙道在靠近南门的这个路口交汇。"
+  },
+  "body": {
+   "en": "The High Road and the Way of the Dragon meet at this junction near the southern gate.\n\nSource location: Chapter 9, Getting About and The Waymoot. The marker is schematic.",
+   "zh": "高路和龙道在靠近南门的这个路口交汇。\n\n出处定位：Chapter 9, Getting About and The Waymoot。地图标记为示意位置。"
+  },
+  "sources": [
+   "wdh-2018"
+  ],
+  "locator": "Chapter 9, Getting About and The Waymoot"
+ },
+ "wd-yawning-portal": {
+  "summary": {
+   "en": "This Castle Ward inn is known for the well that provides access to Undermountain.",
+   "zh": "这家位于城堡区的旅店以通往地脉迷城的深井闻名。"
+  },
+  "body": {
+   "en": "This Castle Ward inn is known for the well that provides access to Undermountain.\n\nSource location: Chapter 9, The Castle Ward. The marker is schematic.",
+   "zh": "这家位于城堡区的旅店以通往地脉迷城的深井闻名。\n\n出处定位：Chapter 9, The Castle Ward。地图标记为示意位置。"
+  },
+  "sources": [
+   "wdh-2018"
+  ],
+  "locator": "Chapter 9, The Castle Ward"
+ },
  "aglarond": {
   "summary": {
    "en": "Aglarond is a stony realm in the Unapproachable East, known for quiet, weathered landscapes and a people who keep largely to themselves.",

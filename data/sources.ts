@@ -2,6 +2,7 @@
 import type { SourceRecord } from '@dajiaohuang/orbcraft/content'
 
 export const SOURCES: SourceRecord[] = [
+  {"id": "wdh-2018", "title": "Waterdeep: Dragon Heist", "publisher": "Wizards of the Coast", "url": "https://www.dndbeyond.com/sources/dnd/wdh"},
   { id: 'fcp', title: 'Fan Content Policy', publisher: 'Wizards of the Coast', url: 'https://company.wizards.com/en/legal/fancontentpolicy', accessed: '2026-12-11' },
   { id: 'frcs-1987', title: 'Forgotten Realms Campaign Set', publisher: 'TSR', year: 1987 },
   { id: 'frcs-2001', title: 'Forgotten Realms Campaign Setting (3rd edition)', publisher: 'Wizards of the Coast', year: 2001 },

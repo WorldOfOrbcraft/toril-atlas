@@ -25,6 +25,25 @@ export default defineSite({
   smoke: {
     context: { locale: 'zh-CN' },
     routes: [
+      { path: '/?focus=wd-castle', name: 'local-detail', mark: 'map-drawn', canvas: true, selector: '.map-card h2',
+        act: async page => {
+          const card = page.locator('.map-card')
+          const canvas = page.locator('canvas')
+          const box = await canvas.boundingBox()
+          const panel = await card.boundingBox()
+          if (box.width <= 600 && panel.y < box.y + box.height - 1) throw Error('Mobile card overlaps the map')
+          const heading = await card.locator('h2').textContent()
+          await card.getByRole('button', { name: '关闭' }).click()
+          await page.mouse.click(box.x + box.width / 2, box.y + box.height / 2)
+          await page.waitForFunction(expected => document.querySelector('.map-card h2')?.textContent === expected, heading)
+          const before = await canvas.evaluate(node => node.toDataURL())
+          await page.mouse.move(box.x + box.width / 2, box.y + box.height / 2)
+          await page.mouse.down()
+          await page.mouse.move(box.x + box.width / 2 + 30, box.y + box.height / 2 + 15, { steps: 8 })
+          await page.waitForTimeout(120)
+          await page.mouse.up()
+          await page.waitForFunction(previous => document.querySelector('canvas').toDataURL() !== previous, before)
+        } },
       { path: '/', name: 'map', mark: 'map-drawn', canvas: true, act: async page => {
         const box = await page.locator('canvas').boundingBox()
         await page.mouse.click(box.x + box.width * 0.42, box.y + box.height * 0.45)
