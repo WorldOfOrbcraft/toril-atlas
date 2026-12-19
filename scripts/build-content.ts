@@ -131,7 +131,7 @@ const pack: ContentPack = {
   sources: SOURCES, claims, entities, relations, events,
 }
 
-const problems = validateContentPack(pack, { registry: torilWorld.registry } as never)
+const problems = validateContentPack(pack, { registry: torilWorld.registry })
 if (problems.length) { console.error([...new Set(problems.map(p => p.message.replace(/[a-z-]+ (is not|for) /, "X $1 ")))].slice(0, 30)); throw Error(`build-content: ${problems.length} problems`) }
 const audit = auditContentPack(pack, { registry: torilWorld.registry })
 
@@ -148,7 +148,7 @@ const chunkOf = ({ kind, id }: { kind: string; id: string }): string | null | un
   const region = PLACES.find(place => place.id === id)?.region ?? id
   return `group-${groupOfRegion.get(region) ?? 'other'}`
 }
-const chunks = splitContentPack(pack, { chunkOf: chunkOf as never })
+const chunks = splitContentPack(pack, { chunkOf })
 const manifest = await contentPackManifest(chunks, { index: true })
 const outline = outlineContentPack(pack, { relations: true })
 const search = buildSearchIndex(searchDocumentsOf(pack, { fields: ['name', 'alias', 'summary'] }))

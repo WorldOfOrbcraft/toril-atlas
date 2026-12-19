@@ -15,7 +15,7 @@ import {
 import { roundingGuard } from '@dajiaohuang/orbcraft/content/repair'
 import { seedPartition } from '@dajiaohuang/orbcraft/content/seeds'
 import { transformRegionLayer } from '@dajiaohuang/orbcraft/content/transform'
-import { EXTENT, GROUPS, ISLANDS, LINES, MOONSEA, OCEAN, REGIONS, SEA_OF_FALLEN_STARS, type XY } from '../data/geography'
+import { EXTENT, GROUPS, ISLANDS, LINES, MOONSEA, OCEAN, REGIONS, SEA_OF_FALLEN_STARS, type GroupId, type XY } from '../data/geography'
 import { faerunToToril } from '../src/world/frames'
 import { DETAIL_TOLERANCES } from '../src/map/detail'
 
@@ -69,8 +69,8 @@ if (torilProblems.length) throw Error(`build-map: the Toril partition has proble
 const groupName = new Map(GROUPS.map(group => [group.id, group]))
 const groupLayer: RegionLayer = {
   ...dissolveRegions(regionLayer, {
-    group: region => region.attributes?.group as string,
-    describe: (group, members) => ({ name: { en: groupName.get(group as never)!.en, zh: groupName.get(group as never)!.zh }, kind: members[0].kind }),
+    group: region => region.attributes?.group as GroupId,
+    describe: (group, members) => ({ name: { en: groupName.get(group)!.en, zh: groupName.get(group)!.zh }, kind: members[0].kind }),
   }),
   id: 'groups', title: { en: 'Macro-regions of Faerûn', zh: '费伦大区' }, frame: 'toril', claims: ['claim-map-editorial'],
 }
