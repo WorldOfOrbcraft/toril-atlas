@@ -54,5 +54,5 @@ fan writing; the About page discloses that entries were drafted with AI writing 
 
 ## Other material
 
-- Orbcraft (vendor/dajiaohuang-orbcraft-0.17.0.tgz, sha256 3259a8fb…3351) — the WorldOfOrbcraft library.
+- Orbcraft (upstream GitHub release tarball; version in `package.json` and `bun.lock`) — the WorldOfOrbcraft library.
 - Fonts: system fonts only.
