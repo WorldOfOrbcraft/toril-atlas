@@ -3,7 +3,7 @@
   "sources": 11,
   "claims": 197,
   "claimLinks": 288,
-  "entities": 197,
+  "entities": 202,
   "entities:macro-region": 12,
   "entities:region": 73,
   "entities:sea": 12,
@@ -11,7 +11,7 @@
   "entities:fortress": 4,
   "entities:metropolis": 4,
   "entities:city": 39,
-  "entities:town": 10,
+  "entities:town": 15,
   "entities:ruin": 1,
   "entities:sphere": 1,
   "entities:star": 1,
@@ -20,7 +20,7 @@
   "entities:asteroids": 1,
   "entities:calendar-month": 12,
   "entities:festival": 6,
-  "relations": 159,
+  "relations": 164,
   "events": 15,
   "eventPhases": 0,
   "dispersals": 0,
@@ -34,53 +34,53 @@
   "regionAssignments": 0,
   "frames": 3,
   "ephemerides": 0,
-  "placement:inferred": 167
+  "placement:inferred": 172
  },
  "coverage": [
   {
    "metric": "entities.name.en",
-   "have": 197,
-   "of": 197
+   "have": 202,
+   "of": 202
   },
   {
    "metric": "entities.name.zh",
-   "have": 197,
-   "of": 197
+   "have": 202,
+   "of": 202
   },
   {
    "metric": "entities.summary.en",
    "have": 197,
-   "of": 197
+   "of": 202
   },
   {
    "metric": "entities.summary.zh",
    "have": 197,
-   "of": 197
+   "of": 202
   },
   {
    "metric": "entities.body.en",
    "have": 179,
-   "of": 197
+   "of": 202
   },
   {
    "metric": "entities.body.zh",
    "have": 179,
-   "of": 197
+   "of": 202
   },
   {
    "metric": "entities.names",
-   "have": 197,
-   "of": 197
+   "have": 202,
+   "of": 202
   },
   {
    "metric": "entities.name.en.recorded",
-   "have": 197,
-   "of": 197
+   "have": 202,
+   "of": 202
   },
   {
    "metric": "entities.name.zh.recorded",
-   "have": 197,
-   "of": 197
+   "have": 202,
+   "of": 202
   },
   {
    "metric": "events.title.en",
@@ -165,12 +165,12 @@
   {
    "metric": "entities.body",
    "have": 179,
-   "of": 197
+   "of": 202
   },
   {
    "metric": "entities.claims",
-   "have": 197,
-   "of": 197
+   "have": 202,
+   "of": 202
   },
   {
    "metric": "events.claims",
@@ -185,7 +185,7 @@
   {
    "metric": "relations.claims",
    "have": 16,
-   "of": 159
+   "of": 164
   },
   {
    "metric": "regionLayers.claims",
