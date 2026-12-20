@@ -214,6 +214,8 @@ export const PLACES: Place[] = [
   place('luskan-city', 'Luskan', '路斯坎', 'city', [-0.55, 2.5], 'luskan'),
   place('mirabar-city', 'Mirabar', '米拉巴', 'city', [1.0, 3.35], 'mirabar'),
   place('bryn-shander', 'Bryn Shander', '布林山德', 'town', [0.4, 5.9], 'icewind-dale'),
+  place('targos', 'Targos', '塔戈斯', 'town', [1.1, 6.3], 'icewind-dale'),
+  place('easthaven', 'Easthaven', '伊斯特黑文', 'town', [-0.1, 6.5], 'icewind-dale'),
   place('silverymoon', 'Silverymoon', '银月城', 'city', [4.3, 2.3], 'silver-marches'),
   place('sundabar', 'Sundabar', '桑达巴', 'city', [5.4, 2.5], 'silver-marches'),
   place('mithral-hall', 'Mithral Hall', '秘银厅', 'fortress', [4.9, 2.9], 'silver-marches'),
